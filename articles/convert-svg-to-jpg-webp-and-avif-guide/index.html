@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>SVG to JPG, WebP &amp; AVIF Converter Guide (2026) | IconStash</title>
+  <meta name="description" content="Free client-side SVG to JPG, WebP, and AVIF converter guide. Composite transparent backgrounds, scale DPI up to 4x, tune quality, and export offline.">
+  <meta name="keywords" content="svg to jpg, convert svg to jpg, svg to webp, convert svg to webp, svg to avif, svg to jpeg, svg transparent background to jpg">
+  <meta property="og:title" content="SVG to JPG, WebP &amp; AVIF Converter Guide (2026): Composite Alpha Mattes, Scale DPI &amp; Export Offline">
+  <meta property="og:description" content="Free client-side SVG to JPG, WebP, and AVIF converter guide. Composite transparent backgrounds, scale DPI up to 4x, tune quality, and export offline.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://iconstash.io/articles/convert-svg-to-jpg-webp-and-avif-guide/">
+  <meta property="og:image" content="https://iconstash.io/assets/articles/convert-svg-to-jpg-webp-and-avif-guide.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:site_name" content="IconStash">
+  <meta property="article:published_time" content="2026-12-08T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-08T00:00:00Z">
+  <meta property="article:author" content="Jouni Flemming">
+  <meta property="article:section" content="SVG Export &amp; Rasterization">
+  <meta property="article:tag" content="SVG to JPG">
+  <meta property="article:tag" content="SVG to WebP">
+  <meta property="article:tag" content="SVG to AVIF">
+  <meta property="article:tag" content="Alpha Matte">
+  <meta property="article:tag" content="Web Performance">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SVG to JPG, WebP &amp; AVIF Converter Guide (2026): Composite Alpha Mattes, Scale DPI &amp; Export Offline">
+  <meta name="twitter:description" content="Free client-side SVG to JPG, WebP, and AVIF converter guide. Composite transparent backgrounds, scale DPI up to 4x, tune quality, and export offline.">
+  <meta name="twitter:image" content="https://iconstash.io/assets/articles/convert-svg-to-jpg-webp-and-avif-guide.jpg">
+  <link rel="canonical" href="https://iconstash.io/articles/convert-svg-to-jpg-webp-and-avif-guide/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "SVG to JPG, WebP & AVIF Converter Guide (2026): Composite Alpha Mattes, Scale DPI & Export Offline",
+      "description": "Free client-side SVG to JPG, WebP, and AVIF converter guide. Composite transparent backgrounds, scale DPI up to 4x, tune quality, and export offline.",
+      "image": "https://iconstash.io/assets/articles/convert-svg-to-jpg-webp-and-avif-guide.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Jouni Flemming",
+        "url": "https://iconstash.io/about/",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Great Software Company",
+          "url": "https://greatsoftwarecompany.com"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IconStash",
+        "url": "https://iconstash.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iconstash.io/logo.png"
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Great Software Company",
+          "url": "https://greatsoftwarecompany.com"
+        }
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "mainEntityOfPage": "https://iconstash.io/articles/convert-svg-to-jpg-webp-and-avif-guide/",
+      "inLanguage": "en-US",
+      "wordCount": 4175,
+      "articleSection": "SVG Export & Rasterization",
+      "keywords": [
+        "svg to jpg",
+        "convert svg to jpg",
+        "svg to webp",
+        "convert svg to webp",
+        "svg to avif",
+        "svg to jpeg",
+        "svg transparent background to jpg"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "IconStash",
+          "item": "https://iconstash.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://iconstash.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SVG to JPG, WebP & AVIF Converter Guide (2026)",
+          "item": "https://iconstash.io/articles/convert-svg-to-jpg-webp-and-avif-guide/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "IconStash Client-Side SVG to JPG, WebP & AVIF Converter Studio",
+      "url": "https://iconstash.io/articles/convert-svg-to-jpg-webp-and-avif-guide/#interactive-svg-converter-studio",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript and HTML5 Canvas",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IconStash",
+        "url": "https://iconstash.io/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does converting a transparent SVG to JPG produce a solid black background?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPEG (ISO/IEC 10918-1) has no alpha transparency channel. When an HTML5 Canvas or rasterizer initializes transparent pixels as rgba(0, 0, 0, 0) and drops the alpha byte during JPEG encoding, every transparent pixel becomes solid black rgba(0, 0, 0, 255). Drawing an opaque matte rectangle such as #FFFFFF beneath the SVG before calling canvas.toBlob fixes the black-box defect completely."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which raster format is best when converting SVG graphics: JPG, WebP, or AVIF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WebP is the safest universal web target because it supports both alpha transparency and crisp lossy/lossless encoding across 97%+ of browsers. AVIF yields 25% to 45% smaller files at equal perceptual quality for large SVG illustrations and social cards, while JPG should be reserved strictly for legacy email clients, CMS portals, or print pipelines requiring opaque RGB images."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I convert an SVG to 300 DPI JPG or WebP for print and high-density screens?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Browsers treat CSS pixel dimensions as 96 DPI by default, so achieving 300 DPI physical print density requires multiplying the base vector canvas dimensions by 300 / 96 = 3.125x (or 4.167x relative to a 72 pt PostScript vector baseline). Render the SVG onto an upscaled Canvas at 1200px to 4096px before encoding to JPG or WebP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do thin SVG strokes look soft or blurry after converting to JPG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPEG uses 4:2:0 chroma subsampling by default in browser encoders, which halves color resolution horizontally and vertically across colored edges against contrasting backgrounds. Converting at 2x to 4x pixel scale, choosing WebP or AVIF, or raising lossy quality above 90% preserves sharp vector edge transitions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does every browser support client-side SVG to AVIF export via canvas.toBlob?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chrome, Edge, Firefox, and modern Safari support decoding AVIF images, while native canvas.toBlob('image/avif') encoding support varies by browser build and OS codecs. A production converter probes canvas.toBlob('image/avif') at runtime and falls back cleanly to WebP or JPEG when the host browser omits an AVIF encoder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an SVG using currentColor be converted directly to JPG, WebP, or AVIF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When an SVG is serialized into a standalone Blob URL for Image decoding onto an HTML5 Canvas, it leaves the document CSS cascade behind and currentColor defaults to black (#000000). Replacing currentColor or setting an explicit root color attribute before serialization ensures dark-mode and brand-colored icons rasterize accurately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I convert SVG to JPG or WebP offline without uploading proprietary logos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use a 100% client-side browser converter powered by DOMParser, Blob URLs, and HTML5 Canvas. Because XML sanitization, alpha compositing, upscaling, and lossy encoding execute inside local browser memory, unreleased brand assets never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What lossy quality setting prevents compression artifacts on SVG text and UI screenshots?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vector graphics contain sharp high-frequency edges and flat color regions that expose ringing artifacts at low quality levels. For JPEG exports, keep quality between 88% and 95%; for WebP, 82% to 92% preserves razor-sharp edges; and for AVIF, 68% to 82% delivers clean output at a fraction of the byte weight."
+          }
+        }
+      ]
+    }
+  ]
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    html body { overflow-y: auto; overflow-x: hidden; height: auto; min-height: 100%; background: #0A0A0A; color: #F2F2F2; font: 400 17px/1.8 "Inter", system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+    html body a { color: #C1DD2D; text-decoration: none; transition: color 150ms ease; }
+    html body a:hover { color: #D2ED3E; }
+    ::selection { background: rgba(193,221,45,0.25); color: #fff; }
+    html body svg:not(.nested-preview-svg) { max-width: 100%; display: inline-block; vertical-align: middle; width: auto; height: auto; stroke: initial; fill: initial; stroke-width: initial; stroke-linecap: initial; stroke-linejoin: initial; }
+
+    .site-header { position: sticky; top: 0; z-index: 100; background: rgba(10,10,10,0.88); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid #1F1F1F; padding: 0 24px; height: 58px; display: flex; align-items: center; justify-content: space-between; }
+    .site-header .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: #F2F2F2; flex-shrink: 0; white-space: nowrap; }
+    html body .site-header .logo svg { width: 24px; height: 24px; color: #C1DD2D; flex-shrink: 0; }
+    .site-header nav { display: flex; gap: 24px; align-items: center; }
+    html body .site-header nav a { color: #B0B0B0; font-size: 14px; font-weight: 500; }
+    html body .site-header nav a:hover { color: #F2F2F2; }
+    html body a.header-cta { background: #C1DD2D; color: #0A0A0A !important; font-weight: 700; padding: 7px 16px; border-radius: 6px; font-size: 13px; transition: background 150ms ease; white-space: nowrap; }
+    html body a.header-cta:hover { background: #D2ED3E; color: #0A0A0A !important; }
+    .theme-toggle-btn { background: #1A1A1A; border: 1px solid #2E2E2E; color: #B0B0B0; width: 34px; height: 34px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 150ms ease; flex-shrink: 0; }
+    .theme-toggle-btn:hover { color: #F2F2F2; border-color: #444; }
+    html body .theme-toggle-btn svg { width: 18px; height: 18px; }
+
+    .page-container { max-width: 1240px; margin: 0 auto; padding: 32px 24px 80px; }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #888; margin-bottom: 24px; flex-wrap: wrap; }
+    html body .breadcrumb a { color: #999; }
+    html body .breadcrumb a:hover { color: #C1DD2D; }
+    .breadcrumb .sep { color: #8A8A8A; }
+    .breadcrumb .current { color: #C1DD2D; font-weight: 500; }
+
+    .article-hero { margin-bottom: 40px; border-bottom: 1px solid #1F1F1F; padding-bottom: 32px; }
+    .article-hero .tag { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #C1DD2D; background: rgba(193,221,45,0.08); border: 1px solid rgba(193,221,45,0.2); padding: 4px 10px; border-radius: 4px; margin-bottom: 16px; }
+    html body .article-hero h1 { font-size: clamp(26px, 5vw, 40px); font-weight: 900; line-height: 1.2; color: #FFFFFF; letter-spacing: -0.03em; margin-bottom: 16px; max-width: 1040px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: #8A8A8A; }
+    html body .article-meta a { color: #C1DD2D; font-weight: 600; }
+    html body .article-meta a:hover { color: #D2ED3E; }
+
+    .article-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
+    .article-main { min-width: 0; }
+    @media (max-width: 980px) { .article-layout { grid-template-columns: 1fr; } .article-sidebar { position: static; } }
+    @media (max-width: 768px) {
+      .site-header { padding: 0 16px; }
+      .site-header nav { gap: 10px; }
+      .site-header nav a:not(.header-cta) { display: none; }
+      html body a.header-cta { padding: 6px 12px; font-size: 12.5px; }
+      .page-container { padding: 20px 16px 64px; }
+      .interactive-sandbox { padding: 16px; }
+      .preview-stage-container { padding: 12px; min-height: 260px; }
+    }
+
+    .featured-summary { background: #121212; border: 1px solid #242424; border-left: 4px solid #C1DD2D; border-radius: 8px; padding: 24px 28px; margin-bottom: 36px; }
+    html body .featured-summary p { font-size: 17px; line-height: 1.7; color: #E5E5E5; margin-bottom: 14px; }
+    .featured-summary ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+    .featured-summary li { position: relative; padding-left: 20px; font-size: 15px; color: #C4C4C4; line-height: 1.6; }
+    .featured-summary li::before { content: "•"; position: absolute; left: 0; color: #C1DD2D; font-size: 20px; line-height: 1; top: 2px; }
+
+    .article-figure { margin: 32px 0 40px; text-align: center; }
+    html body .article-figure img, html body .article-figure svg { border-radius: 8px; border: 1px solid #242424; width: 100%; height: auto; display: block; box-shadow: 0 8px 32px rgba(0,0,0,0.4); }
+    .article-figure figcaption { margin-top: 12px; font-size: 13.5px; color: #949494; line-height: 1.5; font-style: italic; }
+
+    html body .article-main h2 { font-size: 28px; font-weight: 800; color: #FFFFFF; letter-spacing: -0.02em; margin: 48px 0 20px; padding-top: 24px; border-top: 1px solid #1C1C1C; line-height: 1.3; }
+    html body .article-main h3 { font-size: 21px; font-weight: 700; color: #F2F2F2; letter-spacing: -0.01em; margin: 32px 0 16px; line-height: 1.35; }
+    html body .article-main h4 { font-size: 17px; font-weight: 600; color: #DDD; margin: 24px 0 12px; line-height: 1.4; }
+    html body .article-main p { margin-bottom: 20px; color: #C8C8C8; font-size: 16.5px; line-height: 1.8; }
+    html body .article-main p strong { color: #FFFFFF; font-weight: 600; }
+    html body .article-main ul, html body .article-main ol { margin: 0 0 24px 24px; color: #C8C8C8; font-size: 16px; line-height: 1.75; }
+    html body .article-main li { margin-bottom: 8px; }
+
+    pre { background: #111111; border: 1px solid #222222; border-radius: 8px; padding: 20px; overflow-x: auto; margin: 24px 0 32px; font-family: "JetBrains Mono", monospace; font-size: 13.5px; line-height: 1.65; color: #E5E5E5; }
+    code { font-family: "JetBrains Mono", monospace; font-size: 14px; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #C1DD2D; }
+    pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+
+    .formula-card { background: #121212; border: 1px solid #242424; border-left: 3px solid #C1DD2D; border-radius: 6px; padding: 20px 24px; margin: 24px 0 28px; }
+    .formula-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #C1DD2D; margin-bottom: 8px; }
+    .formula-body { font-family: "JetBrains Mono", monospace; font-size: 15.5px; font-weight: 600; color: #FFFFFF; margin-bottom: 8px; overflow-x: auto; padding: 4px 0; }
+    .formula-desc { font-size: 14px; color: #A3A3A3; line-height: 1.6; }
+
+    .table-container { width: 100%; overflow-x: auto; margin: 28px 0 36px; border: 1px solid #222; border-radius: 8px; }
+    table.data-table { width: 100%; border-collapse: collapse; font-size: 14.5px; text-align: left; }
+    .data-table th { background: #141414; color: #FFF; font-weight: 700; padding: 14px 18px; border-bottom: 1px solid #242424; white-space: nowrap; }
+    .data-table td { padding: 14px 18px; border-bottom: 1px solid #1A1A1A; color: #B8B8B8; vertical-align: top; }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+    .interactive-sandbox { background: #121212; border: 1px solid #262626; border-radius: 10px; padding: 24px; margin: 36px 0 44px; box-shadow: 0 12px 36px rgba(0,0,0,0.3); }
+    .sandbox-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid #242424; padding-bottom: 16px; margin-bottom: 20px; }
+    .sandbox-title { font-size: 18px; font-weight: 800; color: #FFF; display: flex; align-items: center; gap: 8px; }
+    html body .sandbox-title svg { width: 20px; height: 20px; }
+    .sandbox-badge { font-size: 11px; font-weight: 700; text-transform: uppercase; background: rgba(193,221,45,0.12); color: #C1DD2D; padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(193,221,45,0.25); }
+    .sandbox-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-bottom: 18px; }
+    .control-row { display: flex; flex-direction: column; gap: 6px; }
+    .control-row label { font-size: 12.5px; font-weight: 600; color: #A3A3A3; }
+    html body .control-select, html body .control-input, html body .control-textarea { background: #1A1A1A; border: 1px solid #333; border-radius: 6px; color: #FFF; padding: 8px 12px; font-size: 13.5px; outline: none; font-family: inherit; width: 100%; }
+    html body .control-textarea { font-family: "JetBrains Mono", monospace; font-size: 12.5px; line-height: 1.5; min-height: 125px; resize: vertical; }
+    html body .control-select:focus, html body .control-input:focus, html body .control-textarea:focus { border-color: #C1DD2D; }
+    .checkbox-row { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 18px; align-items: center; }
+    .checkbox-pill { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #D4D4D4; cursor: pointer; }
+    .checkbox-pill input[type="checkbox"] { width: 16px; height: 16px; min-height: 16px; accent-color: #C1DD2D; cursor: pointer; }
+    html body button.secondary-btn { width: auto; min-height: 0; background: #1E1E1E; border: 1px solid #383838; color: #F2F2F2; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 150ms ease; display: inline-flex; align-items: center; gap: 6px; }
+    html body button.secondary-btn:hover { border-color: #C1DD2D; color: #C1DD2D; }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid #C1DD2D; outline-offset: 2px; }
+
+    .preview-stage-container { background: #0D0D0D; border: 1px solid #222; border-radius: 8px; padding: 16px; display: flex; justify-content: center; align-items: center; position: relative; min-height: 440px; user-select: none; touch-action: none; margin-top: 16px; }
+    html body .preview-stage-container > svg { width: 100%; max-width: 760px; height: auto; display: block; touch-action: none; cursor: grab; }
+    html body .preview-stage-container > svg:active { cursor: grabbing; }
+
+    .stats-readout-box { background: #161616; border: 1px solid #262626; border-radius: 8px; padding: 14px 18px; margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+    html body .stats-readout-box .stat-item { min-height: 0; border: none; background: transparent; padding: 0; border-radius: 0; display: flex; flex-direction: column; justify-content: flex-start; }
+    html body .stats-readout-box .stat-label { font-size: 11px; text-transform: uppercase; color: #8A8A8A; font-weight: 600; }
+    .stat-val { font-size: 14.5px; font-weight: 800; color: #FFF; font-family: "JetBrains Mono", monospace; }
+    .stat-val.highlight { color: #C1DD2D; }
+    .stat-val.danger { color: #F87171; }
+
+    .action-btn-row { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; margin-top: 16px; }
+    html body button.copy-btn { width: auto; min-height: 0; background: #C1DD2D; color: #0A0A0A; border: none; padding: 9px 20px; border-radius: 6px; font-size: 13.5px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: background 150ms ease; }
+    html body button.copy-btn:hover { background: #D2ED3E; color: #0A0A0A; transform: none; }
+    html body button.copy-btn svg { width: 16px; height: 16px; }
+
+    .article-sidebar { position: sticky; top: 82px; display: flex; flex-direction: column; gap: 24px; }
+    html body .article-sidebar .sidebar-card { background: #121212; border: 1px solid #222; border-radius: 8px; padding: 20px; display: block; overflow: visible; }
+    .sidebar-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #C1DD2D; margin-bottom: 14px; }
+    .toc-nav { display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; }
+    html body .toc-nav a { color: #A0A0A0; display: block; line-height: 1.4; padding: 2px 0; }
+    html body .toc-nav a:hover { color: #C1DD2D; }
+    .cta-sidebar-box { background: rgba(193,221,45,0.06); border: 1px solid rgba(193,221,45,0.25); border-radius: 8px; padding: 18px; text-align: left; }
+    .cta-sidebar-box .cta-title { font-size: 15px; color: #C1DD2D; margin-bottom: 8px; font-weight: 700; }
+    html body .cta-sidebar-box p { font-size: 13px; color: #C4C4C4; line-height: 1.5; margin-bottom: 12px; }
+
+    .takeaway-box { background: #121212; border: 1px solid #242424; border-radius: 8px; padding: 24px 28px; margin: 36px 0; }
+    html body .article-main .takeaway-box h3 { color: #C1DD2D; font-size: 19px; margin-top: 0; margin-bottom: 14px; }
+    .takeaway-box ul { margin-bottom: 0; }
+
+    .warning-box { background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.25); border-left: 4px solid #EF4444; border-radius: 6px; padding: 18px 22px; margin: 28px 0; }
+    .warning-box .warning-title { color: #F87171; font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    html body .article-main .warning-box p { color: #E5E5E5; margin-bottom: 0; font-size: 14.5px; }
+
+    .faq-section { margin-top: 56px; padding-top: 32px; border-top: 1px solid #222; }
+    .faq-item { border: 1px solid #222; border-radius: 8px; margin-bottom: 14px; background: #121212; overflow: hidden; }
+    .faq-question { padding: 18px 22px; font-size: 16px; font-weight: 700; color: #FFF; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .faq-question svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .faq-answer { padding: 0 22px 18px; font-size: 15px; color: #B8B8B8; line-height: 1.7; }
+
+    .site-footer { background: #0A0A0A; border-top: 1px solid #1C1C1C; padding: 48px 24px; text-align: center; font-size: 14px; color: #8A8A8A; margin-top: 80px; }
+    .footer-brand { font-weight: 800; font-size: 16px; color: #FFF; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .footer-desc { font-size: 13.5px; color: #A3A3A3; line-height: 1.6; }
+    .footer-nav-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #A3A3A3; margin-bottom: 12px; }
+    html body .site-footer a { color: #A0A0A0; }
+    html body .site-footer a:hover { color: #C1DD2D; }
+
+    /* Light Theme Contrast Rules (WCAG 2.2 AA Compliant) */
+    html[data-theme="light"] body { background: #FAFAFA; color: #171717; }
+    html[data-theme="light"] .site-header { background: rgba(250,250,250,0.88); border-bottom-color: #E5E5E5; }
+    html[data-theme="light"] .site-header .logo { color: #171717; }
+    html[data-theme="light"] .theme-toggle-btn { background: #F4F4F5; border-color: #D4D4D8; color: #3F3F46; }
+    html[data-theme="light"] .theme-toggle-btn:hover { color: #0A0A0A; border-color: #A1A1AA; }
+    html[data-theme="light"] body .site-header nav a:not(.header-cta) { color: #525252; }
+    html[data-theme="light"] body .site-header nav a:not(.header-cta):hover { color: #0A0A0A; }
+    html[data-theme="light"] body a.header-cta { color: #0A0A0A !important; }
+    html[data-theme="light"] .article-hero { border-bottom-color: #E5E5E5; }
+    html[data-theme="light"] body .article-hero h1 { color: #0A0A0A; }
+    html[data-theme="light"] .article-meta { color: #52525B; }
+    html[data-theme="light"] body .article-meta a { color: #4D6300; }
+    html[data-theme="light"] .article-figure figcaption { color: #52525B; }
+    html[data-theme="light"] body .article-main h2 { color: #0A0A0A; border-top-color: #E5E5E5; }
+    html[data-theme="light"] body .article-main h3 { color: #171717; }
+    html[data-theme="light"] body .article-main h4 { color: #262626; }
+    html[data-theme="light"] body .article-main p, html[data-theme="light"] body .article-main ul, html[data-theme="light"] body .article-main ol { color: #383838; }
+    html[data-theme="light"] body .article-main strong { color: #0A0A0A; }
+    html[data-theme="light"] .featured-summary { background: #F4F4F5; border-color: #E4E4E7; border-left-color: #849E00; }
+    html[data-theme="light"] body .featured-summary p { color: #18181B; }
+    html[data-theme="light"] .featured-summary li { color: #3F3F46; }
+    html[data-theme="light"] pre { background: #F4F4F5; border-color: #E4E4E7; color: #18181B; }
+    html[data-theme="light"] pre code { background: transparent; color: #18181B; }
+    html[data-theme="light"] code { background: #E4E4E7; color: #4D6300; }
+    html[data-theme="light"] a { color: #4D6300; }
+    html[data-theme="light"] a:hover { color: #364600; }
+    html[data-theme="light"] body a { color: #4D6300; }
+    html[data-theme="light"] body a:hover { color: #364600; }
+    html[data-theme="light"] body .breadcrumb a { color: #4D6300; }
+    html[data-theme="light"] body .breadcrumb a:hover { color: #364600; }
+    html[data-theme="light"] .breadcrumb .current { color: #171717; }
+    html[data-theme="light"] .breadcrumb .sep { color: #71717A; }
+    html[data-theme="light"] .sidebar-title { color: #4D6300; }
+    html[data-theme="light"] body .toc-nav a { color: #3F3F46; }
+    html[data-theme="light"] body .toc-nav a:hover { color: #4D6300; }
+    html[data-theme="light"] body .site-footer a { color: #4D6300; }
+    html[data-theme="light"] body .site-footer a:hover { color: #364600; }
+    html[data-theme="light"] .article-hero .tag { background: #E4E4E7; color: #4D6300; border-color: #D4D4D8; }
+    html[data-theme="light"] .site-footer { background: #FAFAFA; border-top-color: #E5E5E5; color: #52525B; }
+    html[data-theme="light"] .footer-brand { color: #18181B; }
+    html[data-theme="light"] .footer-desc, html[data-theme="light"] .footer-nav-title { color: #52525B; }
+    html[data-theme="light"] body .article-sidebar .sidebar-card { background: #F4F4F5; border-color: #E4E4E7; }
+    html[data-theme="light"] .cta-sidebar-box { background: #ECFDF5; border-color: #A7F3D0; }
+    html[data-theme="light"] .cta-sidebar-box .cta-title { color: #064E3B; }
+    html[data-theme="light"] body .cta-sidebar-box p { color: #047857; }
+    html[data-theme="light"] .table-container { border-color: #E4E4E7; }
+    html[data-theme="light"] .data-table th { background: #F4F4F5; color: #18181B; border-bottom-color: #E4E4E7; }
+    html[data-theme="light"] .data-table td { border-bottom-color: #E4E4E7; color: #3F3F46; }
+    html[data-theme="light"] .interactive-sandbox { background: #F4F4F5; border-color: #E4E4E7; }
+    html[data-theme="light"] .sandbox-header { border-bottom-color: #E4E4E7; }
+    html[data-theme="light"] .sandbox-title { color: #18181B; }
+    html[data-theme="light"] .control-row label, html[data-theme="light"] .checkbox-pill { color: #374151; }
+    html[data-theme="light"] .preview-stage-container { background: #F9FAFB; border-color: #D1D5DB; }
+    html[data-theme="light"] body .control-select, html[data-theme="light"] body .control-input, html[data-theme="light"] body .control-textarea { background: #FFFFFF; border-color: #D1D5DB; color: #18181B; }
+    html[data-theme="light"] body button.secondary-btn { background: #FFFFFF; border-color: #D1D5DB; color: #18181B; }
+    html[data-theme="light"] .stats-readout-box { background: #FFFFFF; border-color: #E4E4E7; }
+    html[data-theme="light"] body .stats-readout-box .stat-label { color: #52525B; }
+    html[data-theme="light"] .stat-val { color: #18181B; }
+    html[data-theme="light"] .stat-val.highlight { color: #4D6300; }
+    html[data-theme="light"] .stat-val.danger { color: #B91C1C; }
+    html[data-theme="light"] .sandbox-badge { background: #E4E4E7; color: #4D6300; border-color: #D4D4D8; }
+    html[data-theme="light"] .formula-card { background: #F4F4F5; border-color: #E4E4E7; border-left-color: #849E00; }
+    html[data-theme="light"] .formula-body { color: #18181B; }
+    html[data-theme="light"] .formula-title { color: #4D6300; }
+    html[data-theme="light"] .formula-desc { color: #52525B; }
+    html[data-theme="light"] .takeaway-box { background: #F4F4F5; border-color: #E4E4E7; }
+    html[data-theme="light"] body .article-main .takeaway-box h3 { color: #4D6300; }
+    html[data-theme="light"] .warning-box { background: #FEF2F2; border-color: #FECACA; border-left-color: #DC2626; }
+    html[data-theme="light"] .warning-box .warning-title { color: #991B1B; }
+    html[data-theme="light"] body .article-main .warning-box p { color: #7F1D1D; }
+    html[data-theme="light"] .faq-section { border-top-color: #E5E5E5; }
+    html[data-theme="light"] .faq-item { background: #F4F4F5; border-color: #E4E4E7; }
+    html[data-theme="light"] .faq-question { color: #18181B; }
+    html[data-theme="light"] .faq-answer { color: #3F3F46; }
+    html[data-theme="light"] button:focus-visible, html[data-theme="light"] input:focus-visible, html[data-theme="light"] select:focus-visible, html[data-theme="light"] textarea:focus-visible, html[data-theme="light"] a:focus-visible { outline-color: #4D6300; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="logo">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+        <polyline points="2 17 12 22 22 17"></polyline>
+        <polyline points="2 12 12 17 22 12"></polyline>
+      </svg>
+      <span>IconStash</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="/articles/">Articles</a>
+      <a href="/stats/">Stats</a>
+      <a href="/about/">About</a>
+      <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle visual theme">
+        <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+      </button>
+      <a href="/articles/" class="header-cta">Browse 144 Guides</a>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">IconStash</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="/articles/">Articles</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span class="current">SVG to JPG, WebP &amp; AVIF Converter</span>
+    </nav>
+
+    <header class="article-hero">
+      <span class="tag">SVG Export &amp; Rasterization</span>
+      <h1>SVG to JPG, WebP &amp; AVIF Converter Guide (2026): Composite Alpha Mattes, Scale DPI &amp; Export Offline</h1>
+      <div class="article-meta">
+        <span>Published by <a href="/about/">Jouni Flemming</a></span>
+        <span aria-hidden="true">•</span>
+        <span>Updated December 8, 2026</span>
+        <span aria-hidden="true">•</span>
+        <span>22 min read</span>
+        <span aria-hidden="true">•</span>
+        <span id="meta-word-count">4,175 words</span>
+      </div>
+    </header>
+
+    <div class="article-layout">
+      <article class="article-main">
+        <div class="featured-summary">
+          <p><strong>Direct Answer:</strong> To <strong>convert SVG to JPG, WebP, or AVIF</strong> cleanly in the browser without black background corruption or blurry strokes, you must sanitize the XML via <code>DOMParser</code>, resolve inherited <code>currentColor</code> paints before Blob serialization, composite an opaque background matte whenever exporting to JPEG, upscale the offscreen <code>HTMLCanvasElement</code> by <code>2x</code> to <code>4x</code> (or <code>300 DPI</code>) for edge anti-aliasing, and encode directly via <code>canvas.toBlob(mime, quality)</code>.</p>
+          <ul>
+            <li><strong>Zero-Upload Client-Side Converter Studio:</strong> Paste raw SVG markup or load a local <code>.svg</code> file below to export <code>JPEG</code>, <code>WebP</code>, or <code>AVIF</code> with live codec probing, custom alpha-matte compositing, DPI multipliers, padding, and real output byte telemetry.</li>
+            <li><strong>Eliminate the JPEG Black-Matte Bug:</strong> Understand why dropping the alpha channel turns transparent SVG icons into solid black boxes and how pre-compositing white, dark, or brand hex mattes solves it permanently.</li>
+            <li><strong>Data-Backed Format Selection:</strong> Compare SVG, JPEG, WebP, and AVIF byte footprints and chroma subsampling behavior across IconStash's dataset of <strong>134,701 SVG icons across 28 open-source libraries</strong>.</li>
+            <li><strong>Production Automation Blueprints:</strong> Copy drop-in browser Canvas/<code>OffscreenCanvas</code> functions and Node.js <code>resvg-js</code> + <code>sharp</code> CI pipelines for batch icon and Open Graph card generation.</li>
+          </ul>
+        </div>
+
+        <figure class="article-figure">
+          <img src="/assets/articles/convert-svg-to-jpg-webp-and-avif-guide.jpg"
+               alt="Precision vector-to-raster transformation workbench illustrating crisp SVG geometry converting into layered JPG, WebP, and AVIF pixel matrices on a dark technical grid"
+               width="1200" height="675"
+               fetchpriority="high" decoding="async">
+          <figcaption>Figure 1: Precision client-side rasterization pipeline translating resolution-independent SVG paths into alpha-composited JPG, WebP, and AVIF pixel grids.</figcaption>
+        </figure>
+
+        <section id="section-why-converter-fails">
+          <h2>1. Why Converting SVG to JPG, WebP &amp; AVIF Breaks Without Matte &amp; DPI Control</h2>
+          <p><strong>Short Answer:</strong> Naive <strong>svg to jpg</strong> and <strong>svg to webp</strong> scripts fail in production because they rasterize at tiny native <code>24x24</code> viewBox dimensions, leave <code>currentColor</code> unresolved in standalone Blob URLs, and strip alpha bytes without drawing an opaque background matte first.</p>
+
+          <p>On paper, turning an SVG file into a raster image sounds trivial: load the markup into an image element, paint it onto a canvas, and call an encoder. Yet developers who search for ways to <strong>convert svg to jpg</strong> or <strong>convert svg to webp</strong> quickly hit four frustrating failure modes that ruin social cards, product thumbnails, CMS uploads, and email newsletter graphics.</p>
+
+          <p>The first failure is microscopic output resolution. Every icon across major open-source sets—from Lucide's 1,979 icons and Heroicons' 1,297 icons to Tabler's 6,324 icons—declares a compact logical grid such as <code>viewBox="0 0 24 24"</code> or <code>0 0 16 16</code>. If a naive converter reads intrinsic SVG dimensions literally and creates a 24-by-24 pixel bitmap, passing that bitmap through lossy JPEG or WebP compression produces an unrecognizable smear of macroblocks. Even at 100% quality, a 24px raster cannot survive scaling inside a hero banner, presentation slide, or 300 DPI print layout.</p>
+
+          <p>The second failure is the infamous black-background bug when converting a <strong>svg transparent background to jpg</strong>. Because JPEG has no alpha channel, any transparent pixel initialized to zero in RGBA memory (<code>0, 0, 0, 0</code>) loses its zero alpha component and snaps to opaque black (<code>0, 0, 0, 255</code>) during YCbCr conversion. Black vector icons painted onto transparent canvases instantly vanish into a pitch-black square.</p>
+
+          <p>The third failure is silent paint loss on <code>currentColor</code> icons. Inside a live webpage, inline SVGs inherit CSS <code>color</code> from their parent button or heading. Once you serialize that SVG into a standalone <code>image/svg+xml</code> Blob URL for Canvas decoding, the SVG enters an isolated browsing context with zero access to page stylesheets. Every <code>stroke="currentColor"</code> and <code>fill="currentColor"</code> falls back to browser default black, regardless of whether the icon was styled electric lime or white on screen.</p>
+
+          <p>The fourth failure is privacy leakage and codec mismatch. Uploading proprietary company logos, pre-release UI diagrams, or customer badges to random web-based conversion farms exposes internal assets to third-party storage logs—and many legacy server tools still output bloated JPEGs with heavy 4:2:0 chroma bleeding instead of modern <strong>svg to avif</strong> or WebP formats.</p>
+
+          <h3>Where Raster Exports Remain Mandatory in 2026 Production Pipelines</h3>
+          <p>Even in modern vector-first design systems, engineers still need deterministic <strong>convert svg to jpg</strong> and <strong>convert svg to webp</strong> workflows across five core delivery channels where raw <code>.svg</code> files are either blocked, poorly supported, or rejected by external validators:</p>
+          <ul>
+            <li><strong>Social Meta &amp; Open Graph Previews:</strong> X (Twitter), LinkedIn, Slack, Discord, and WhatsApp link unfurlers ignore <code>&lt;meta property="og:image" content="...svg"&gt;</code>. Social crawlers require <code>1200x630</code> or <code>1200x675</code> JPEG, WebP, or PNG cards.</li>
+            <li><strong>Transactional Email Clients:</strong> Gmail, Outlook desktop (Word rendering engine), and Apple Mail strip or block inline and external SVG attachments for security reasons, forcing product notification badges and brand headers into opaque JPEGs or high-DPI WebP/PNG assets.</li>
+            <li><strong>E-Commerce Marketplaces &amp; Legacy CMS Portals:</strong> Platforms such as Shopify metafields, Amazon Seller listings, WordPress classic uploaders, and print-on-demand portals block XML uploads to mitigate stored XSS risks and require JPG or WebP files.</li>
+            <li><strong>Pitch Decks, Keynote &amp; Print Proofs:</strong> Office suites and commercial prepress workflows frequently flatten vector emblems into 300 DPI JPEG or TIFF bitmaps so typography and custom strokes render identically across locked corporate machines.</li>
+          </ul>
+        </section>
+
+        <section id="section-format-shootout">
+          <h2>2. Format Shootout: SVG vs. JPG vs. WebP vs. AVIF Compression &amp; Alpha Math</h2>
+          <p><strong>Short Answer:</strong> Keep UI icons as inline SVG whenever possible, choose <strong>WebP</strong> when you need universal raster transparency and sharp flat-color edges, upgrade to <strong>AVIF</strong> for maximum byte savings on large vector illustrations, and use <strong>JPG</strong> exclusively when legacy email, print, or upload systems mandate opaque RGB bitmaps.</p>
+
+          <p>Choosing between <strong>svg to jpeg</strong>, <strong>svg to webp</strong>, and <strong>svg to avif</strong> depends on how each codec handles flat color regions, high-contrast stroke edges, alpha channels, and pixel buffer math. Vector graphics differ fundamentally from camera photographs: instead of smooth organic gradients and sensor noise, SVG icons and diagrams contain razor-sharp edges, diagonal curves, and large uniform color fields.</p>
+
+          <div class="formula-card">
+            <div class="formula-title">Uncompressed RGBA Pixel Buffer Memory &amp; Lossy Ratio</div>
+            <div class="formula-body">bufferBytes = (width * scale) * (height * scale) * 4 &nbsp;|&nbsp; deltaPct = ((outBytes - inBytes) / inBytes) * 100</div>
+            <div class="formula-desc">A <code>24x24</code> SVG upscaled <code>4x</code> with <code>32px</code> padding allocates a <code>160x160</code> buffer (102,400 raw RGBA bytes) before JPEG DCT, WebP VP8/VP8L, or AVIF AV1 block encoding compresses the stream.</div>
+          </div>
+
+          <p>Benchmarking representative assets from the <a href="/stats/">IconStash 28-library open catalog</a> (134,701 total indexed SVG icons across 16 categories, where 127,291 icons or 94.5% carry permissive MIT, Apache 2.0, ISC, or CC0 licenses) reveals sharp structural trade-offs when vector artwork is rasterized at <code>512x512</code> and <code>1200x675</code> output dimensions:</p>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Target Format</th>
+                  <th scope="col">Alpha Channel</th>
+                  <th scope="col">512px Icon Size (Q=85)</th>
+                  <th scope="col">1200x675 Illustration</th>
+                  <th scope="col">Best Production Use Case</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Source SVG (Vector)</strong></td>
+                  <td>Full Native Alpha</td>
+                  <td>0.3 KB – 1.8 KB</td>
+                  <td>4 KB – 28 KB</td>
+                  <td>UI icons, responsive web logos, interactive charts</td>
+                </tr>
+                <tr>
+                  <td><strong>JPEG (<code>image/jpeg</code>)</strong></td>
+                  <td>None (Requires Matte)</td>
+                  <td>14 KB – 29 KB</td>
+                  <td>62 KB – 135 KB</td>
+                  <td>Email headers, legacy CMS uploads, opaque print proofs</td>
+                </tr>
+                <tr>
+                  <td><strong>WebP (<code>image/webp</code>)</strong></td>
+                  <td>8-bit Alpha + Lossy/Lossless</td>
+                  <td>5 KB – 14 KB</td>
+                  <td>28 KB – 68 KB</td>
+                  <td>Universal web cards, transparent app thumbnails, OG fallbacks</td>
+                </tr>
+                <tr>
+                  <td><strong>AVIF (<code>image/avif</code>)</strong></td>
+                  <td>8/10/12-bit Alpha</td>
+                  <td>3.5 KB – 10 KB</td>
+                  <td>19 KB – 46 KB</td>
+                  <td>Hero banners, high-density illustrations, modern CDN pipelines</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Why Vector Edges Expose JPEG DCT Ringing Faster Than Photos</h3>
+          <p>JPEG compresses 8×8 pixel blocks using Discrete Cosine Transform (DCT) frequency quantization. When a crisp 2px lime vector stroke intersects a solid dark or white background, the luminance jumps discontinuously across a single pixel boundary—generating high-frequency DCT coefficients. Dropping quality below 80% discards those high-frequency coefficients and produces visible "mosquito noise" halos around icon contours. By contrast, WebP supports intra-frame prediction modes (plus a lossless VP8L mode) tuned for sharp graphic edges, and AVIF uses variable block sizes from 4×4 up to 128×128 with directional intra-prediction that models clean diagonal strokes far more accurately.</p>
+
+          <h3>Comparing IconStash Library Complexity Before Rasterization</h3>
+          <p>Not every SVG compresses identically once rasterized. Thin 1.5px or 2px outline sets—such as <strong>Lucide</strong> (1,979 ISC icons), <strong>Tabler Icons</strong> (6,324 MIT icons), and <strong>Iconoir</strong> (2,020 MIT icons)—contain sparse high-contrast lines over large uniform backgrounds, making WebP and AVIF dramatically smaller than JPEG. Dense multi-tone or solid glyph sets—such as <strong>Fluent UI Icons</strong> (20,170 MIT icons), <strong>Material Symbols</strong> (18,547 Apache 2.0 icons), <strong>Material Design Icons</strong> (14,001 Apache 2.0 icons), and <strong>Phosphor</strong> (9,198 MIT icons)—benefit strongly from 2x or 3x oversampling prior to lossy encoding so curved corners retain clean subpixel anti-aliasing. Meanwhile, brand-logo catalogs like <strong>Simple Icons</strong> (3,714 CC0 icons) and multi-style collections like <strong>Huge Icons</strong> (5,115 MIT icons) or <strong>Solar Icons</strong> (7,410 CC BY 4.0 icons) often require brand-matched background mattes when exported for partner directories or slide decks. If you only need lossless raster icons with full transparency, see our companion <a href="/articles/convert-svg-to-png-javascript-guide/">SVG to PNG JavaScript guide</a> and <a href="/articles/svg-vs-png-complete-guide/">SVG vs PNG benchmark guide</a>.</p>
+
+          <h3>Lossy WebP vs. Lossless VP8L &amp; AVIF Quantizer Behavior on Flat Vectors</h3>
+          <p>When calling <code>canvas.toBlob(cb, 'image/webp', quality)</code>, browsers invoke the lossy VP8 encoder whenever <code>quality &lt; 1</code>. For vector graphics featuring solid flat fills and crisp diagonal geometry, setting WebP quality between <code>0.84</code> and <code>0.92</code> keeps intra-predicted 16×16 macroblocks razor-clean while discarding invisible quantization noise. Note that AVIF uses an inverted internal quantizer scale (<code>cqLevel</code> 0–63 mapped from the 0.0–1.0 quality argument): small vector emblems at <code>512x512</code> encode up to 40% smaller in AVIF than WebP, though encoding time on CPU rises from ~6 ms (JPEG/WebP) to ~45–120 ms (AVIF) depending on canvas dimensions.</p>
+        </section>
+
+        <section id="section-alpha-matte">
+          <h2>3. How Transparent SVG Backgrounds Turn Black in JPEG (And How Matte Compositing Fixes It)</h2>
+          <p><strong>Short Answer:</strong> To convert an <strong>svg transparent background to jpg</strong> without black artifacts, always fill the Canvas with an opaque matte color (<code>ctx.fillStyle = matteHex; ctx.fillRect(0, 0, w, h)</code>) before calling <code>ctx.drawImage(svgImg, ...)</code>, or set <code>destination-over</code> compositing if rendering onto an existing buffer.</p>
+
+          <p>Understanding alpha premultiplication and channel dropping prevents one of the oldest bugs in web graphics engineering. An HTML5 <code>&lt;canvas&gt;</code> initializes every pixel to transparent black: red=0, green=0, blue=0, alpha=0. When your SVG contains no full-bleed background <code>&lt;rect&gt;</code>, every empty pixel outside the vector paths keeps that <code>rgba(0, 0, 0, 0)</code> state. Even semi-transparent anti-aliased edge pixels along a dark charcoal stroke hold premultiplied dark RGB values with fractional alpha (e.g., <code>0.35</code>).</p>
+
+          <p>If you immediately invoke <code>canvas.toBlob(cb, 'image/jpeg', 0.92)</code>, the JPEG encoder discards the fourth byte (alpha) from every pixel. Every <code>(0, 0, 0, 0)</code> pixel becomes <code>(0, 0, 0)</code>—solid jet black. Even worse, if a white or light-colored icon was drawn with soft anti-aliased edges over transparent pixels, those semi-transparent edge pixels blend against black instead of white, leaving an ugly dark fringe around every curve.</p>
+
+          <pre><code>// SAFE COMPOSITING: Draw opaque matte BEFORE rasterizing SVG onto Canvas
+function renderSvgWithMatte(ctx, svgImg, width, height, padPx, format, matte) {
+  ctx.clearRect(0, 0, width, height);
+
+  // JPEG lacks an alpha channel: enforce opaque matte (fallback #FFFFFF)
+  const needsOpaqueMatte = format === 'image/jpeg' || matte !== 'transparent';
+  if (needsOpaqueMatte) {
+    ctx.fillStyle = matte === 'transparent' ? '#FFFFFF' : matte;
+    ctx.fillRect(0, 0, width, height);
+  }
+
+  // Draw SVG inside padded safe box preserving aspect ratio
+  const innerW = Math.max(1, width - padPx * 2);
+  const innerH = Math.max(1, height - padPx * 2);
+  ctx.drawImage(svgImg, padPx, padPx, innerW, innerH);
+}</code></pre>
+
+          <h3>Matte Selection Rules for Dark Mode, Light Mode &amp; Social Cards</h3>
+          <ul>
+            <li><strong>Pure White Matte (<code>#FFFFFF</code>):</strong> Ideal for PDFs, e-commerce product thumbnails, documentation embeds, and light-themed SaaS emails. Avoid pairing a white matte with white-stroked icons unless you recolor strokes first.</li>
+            <li><strong>Pure Dark Matte (<code>#0A0A0A</code> or <code>#0F172A</code>):</strong> Ideal for developer dark-mode blog cards, neon/electric-lime logos, and terminal-themed graphics.</li>
+            <li><strong>Custom Brand Matte:</strong> Match your exact landing-page card surface (such as <code>#1E293B</code> Slate or <code>#FEF3C7</code> Cream) so a JPEG asset blends seamlessly into newsletters or external CMS templates that strip PNG/WebP transparency.</li>
+            <li><strong>True Alpha Transparency (WebP / AVIF only):</strong> Skip <code>ctx.fillRect()</code> entirely when exporting to <code>image/webp</code> or <code>image/avif</code> with Transparent selected so outer margins remain 100% alpha-clear.</li>
+          </ul>
+        </section>
+
+        <section id="section-architecture-diagram">
+          <h2>4. Figure 2: Client-Side SVG-to-Raster Canvas &amp; Codec Pipeline</h2>
+          <p><strong>Short Answer:</strong> A reliable browser SVG converter routes untrusted XML through <code>DOMParser</code> sanitization, injects explicit pixel dimensions and resolved <code>currentColor</code> values, composites optional opaque mattes on an upscaled Canvas, and encodes via native <code>canvas.toBlob()</code> with runtime codec fallback.</p>
+
+          <p>Figure 2 maps the exact four-stage client-side architecture implemented in the interactive studio below. Every transformation occurs inside local browser memory with zero server uploads.</p>
+
+          <figure class="article-figure">
+            <svg viewBox="0 0 960 320" width="960" height="320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2: Client-Side SVG to JPG, WebP and AVIF Rasterization Pipeline">
+              <rect width="960" height="320" fill="#0D0D0D" rx="8" stroke="#222222" stroke-width="1"></rect>
+              <defs>
+                <marker id="convArrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+                  <polygon points="0 0, 8 3, 0 6" fill="#C1DD2D"></polygon>
+                </marker>
+              </defs>
+
+              <g transform="translate(24, 40)">
+                <rect width="196" height="240" fill="#141414" stroke="#262626" rx="6"></rect>
+                <text x="98" y="32" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE 1: SANITIZE</text>
+                <text x="98" y="56" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">XML &amp; Paint Prep</text>
+                <rect x="18" y="78" width="160" height="28" fill="#1C1C1C" rx="4"></rect>
+                <text x="98" y="96" fill="#A3A3A3" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">DOMParser('image/svg+xml')</text>
+                <text x="98" y="136" fill="#CCCCCC" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">Strip Script &amp; External URLs</text>
+                <text x="98" y="156" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Resolve currentColor</text>
+                <rect x="18" y="182" width="160" height="28" fill="#1C1C1C" rx="4" stroke="#C1DD2D" stroke-width="0.6"></rect>
+                <text x="98" y="200" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Inject W/H + xmlns</text>
+                <text x="98" y="228" fill="#9CA3AF" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Prevent Canvas Taint</text>
+              </g>
+
+              <line x1="220" y1="160" x2="250" y2="160" stroke="#C1DD2D" stroke-width="2" marker-end="url(#convArrow)"></line>
+
+              <g transform="translate(258, 40)">
+                <rect width="196" height="240" fill="#141414" stroke="#262626" rx="6"></rect>
+                <text x="98" y="32" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE 2: DECODE</text>
+                <text x="98" y="56" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">Blob Image Decode</text>
+                <rect x="18" y="78" width="160" height="28" fill="#1C1C1C" rx="4"></rect>
+                <text x="98" y="96" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">URL.createObjectURL(blob)</text>
+                <text x="98" y="136" fill="#CCCCCC" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">Async img.decode()</text>
+                <text x="98" y="156" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">1x–4x / 300 DPI Target</text>
+                <rect x="18" y="182" width="160" height="28" fill="#1C1C1C" rx="4" stroke="#38BDF8" stroke-width="0.6"></rect>
+                <text x="98" y="200" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Revoke Object URL</text>
+                <text x="98" y="228" fill="#9CA3AF" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Zero Memory Leaks</text>
+              </g>
+
+              <line x1="454" y1="160" x2="484" y2="160" stroke="#C1DD2D" stroke-width="2" marker-end="url(#convArrow)"></line>
+
+              <g transform="translate(492, 40)">
+                <rect width="196" height="240" fill="#141414" stroke="#262626" rx="6"></rect>
+                <text x="98" y="32" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE 3: COMPOSITE</text>
+                <text x="98" y="56" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">Matte &amp; Padding Layer</text>
+                <rect x="18" y="78" width="160" height="28" fill="#1C1C1C" rx="4"></rect>
+                <text x="98" y="96" fill="#FBBF24" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">fillRect(matte) if JPG</text>
+                <text x="98" y="136" fill="#CCCCCC" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">Alpha-Safe Background</text>
+                <text x="98" y="156" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">imageSmoothingQuality: high</text>
+                <rect x="18" y="182" width="160" height="28" fill="#1C1C1C" rx="4" stroke="#FBBF24" stroke-width="0.6"></rect>
+                <text x="98" y="200" fill="#FBBF24" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">drawImage + Safe Pad</text>
+                <text x="98" y="228" fill="#9CA3AF" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Crisp Anti-Aliasing</text>
+              </g>
+
+              <line x1="688" y1="160" x2="718" y2="160" stroke="#C1DD2D" stroke-width="2" marker-end="url(#convArrow)"></line>
+
+              <g transform="translate(726, 40)">
+                <rect width="210" height="240" fill="#141414" stroke="#262626" rx="6"></rect>
+                <text x="105" y="32" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE 4: ENCODE</text>
+                <text x="105" y="56" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">Lossy Blob &amp; Data URL</text>
+                <rect x="18" y="78" width="174" height="28" fill="#1C1C1C" rx="4"></rect>
+                <text x="105" y="96" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">canvas.toBlob(mime, Q)</text>
+                <text x="105" y="136" fill="#CCCCCC" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">JPEG / WebP / AVIF</text>
+                <text x="105" y="156" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Live Codec Probe</text>
+                <rect x="18" y="182" width="174" height="28" fill="#1C1C1C" rx="4" stroke="#C1DD2D" stroke-width="0.6"></rect>
+                <text x="105" y="200" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Download + Base64 URI</text>
+                <text x="105" y="228" fill="#9CA3AF" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Offline Export</text>
+              </g>
+            </svg>
+            <figcaption>Figure 2: Four-stage client-side SVG-to-raster pipeline covering XML sanitization, Blob decoding, alpha-matte compositing, and native JPEG/WebP/AVIF encoding.</figcaption>
+          </figure>
+        </section>
+
+        <section id="section-interactive-converter">
+          <h2>5. Interactive SVG to JPG, WebP &amp; AVIF Converter Studio</h2>
+          <p><strong>Short Answer:</strong> Paste any SVG snippet or load a local <code>.svg</code> file below to choose your output format (<code>JPEG</code>, <code>WebP</code>, or <code>AVIF</code>), composite a transparent or opaque matte background, tune 1x–4x or 300 DPI pixel scale, adjust quality, inspect live byte telemetry, and download offline.</p>
+
+          <p>Every conversion runs natively inside your browser's HTML5 Canvas engine. Notice how selecting <code>JPEG</code> automatically protects transparent regions with a white matte fallback (instead of black), and how the live codec detector verifies whether your browser supports native <code>image/avif</code> and <code>image/webp</code> encoding in <code>canvas.toBlob()</code>.</p>
+
+          <div class="interactive-sandbox" id="interactive-svg-converter-studio">
+            <div class="sandbox-header">
+              <div class="sandbox-title">
+                <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1DD2D" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <span>Client-Side SVG to JPG, WebP &amp; AVIF Converter</span>
+              </div>
+              <span class="sandbox-badge">100% Offline Canvas Engine</span>
+            </div>
+
+            <div class="sandbox-controls">
+              <div class="control-row">
+                <label for="conv-preset-select">SVG Artwork Preset</label>
+                <select id="conv-preset-select" class="control-select">
+                  <option value="transparent-icon" selected>Transparent Icon (currentColor)</option>
+                  <option value="brand-badge">Multi-Color Brand Badge</option>
+                  <option value="ui-diagram">Complex UI Card Illustration</option>
+                  <option value="sharp-emblem">High-Detail Architectural Crest</option>
+                </select>
+              </div>
+
+              <div class="control-row">
+                <label for="conv-format-select">Target Raster Format</label>
+                <select id="conv-format-select" class="control-select">
+                  <option value="image/jpeg" selected>JPEG (.jpg — Opaque Matte)</option>
+                  <option value="image/webp">WebP (.webp — Alpha + Compact)</option>
+                  <option value="image/avif">AVIF (.avif — Ultra Compression)</option>
+                </select>
+              </div>
+
+              <div class="control-row">
+                <label for="conv-matte-select">Background Matte Composite</label>
+                <select id="conv-matte-select" class="control-select">
+                  <option value="transparent">Transparent (WebP / AVIF only)</option>
+                  <option value="#FFFFFF" selected>Pure White (#FFFFFF)</option>
+                  <option value="#0A0A0A">Obsidian Dark (#0A0A0A)</option>
+                  <option value="custom">Custom Hex Color</option>
+                </select>
+              </div>
+
+              <div class="control-row">
+                <label for="conv-matte-hex">Custom Matte Hex (#RRGGBB)</label>
+                <input type="text" id="conv-matte-hex" class="control-input" value="#1E293B" maxlength="7" spellcheck="false">
+              </div>
+
+              <div class="control-row">
+                <label for="conv-scale-select">Resolution Scale Multiplier</label>
+                <select id="conv-scale-select" class="control-select">
+                  <option value="1">1x (Base Size)</option>
+                  <option value="2" selected>2x (Retina HiDPI)</option>
+                  <option value="3">3x (Ultra Sharp)</option>
+                  <option value="4">4x (Print / Asset Master)</option>
+                </select>
+              </div>
+
+              <div class="control-row">
+                <label for="conv-width-input">Custom Base Width (px)</label>
+                <input type="number" id="conv-width-input" class="control-input" min="16" max="2048" value="256">
+              </div>
+
+              <div class="control-row">
+                <label for="conv-height-input">Custom Base Height (px)</label>
+                <input type="number" id="conv-height-input" class="control-input" min="16" max="2048" value="256">
+              </div>
+
+              <div class="control-row">
+                <label for="conv-padding-slider">Safe-Zone Padding (<span id="conv-padding-val">16px</span>)</label>
+                <input type="range" id="conv-padding-slider" class="control-input" min="0" max="32" step="2" value="16">
+              </div>
+
+              <div class="control-row">
+                <label for="conv-quality-slider">Lossy Encoding Quality (<span id="conv-quality-val">90%</span>)</label>
+                <input type="range" id="conv-quality-slider" class="control-input" min="10" max="100" step="2" value="90">
+              </div>
+
+              <div class="control-row">
+                <label for="conv-file-input">Load Local .svg File</label>
+                <input type="file" id="conv-file-input" class="control-input" accept=".svg,image/svg+xml">
+              </div>
+            </div>
+
+            <div class="checkbox-row">
+              <label class="checkbox-pill" for="conv-dpi300-toggle">
+                <input type="checkbox" id="conv-dpi300-toggle">
+                <span>300 DPI Print Scale (3.125x over 96 DPI)</span>
+              </label>
+              <label class="checkbox-pill" for="conv-frame-toggle">
+                <input type="checkbox" id="conv-frame-toggle" checked>
+                <span>Show Matte &amp; Padding Bleed Guides</span>
+              </label>
+            </div>
+
+            <div class="control-row">
+              <label for="conv-code-input">Input SVG Markup (Paste or Edit Live)</label>
+              <textarea id="conv-code-input" class="control-textarea" spellcheck="false"></textarea>
+            </div>
+
+            <div class="preview-stage-container">
+              <svg id="conv-live-canvas" viewBox="0 0 760 440" width="760" height="440" xmlns="http://www.w3.org/2000/svg" tabindex="0" role="graphics-document" aria-label="Interactive SVG to JPG, WebP and AVIF Export Preview Stage">
+              </svg>
+            </div>
+
+            <div class="stats-readout-box" aria-live="polite">
+              <div class="stat-item">
+                <span class="stat-label">Input SVG Bytes</span>
+                <span class="stat-val" id="conv-stat-in-bytes">342 B</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Output Raster Bytes</span>
+                <span class="stat-val highlight" id="conv-stat-out-bytes">18.4 KB</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Delta %</span>
+                <span class="stat-val" id="conv-stat-delta">+5280%</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Pixel Dimensions</span>
+                <span class="stat-val" id="conv-stat-dims">512×512 px</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Alpha / Matte</span>
+                <span class="stat-val highlight" id="conv-stat-matte">Opaque #FFFFFF</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Codec Support</span>
+                <span class="stat-val highlight" id="conv-stat-codec">image/jpeg Ready</span>
+              </div>
+            </div>
+
+            <div class="action-btn-row">
+              <button type="button" class="secondary-btn" id="conv-reset-btn">Reset Pan &amp; Zoom</button>
+              <button type="button" class="secondary-btn" id="conv-copy-dataurl-btn">Copy Data URL</button>
+              <button type="button" class="copy-btn" id="conv-download-btn">
+                <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download JPG / WebP / AVIF</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="section-dpi-scaling">
+          <h2>6. Choosing Resolution Scaling (1x–4x), 300 DPI Print Math &amp; Padding Safe Zones</h2>
+          <p><strong>Short Answer:</strong> Always scale icons up to at least <code>2x</code>–<code>4x</code> (or <code>512px</code>+ for thumbnails) before rasterizing to JPEG, WebP, or AVIF, and multiply CSS base pixels by <code>3.125</code> (<code>300 / 96</code>) when preparing 300 DPI print deliverables.</p>
+
+          <p>Unlike PNG icon sprites designed for fixed 16px or 24px UI slots, JPG, WebP, and AVIF files are most commonly exported for hero thumbnails, slide decks, social Open Graph previews (<code>1200x630</code> or <code>1200x675</code>), CMS article headers, and print collateral. Because SVG paths are mathematically infinite, rendering directly into a larger destination pixel buffer gives you razor-sharp curves with zero upscaling blur.</p>
+
+          <div class="formula-card">
+            <div class="formula-title">Physical Print DPI to Canvas Pixel Formula</div>
+            <div class="formula-body">pixelSize = physicalInches * targetDPI = cssPixels * (targetDPI / 96)</div>
+            <div class="formula-desc">Because W3C CSS pixels assume a reference density of <code>96 px/in</code>, a <code>4in x 4in</code> vector emblem (<code>384 x 384 CSS px</code>) requires <code>1200 x 1200</code> raster pixels at <code>300 DPI</code> (<code>3.125x</code> multiplier).</div>
+          </div>
+
+          <h3>Why Padding Matters When Rasterizing SVG Strokes</h3>
+          <p>Across icon libraries such as Lucide, Tabler, and Remix Icons, outer stroke paths frequently touch coordinate <code>2</code> or even <code>1</code> on a <code>24x24</code> grid with <code>stroke-width="2"</code>. Since SVG strokes center evenly on path coordinates, the outer half-stroke reaches coordinate <code>0</code>—touching the outer boundary of the <code>viewBox</code>. Adding <code>8px</code> to <code>32px</code> of canvas padding around the rendered vector guarantees two things: anti-aliased edge pixels never clip against the raster boundary, and JPEG 8×8 compression blocks have clean margin space around high-contrast borders instead of wrapping across image wraparound edges.</p>
+
+          <h3>Handling Non-Square Aspect Ratios Without Stretching</h3>
+          <p>When a wide horizontal logo (such as <code>viewBox="0 0 240 60"</code>) is placed onto a square <code>512x512</code> canvas, calling <code>ctx.drawImage(img, 0, 0, 512, 512)</code> squashes the wordmark vertically by 4×. Always compute uniform containment scaling using <code>Math.min(innerW / vbW, innerH / vbH)</code> and center the resulting rectangle along the shorter axis, mirroring SVG's native <code>preserveAspectRatio="xMidYMid meet"</code> behavior.</p>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Export Target</th>
+                  <th scope="col">Recommended Pixel Size</th>
+                  <th scope="col">Scale / DPI Basis</th>
+                  <th scope="col">Recommended Format &amp; Matte</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>UI Card / Article Thumbnail</strong></td>
+                  <td><code>512x512</code> or <code>800x600</code></td>
+                  <td>2x–3x over base CSS box</td>
+                  <td>WebP (Q=88, Transparent or Surface Matte)</td>
+                </tr>
+                <tr>
+                  <td><strong>Open Graph &amp; Social Share Card</strong></td>
+                  <td><code>1200x675</code> or <code>1200x630</code></td>
+                  <td>16:9 / 1.91:1 full-bleed</td>
+                  <td>JPEG (Q=90, Brand Matte) or WebP</td>
+                </tr>
+                <tr>
+                  <td><strong>Retina Hero Illustration</strong></td>
+                  <td><code>1920x1080</code></td>
+                  <td>2x desktop viewport</td>
+                  <td>AVIF (Q=76) with WebP fallback</td>
+                </tr>
+                <tr>
+                  <td><strong>300 DPI Print Emblem (4×4 in)</strong></td>
+                  <td><code>1200x1200</code></td>
+                  <td><code>3.125x</code> (300 / 96 DPI)</td>
+                  <td>JPEG (Q=95, White <code>#FFFFFF</code> Matte)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="section-quality-subsampling">
+          <h2>7. Tuning Lossy Quality, Chroma Subsampling &amp; Sharp Edge Preservation</h2>
+          <p><strong>Short Answer:</strong> Set JPEG quality between <code>88%</code> and <code>95%</code> to tame 4:2:0 chroma bleeding on colored strokes, use <code>82%–92%</code> for WebP UI graphics, and use <code>68%–82%</code> for AVIF where 10-bit transform blocks keep flat vector fills clean at half the file size.</p>
+
+          <p>One of the least understood reasons an <strong>svg to jpg</strong> export looks washed out compared to the original vector is chroma subsampling. Standard browser JPEG encoders convert RGB into luminance (Y) and chrominance (Cb, Cr), then downsample Cb and Cr by 2× horizontally and 2× vertically (<code>4:2:0</code>). While human eyes barely notice halved color resolution in photographs of trees or faces, a thin crimson (<code>#EF4444</code>) or electric lime (<code>#C1DD2D</code>) vector icon drawn over a dark background loses 75% of its color precision along diagonal edges.</p>
+
+          <ul>
+            <li><strong>JPEG Sweet Spot (88%–95%):</strong> Raising quality above 88% preserves luminance contrast along stroke boundaries and minimizes DCT ringing. Dropping below 70% introduces visible gray dust around black-on-white typography.</li>
+            <li><strong>WebP Sweet Spot (82%–92%):</strong> Lossy WebP still uses 4:2:0 YUV chroma subsampling internally, yet its adaptive block quantization and deblocking filter suppress mosquito ringing substantially better than legacy JPEG. For crisp icon stickers with flat colors and alpha transparency, WebP consistently beats JPEG by 40% to 65% in byte weight.</li>
+            <li><strong>AVIF Sweet Spot (68%–82%):</strong> Powered by AV1 intra-coding, AVIF maintains remarkably sharp edges even below 75% quality. Avoid setting AVIF quality to 100% in browser encoders unless testing lossless parity, as encoding latency spikes sharply above 92% with negligible visual gain.</li>
+          </ul>
+
+          <div class="warning-box">
+            <div class="warning-title">Avoid Converting Tiny 16px/24px Icons to Lossy JPEG for Inline UI</div>
+            <p>Never replace inline <code>&lt;svg&gt;</code> UI icons (300–600 bytes) with <code>24x24</code> JPEGs (2–5 KB). You pay 5×–10× more bytes per icon, lose infinite HiDPI sharpness, break CSS <code>currentColor</code> dark mode, and trigger extra HTTP round-trips. Reserve raster conversion for social Open Graph cards, email newsletters, third-party CMS uploads, and printable assets.</p>
+          </div>
+        </section>
+
+        <section id="section-codecs-automation">
+          <h2>8. Browser Codec Support, OffscreenCanvas Batching &amp; Node.js Automation</h2>
+          <p><strong>Short Answer:</strong> Browser <code>HTMLCanvasElement.toBlob()</code> universally encodes <code>image/jpeg</code> and <code>image/webp</code>, while <code>image/avif</code> support varies by browser build—so production client converters must probe MIME fidelity at runtime, and server/CI pipelines should pair <code>@resvg/resvg-js</code> with <code>sharp</code>.</p>
+
+          <p>An often-overlooked specification quirk in HTML5 Canvas is silent MIME fallback: if you call <code>canvas.toBlob(cb, 'image/avif', 0.8)</code> in a browser that lacks a built-in AVIF encoder, the spec does not throw an exception—it silently returns a <code>image/png</code> Blob instead! Always inspect <code>blob.type === requestedMime</code> after probing a 2×2 test canvas so your UI and telemetry report accurate codec support rather than falsely claiming AVIF output.</p>
+
+          <pre><code>// Reliable Runtime Codec Probe + Async SVG-to-Raster Export
+export async function probeCanvasEncoder(mimeType) {
+  const testCanvas = document.createElement('canvas');
+  testCanvas.width = 2;
+  testCanvas.height = 2;
+  return new Promise((resolve) => {
+    if (!testCanvas.toBlob) return resolve(false);
+    testCanvas.toBlob(
+      (blob) => resolve(Boolean(blob && blob.type === mimeType)),
+      mimeType,
+      0.8
+    );
+  });
+}
+
+// Node.js CI Batch Pipeline: @resvg/resvg-js + sharp (JPEG / WebP / AVIF)
+import { Resvg } from '@resvg/resvg-js';
+import sharp from 'sharp';
+
+export async function convertSvgBuffer(svgString, { width = 1024, matte = '#FFFFFF' } = {}) {
+  const resvg = new Resvg(svgString, { fitTo: { mode: 'width', value: width } });
+  const pngBuffer = resvg.render().asPng();
+
+  const jpg = await sharp(pngBuffer).flatten({ background: matte }).jpeg({ quality: 92, chromaSubsampling: '4:4:4' }).toBuffer();
+  const webp = await sharp(pngBuffer).webp({ quality: 88, alphaQuality: 100 }).toBuffer();
+  const avif = await sharp(pngBuffer).avif({ quality: 75, effort: 5 }).toBuffer();
+  return { jpg, webp, avif };
+}</code></pre>
+
+          <p>Notice how server-side <code>sharp</code> lets you pass <code>chromaSubsampling: '4:4:4'</code> when exporting high-contrast vector graphics to JPEG—eliminating colored stroke softening altogether when file size permits. When exporting batches of 50 or more icon cards directly inside a browser admin dashboard, offload rasterization into a dedicated Web Worker using <code>OffscreenCanvas</code> and <code>createImageBitmap()</code> (falling back to main-thread Canvas only for Safari versions lacking SVG-to-bitmap worker decoding). Processing conversions inside a worker keeps the main UI thread locked at 60 FPS even while generating multi-megapixel 4x or 300 DPI assets. For low-level Canvas drawing rules, security taint mechanics, and multi-worker rasterization patterns, inspect our <a href="/articles/how-to-render-svg-on-canvas-guide/">SVG on HTML5 Canvas performance guide</a>, <a href="/articles/convert-svg-to-png-javascript-guide/">SVG to PNG JavaScript guide</a>, and <a href="/Glossary/icon-file-formats-glossary/">Icon File Formats Glossary</a>.</p>
+
+          <h3>Progressive JPEG vs. Baseline Canvas Output &amp; Caching Headers</h3>
+          <p>Browsers encode <code>canvas.toBlob(..., 'image/jpeg')</code> strictly as baseline sequential JPEG rather than progressive multi-scan JPEG. For small icon cards under 25 KB, baseline sequential decoding actually finishes faster with slightly fewer bytes than progressive scan headers. For full-width <code>1200x675</code> hero illustrations exceeding 80 KB, consider running a post-export progressive pass in CI via <code>mozjpeg</code> or <code>sharp({ progressive: true })</code> and serving assets with immutable cache headers (<code>Cache-Control: public, max-age=31536000, immutable</code>) alongside content-hashed filenames.</p>
+        </section>
+
+        <section id="section-security-color-checklist">
+          <h2>9. Pre-Export Security, sRGB Color Profiles &amp; Production Checklist</h2>
+          <p><strong>Short Answer:</strong> Before converting third-party SVGs to JPG, WebP, or AVIF, strip embedded <code>&lt;script&gt;</code>, <code>&lt;foreignObject&gt;</code>, and external <code>https://</code> image references to prevent Canvas security tainting, normalize wide-gamut colors to <code>sRGB</code> if targeting older JPEG decoders, and verify matte contrast.</p>
+
+          <p>Even though browsers isolate SVGs loaded inside an <code>&lt;img&gt;</code> or Blob URL from executing scripts, an uncleaned SVG referencing external fonts, stylesheets, or tracking pixels via <code>&lt;image href="https://..."&gt;</code> causes two fatal bugs: first, external assets fail to load inside sandboxed image contexts (leaving blank holes in the exported raster); second, any cross-origin resource without CORS headers taints the HTML5 Canvas and triggers a <code>SecurityError</code> when calling <code>toBlob()</code> or <code>toDataURL()</code>. Running a deterministic <code>DOMParser</code> scrub beforehand—as detailed in our <a href="/articles/svg-security-xss-sanitization-guide/">SVG Security &amp; XSS Sanitization Guide</a>—eliminates Canvas tainting cleanly.</p>
+
+          <h3>Color Profile Normalization, Subpixel Clipping &amp; EXIF/Metadata Hygiene</h3>
+          <p>One hidden benefit of browser-based <code>canvas.toBlob()</code> rasterization is automatic metadata stripping: Canvas encoders output clean sRGB raster streams with zero camera EXIF tags, GPS coordinates, or Adobe XMP authoring breadcrumbs. However, if your source SVG specifies wide-gamut <code>color(display-p3 ...)</code> paints for modern Safari or Chrome displays while exporting to legacy <code>image/jpeg</code>, older email clients and Windows image viewers without ICC profile management may clip neon greens and saturated reds. Testing the exported raster side by side against an sRGB matte—or initializing the Canvas 2D context explicitly with <code>{ colorSpace: 'srgb' }</code>—ensures predictable color fidelity across every device.</p>
+
+          <p>Finally, if your SVG relies on external system fonts inside <code>&lt;text&gt;</code> elements (such as <code>font-family="Inter"</code>), remember that standalone Blob URL images cannot read external <code>@font-face</code> stylesheets hosted on your page. Whenever exporting typographic SVG badges or architectural schematics, either outline display lettering into <code>&lt;path&gt;</code> geometry first or inline a Base64 WOFF2 font rule inside a <code>&lt;style&gt;</code> block prior to Canvas rasterization so glyph widths never shift unexpectedly.</p>
+
+          <div class="takeaway-box">
+            <h3>Production SVG to JPG / WebP / AVIF Export Checklist</h3>
+            <ul>
+              <li>Sanitize input SVG XML with <code>DOMParser('image/svg+xml')</code> and strip external URLs so <code>canvas.toBlob()</code> never throws a tainted-canvas <code>SecurityError</code>.</li>
+              <li>Resolve <code>currentColor</code> fills/strokes to concrete hex colors before Blob serialization so dark-mode icons do not silently rasterize as black.</li>
+              <li>Always composite an opaque background matte (<code>#FFFFFF</code>, <code>#0A0A0A</code>, or brand hex) when exporting to <code>image/jpeg</code> to prevent black alpha corruption.</li>
+              <li>Upscale small <code>24x24</code> UI vectors by <code>2x</code> to <code>4x</code> (or <code>3.125x</code> for 300 DPI print) and add <code>8px–32px</code> padding around outer strokes.</li>
+              <li>Prefer <strong>WebP</strong> or <strong>AVIF</strong> over JPEG whenever transparent edges or steep byte savings matter—or grab pre-normalized vectors directly from <a href="/">IconStash</a>.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="section-faq" class="faq-section">
+          <h2>10. Frequently Asked Questions</h2>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Why does converting a transparent SVG to JPG produce a solid black background?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              JPEG (ISO/IEC 10918-1) has no alpha transparency channel. When an HTML5 Canvas or rasterizer initializes transparent pixels as <code>rgba(0, 0, 0, 0)</code> and drops the alpha byte during JPEG encoding, every transparent pixel becomes solid black <code>rgba(0, 0, 0, 255)</code>. Drawing an opaque matte rectangle such as <code>#FFFFFF</code> beneath the SVG before calling <code>canvas.toBlob</code> fixes the black-box defect completely.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Which raster format is best when converting SVG graphics: JPG, WebP, or AVIF?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              WebP is the safest universal web target because it supports both alpha transparency and crisp lossy/lossless encoding across 97%+ of browsers. AVIF yields 25% to 45% smaller files at equal perceptual quality for large SVG illustrations and social cards, while JPG should be reserved strictly for legacy email clients, CMS portals, or print pipelines requiring opaque RGB images.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How do I convert an SVG to 300 DPI JPG or WebP for print and high-density screens?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Browsers treat CSS pixel dimensions as 96 DPI by default, so achieving 300 DPI physical print density requires multiplying the base vector canvas dimensions by <code>300 / 96 = 3.125x</code> (or <code>4.167x</code> relative to a 72 pt PostScript vector baseline). Render the SVG onto an upscaled Canvas at 1200px to 4096px before encoding to JPG or WebP.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Why do thin SVG strokes look soft or blurry after converting to JPG?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              JPEG uses 4:2:0 chroma subsampling by default in browser encoders, which halves color resolution horizontally and vertically across colored edges against contrasting backgrounds. Converting at 2x to 4x pixel scale, choosing WebP or AVIF, or raising lossy quality above 90% preserves sharp vector edge transitions.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Does every browser support client-side SVG to AVIF export via canvas.toBlob?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Chrome, Edge, Firefox, and modern Safari support decoding AVIF images, while native <code>canvas.toBlob('image/avif')</code> encoding support varies by browser build and OS codecs. A production converter probes <code>canvas.toBlob('image/avif')</code> at runtime and falls back cleanly to WebP or JPEG when the host browser omits an AVIF encoder.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can an SVG using currentColor be converted directly to JPG, WebP, or AVIF?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              When an SVG is serialized into a standalone Blob URL for Image decoding onto an HTML5 Canvas, it leaves the document CSS cascade behind and <code>currentColor</code> defaults to black (<code>#000000</code>). Replacing <code>currentColor</code> or setting an explicit root color attribute before serialization ensures dark-mode and brand-colored icons rasterize accurately.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How can I convert SVG to JPG or WebP offline without uploading proprietary logos?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Use a 100% client-side browser converter powered by <code>DOMParser</code>, Blob URLs, and HTML5 Canvas. Because XML sanitization, alpha compositing, upscaling, and lossy encoding execute inside local browser memory, unreleased brand assets never leave your device.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>What lossy quality setting prevents compression artifacts on SVG text and UI screenshots?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Vector graphics contain sharp high-frequency edges and flat color regions that expose ringing artifacts at low quality levels. For JPEG exports, keep quality between 88% and 95%; for WebP, 82% to 92% preserves razor-sharp edges; and for AVIF, 68% to 82% delivers clean output at a fraction of the byte weight.
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-title">Table of Contents</div>
+          <nav class="toc-nav" aria-label="Table of contents">
+            <a href="#section-why-converter-fails">1. Why Naive Converters Fail</a>
+            <a href="#section-format-shootout">2. SVG vs JPG vs WebP vs AVIF</a>
+            <a href="#section-alpha-matte">3. Fixing Transparent Black Mattes</a>
+            <a href="#section-architecture-diagram">4. Figure 2: Export Pipeline</a>
+            <a href="#section-interactive-converter">5. Live Converter Studio</a>
+            <a href="#section-dpi-scaling">6. DPI Scaling &amp; Safe Padding</a>
+            <a href="#section-quality-subsampling">7. Quality &amp; Chroma Subsampling</a>
+            <a href="#section-codecs-automation">8. Codec Support &amp; Automation</a>
+            <a href="#section-security-color-checklist">9. Security &amp; Export Checklist</a>
+            <a href="#section-faq">10. Frequently Asked Questions</a>
+          </nav>
+        </div>
+
+        <div class="cta-sidebar-box">
+          <div class="cta-title">Export 134,701 Pre-Normalized SVGs</div>
+          <p>Search 28 open-source icon libraries on IconStash, customize stroke and color live, and export SVG, PNG, or React code in one click.</p>
+          <a href="/" class="header-cta" style="display:inline-block; text-align:center;">Search Icons Free</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; text-align: left; margin-bottom: 32px;">
+      <div style="flex: 1 1 260px;">
+        <div class="footer-brand">
+          <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1DD2D" stroke-width="2.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          IconStash
+        </div>
+        <p class="footer-desc">Open-source SVG icon search engine and developer graphics engineering resource covering 28 libraries and 134,701 vector icons.</p>
+      </div>
+      <div>
+        <div class="footer-nav-title">Navigation</div>
+        <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13.5px;">
+          <a href="/articles/">Articles &amp; Guides</a>
+          <a href="/stats/">Icon Statistics</a>
+          <a href="/about/">About IconStash</a>
+          <a href="/privacy/">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+    <p>&copy; 2026 IconStash.io. Published by Great Software Company. All rights reserved.</p>
+  </footer>
+
+  <script>
+    (function() {
+      try {
+        const savedTheme = localStorage.getItem('iconstash-theme') || localStorage.getItem('iconvault-theme') || localStorage.getItem('theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+          localStorage.setItem('iconstash-theme', savedTheme);
+          localStorage.setItem('iconvault-theme', savedTheme);
+          localStorage.setItem('theme', savedTheme);
+        }
+      } catch (_) {}
+
+      const themeBtn = document.getElementById('theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+          const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', newTheme);
+          try {
+            localStorage.setItem('iconstash-theme', newTheme);
+            localStorage.setItem('iconvault-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+          } catch (_) {}
+        });
+      }
+
+      const presetSelect = document.getElementById('conv-preset-select');
+      const formatSelect = document.getElementById('conv-format-select');
+      const matteSelect = document.getElementById('conv-matte-select');
+      const matteHexInput = document.getElementById('conv-matte-hex');
+      const scaleSelect = document.getElementById('conv-scale-select');
+      const widthInput = document.getElementById('conv-width-input');
+      const heightInput = document.getElementById('conv-height-input');
+      const paddingSlider = document.getElementById('conv-padding-slider');
+      const paddingVal = document.getElementById('conv-padding-val');
+      const qualitySlider = document.getElementById('conv-quality-slider');
+      const qualityVal = document.getElementById('conv-quality-val');
+      const fileInput = document.getElementById('conv-file-input');
+      const dpi300Toggle = document.getElementById('conv-dpi300-toggle');
+      const frameToggle = document.getElementById('conv-frame-toggle');
+      const codeInput = document.getElementById('conv-code-input');
+      const liveSvg = document.getElementById('conv-live-canvas');
+
+      const statInBytes = document.getElementById('conv-stat-in-bytes');
+      const statOutBytes = document.getElementById('conv-stat-out-bytes');
+      const statDelta = document.getElementById('conv-stat-delta');
+      const statDims = document.getElementById('conv-stat-dims');
+      const statMatte = document.getElementById('conv-stat-matte');
+      const statCodec = document.getElementById('conv-stat-codec');
+
+      const resetBtn = document.getElementById('conv-reset-btn');
+      const copyDataUrlBtn = document.getElementById('conv-copy-dataurl-btn');
+      const downloadBtn = document.getElementById('conv-download-btn');
+
+      const PRESETS = {
+        'transparent-icon': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">\n  <polygon points="12 2 2 7 12 12 22 7 12 2" />\n  <polyline points="2 17 12 22 22 17" />\n  <polyline points="2 12 12 17 22 12" />\n</svg>`,
+        'brand-badge': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">\n  <rect x="6" y="6" width="52" height="52" rx="14" fill="#18181B" stroke="#C1DD2D" stroke-width="3" />\n  <circle cx="32" cy="32" r="14" fill="#C1DD2D" fill-opacity="0.2" stroke="#C1DD2D" stroke-width="2.5" />\n  <path d="M26 32l4 4 9-9" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />\n</svg>`,
+        'ui-diagram': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" fill="none">\n  <rect x="4" y="4" width="112" height="72" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="2" />\n  <rect x="14" y="16" width="38" height="22" rx="4" fill="#1E293B" stroke="#C1DD2D" stroke-width="1.5" />\n  <rect x="68" y="16" width="38" height="22" rx="4" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />\n  <path d="M52 27h16" stroke="#C1DD2D" stroke-width="2" stroke-dasharray="3 2" />\n  <rect x="14" y="48" width="92" height="16" rx="4" fill="#0F172A" stroke="#475569" stroke-width="1.2" />\n  <circle cx="24" cy="56" r="3" fill="#C1DD2D" />\n</svg>`,
+        'sharp-emblem': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">\n  <polygon points="24,3 44,14 44,34 24,45 4,34 4,14" fill="#0F172A" stroke="#C1DD2D" stroke-width="2.5" />\n  <polygon points="24,10 37,18 37,30 24,38 11,30 11,18" fill="none" stroke="#38BDF8" stroke-width="1.8" />\n  <circle cx="24" cy="24" r="5" fill="#C1DD2D" />\n</svg>`
+      };
+
+      const codecSupport = {
+        'image/jpeg': true,
+        'image/webp': true,
+        'image/avif': false
+      };
+
+      let panX = 0;
+      let panY = 0;
+      let isDragging = false;
+      let lastClientX = 0;
+      let lastClientY = 0;
+      let debounceTimer = null;
+      let encodeCounter = 0;
+      let latestBlob = null;
+      let latestDataUrl = '';
+      let latestExportExt = 'jpg';
+
+      function escXml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&apos;');
+      }
+
+      function normalizeHex(raw, fallback) {
+        const val = String(raw || '').trim();
+        if (/^#[0-9a-fA-F]{6}$/.test(val)) return val.toUpperCase();
+        if (/^#[0-9a-fA-F]{3}$/.test(val)) {
+          return ('#' + val[1] + val[1] + val[2] + val[2] + val[3] + val[3]).toUpperCase();
+        }
+        return fallback;
+      }
+
+      function getMatteContrastInk(matte) {
+        if (matte === 'transparent') return '#C1DD2D';
+        const hex = normalizeHex(matte, '#FFFFFF');
+        const r = parseInt(hex.slice(1, 3), 16) / 255;
+        const g = parseInt(hex.slice(3, 5), 16) / 255;
+        const b = parseInt(hex.slice(5, 7), 16) / 255;
+        const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+        return lum > 0.38 ? '#18181B' : '#C1DD2D';
+      }
+
+      function ensureSvgXmlns(xml) {
+        if (!/<svg\b/i.test(xml)) return xml;
+        const openTag = xml.match(/<svg\b[^>]*>/i);
+        if (openTag && !/\bxmlns\s*=/i.test(openTag[0])) {
+          return xml.replace(/<svg\b/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+        }
+        return xml;
+      }
+
+      function sanitizeSvgForExport(rawText, resolvedCurrentColor) {
+        let clean = ensureSvgXmlns(rawText || PRESETS['transparent-icon']);
+        let parseError = false;
+        let vb = [0, 0, 24, 24];
+
+        if (typeof DOMParser !== 'undefined' && typeof XMLSerializer !== 'undefined') {
+          const parsed = new DOMParser().parseFromString(clean, 'image/svg+xml');
+          const err = parsed.querySelector ? parsed.querySelector('parsererror') : null;
+          if (err) {
+            parseError = true;
+          } else if (parsed.documentElement && parsed.documentElement.tagName.toLowerCase() === 'svg') {
+            const root = parsed.documentElement;
+            if (!root.getAttribute('xmlns')) root.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+            const nodes = [root, ...root.querySelectorAll('*')];
+            for (const el of nodes) {
+              const tag = el.tagName.toLowerCase();
+              if (tag === 'script' || tag === 'foreignobject') {
+                el.remove();
+                continue;
+              }
+              for (const attr of [...el.attributes]) {
+                const name = attr.name.toLowerCase();
+                const val = attr.value || '';
+                if (/^on[a-z]+$/.test(name) || /^\s*(?:javascript:|data\s*:\s*text\/html)/i.test(val)) {
+                  el.removeAttribute(attr.name);
+                } else if ((name === 'href' || name === 'xlink:href' || name === 'src') && /^\s*https?:\/\//i.test(val)) {
+                  el.removeAttribute(attr.name);
+                }
+              }
+            }
+            clean = new XMLSerializer().serializeToString(root);
+          }
+        } else {
+          clean = clean
+            .replace(/<script\b[\s\S]*?<\/script>/gi, '')
+            .replace(/<foreignObject\b[\s\S]*?<\/foreignObject>/gi, '')
+            .replace(/([\s/])on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '$1');
+        }
+
+        const svgMatch = clean.match(/<svg\b([^>]*)>([\s\S]*?)<\/svg>/i);
+        const attrsStr = svgMatch ? svgMatch[1] : '';
+        const innerBody = svgMatch ? svgMatch[2] : '';
+
+        const vbMatch = attrsStr.match(/\bviewBox\s*=\s*["']([^"']+)["']/i);
+        const wMatch = attrsStr.match(/(?:^|\s)width\s*=\s*["']([^"']+)["']/i);
+        const hMatch = attrsStr.match(/(?:^|\s)height\s*=\s*["']([^"']+)["']/i);
+        if (vbMatch) {
+          const nums = vbMatch[1].trim().split(/[\s,]+/).map(Number).filter(n => Number.isFinite(n));
+          if (nums.length === 4 && nums[2] > 0 && nums[3] > 0) vb = nums;
+        } else {
+          const pw = wMatch ? parseFloat(wMatch[1]) : 24;
+          const ph = hMatch ? parseFloat(hMatch[1]) : 24;
+          vb = [0, 0, Number.isFinite(pw) && pw > 0 ? pw : 24, Number.isFinite(ph) && ph > 0 ? ph : 24];
+        }
+
+        const resolvedXml = clean.replace(/currentColor/gi, resolvedCurrentColor);
+        return { clean, resolvedXml, attrsStr, innerBody, vb, parseError, hasValidRoot: Boolean(svgMatch) };
+      }
+
+      function probeCodecs() {
+        if (typeof document === 'undefined' || !document.createElement) return;
+        const c = document.createElement('canvas');
+        if (!c || typeof c.getContext !== 'function' || typeof c.toBlob !== 'function') return;
+        c.width = 2;
+        c.height = 2;
+        ['image/jpeg', 'image/webp', 'image/avif'].forEach(mime => {
+          try {
+            c.toBlob(blob => {
+              codecSupport[mime] = Boolean(blob && blob.type === mime);
+              updateStatsCodecOnly();
+            }, mime, 0.8);
+          } catch (_) {
+            codecSupport[mime] = false;
+          }
+        });
+      }
+
+      function getCurrentConfig() {
+        const format = formatSelect.value || 'image/jpeg';
+        const rawMatte = matteSelect.value || '#FFFFFF';
+        const customHex = normalizeHex(matteHexInput.value, '#1E293B');
+        const resolvedMatte = rawMatte === 'custom' ? customHex : rawMatte;
+        const isJpegAutoMatte = format === 'image/jpeg' && resolvedMatte === 'transparent';
+        const effectiveMatte = isJpegAutoMatte ? '#FFFFFF' : resolvedMatte;
+
+        const baseW = Math.max(16, Math.min(2048, parseInt(widthInput.value, 10) || 256));
+        const baseH = Math.max(16, Math.min(2048, parseInt(heightInput.value, 10) || 256));
+        const scaleMult = dpi300Toggle.checked ? 3.125 : (parseFloat(scaleSelect.value) || 2);
+        const outW = Math.max(16, Math.min(4096, Math.round(baseW * scaleMult)));
+        const outH = Math.max(16, Math.min(4096, Math.round(baseH * scaleMult)));
+        const padPx = Math.max(0, Math.min(32, parseInt(paddingSlider.value, 10) || 0));
+        const quality = Math.max(10, Math.min(100, parseInt(qualitySlider.value, 10) || 90));
+
+        return { format, rawMatte, effectiveMatte, isJpegAutoMatte, baseW, baseH, scaleMult, outW, outH, padPx, quality };
+      }
+
+      function updateStatsCodecOnly() {
+        const cfg = getCurrentConfig();
+        const supported = codecSupport[cfg.format];
+        if (supported) {
+          statCodec.textContent = `${cfg.format} Ready`;
+          statCodec.className = 'stat-val highlight';
+        } else {
+          statCodec.textContent = `${cfg.format} -> Fallback WebP`;
+          statCodec.className = 'stat-val danger';
+        }
+      }
+
+      function formatByteSize(bytes) {
+        if (!Number.isFinite(bytes) || bytes < 0) return '0 B';
+        if (bytes < 1024) return `${Math.round(bytes)} B`;
+        return `${(bytes / 1024).toFixed(1)} KB`;
+      }
+
+      function estimateRasterBytes(cfg, inBytes) {
+        const pixels = cfg.outW * cfg.outH;
+        const qFactor = 0.25 + (cfg.quality / 100) * 0.85;
+        let codecFactor = 0.085;
+        if (cfg.format === 'image/webp') codecFactor = 0.045;
+        else if (cfg.format === 'image/avif') codecFactor = 0.031;
+        return Math.max(380, Math.round(pixels * codecFactor * qFactor + inBytes * 0.12));
+      }
+
+      function updateByteTelemetry(inBytes, outBytes) {
+        statInBytes.textContent = formatByteSize(inBytes);
+        statOutBytes.textContent = formatByteSize(outBytes);
+        const delta = inBytes > 0 ? Math.round(((outBytes - inBytes) / inBytes) * 100) : 0;
+        statDelta.textContent = `${delta >= 0 ? '+' : ''}${delta}%`;
+      }
+
+      function encodeRasterAsync(resolvedXml, cfg, inBytes, vb, validSvg) {
+        const runId = ++encodeCounter;
+        latestBlob = null;
+        latestDataUrl = '';
+        const estBytes = estimateRasterBytes(cfg, inBytes);
+        updateByteTelemetry(inBytes, estBytes);
+
+        if (!validSvg) return;
+
+        if (typeof document === 'undefined' || !document.createElement || typeof Image === 'undefined') {
+          latestDataUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(resolvedXml)}`;
+          return;
+        }
+
+        const canvas = document.createElement('canvas');
+        if (!canvas || typeof canvas.getContext !== 'function') return;
+        const ctx = canvas.getContext('2d', { colorSpace: 'srgb' }) || canvas.getContext('2d');
+        if (!ctx) return;
+
+        canvas.width = cfg.outW;
+        canvas.height = cfg.outH;
+
+        const scaledPad = Math.round(cfg.padPx * cfg.scaleMult);
+        const availW = Math.max(4, cfg.outW - scaledPad * 2);
+        const availH = Math.max(4, cfg.outH - scaledPad * 2);
+        const ratio = Math.min(availW / vb[2], availH / vb[3]);
+        const drawW = Math.max(1, Math.round(vb[2] * ratio));
+        const drawH = Math.max(1, Math.round(vb[3] * ratio));
+
+        let sizedXml = resolvedXml;
+        if (typeof DOMParser !== 'undefined' && typeof XMLSerializer !== 'undefined') {
+          const doc = new DOMParser().parseFromString(sizedXml, 'image/svg+xml');
+          const root = doc.documentElement;
+          if (root && root.tagName.toLowerCase() === 'svg') {
+            root.setAttribute('width', String(drawW));
+            root.setAttribute('height', String(drawH));
+            if (!root.getAttribute('xmlns')) root.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+            sizedXml = new XMLSerializer().serializeToString(root);
+          }
+        } else {
+          if (/(?:^|\s)width\s*=/i.test(sizedXml.split('>')[0])) {
+            sizedXml = sizedXml.replace(/(<svg\b[^>]*?)(^|\s)width\s*=\s*["'][^"']*["']/i, `$1$2width="${drawW}"`);
+          } else {
+            sizedXml = sizedXml.replace(/<svg\b/i, `<svg width="${drawW}"`);
+          }
+          if (/(?:^|\s)height\s*=/i.test(sizedXml.split('>')[0])) {
+            sizedXml = sizedXml.replace(/(<svg\b[^>]*?)(^|\s)height\s*=\s*["'][^"']*["']/i, `$1$2height="${drawH}"`);
+          } else {
+            sizedXml = sizedXml.replace(/<svg\b/i, `<svg height="${drawH}"`);
+          }
+        }
+
+        const svgBlob = new Blob([sizedXml], { type: 'image/svg+xml;charset=utf-8' });
+        const blobUrl = URL.createObjectURL(svgBlob);
+        const img = new Image();
+
+        img.onload = () => {
+          if (runId !== encodeCounter) {
+            URL.revokeObjectURL(blobUrl);
+            return;
+          }
+          ctx.clearRect(0, 0, cfg.outW, cfg.outH);
+          if (cfg.effectiveMatte !== 'transparent') {
+            ctx.fillStyle = cfg.effectiveMatte;
+            ctx.fillRect(0, 0, cfg.outW, cfg.outH);
+          }
+          const exactDrawW = vb[2] * ratio;
+          const exactDrawH = vb[3] * ratio;
+          const dx = (cfg.outW - exactDrawW) / 2;
+          const dy = (cfg.outH - exactDrawH) / 2;
+          ctx.imageSmoothingEnabled = true;
+          if ('imageSmoothingQuality' in ctx) ctx.imageSmoothingQuality = 'high';
+          ctx.drawImage(img, dx, dy, exactDrawW, exactDrawH);
+          URL.revokeObjectURL(blobUrl);
+
+          const targetMime = codecSupport[cfg.format] ? cfg.format : 'image/webp';
+          latestExportExt = targetMime === 'image/avif' ? 'avif' : (targetMime === 'image/webp' ? 'webp' : 'jpg');
+
+          if (typeof canvas.toBlob === 'function') {
+            canvas.toBlob(blob => {
+              if (runId !== encodeCounter || !blob) return;
+              latestBlob = blob;
+              updateByteTelemetry(inBytes, blob.size);
+              try {
+                latestDataUrl = canvas.toDataURL(targetMime, cfg.quality / 100);
+              } catch (_) {}
+            }, targetMime, cfg.quality / 100);
+          }
+        };
+        img.onerror = () => {
+          URL.revokeObjectURL(blobUrl);
+        };
+        img.src = blobUrl;
+      }
+
+      function analyzeAndRender() {
+        const raw = codeInput.value || PRESETS['transparent-icon'];
+        const cfg = getCurrentConfig();
+        paddingVal.textContent = `${cfg.padPx}px`;
+        qualityVal.textContent = `${cfg.quality}%`;
+
+        const contrastInk = getMatteContrastInk(cfg.effectiveMatte);
+        const parsed = sanitizeSvgForExport(raw, contrastInk);
+        const vb = parsed.vb;
+
+        const frameSize = 270;
+        const aspect = cfg.outW / cfg.outH;
+        const boxW = aspect >= 1 ? frameSize : frameSize * aspect;
+        const boxH = aspect >= 1 ? frameSize / aspect : frameSize;
+        const boxX = 380 + panX - boxW / 2;
+        const boxY = 220 + panY - boxH / 2;
+
+        const previewPad = Math.min(boxW * 0.4, cfg.padPx * (boxW / cfg.baseW));
+        const innerW = Math.max(8, boxW - previewPad * 2);
+        const innerH = Math.max(8, boxH - previewPad * 2);
+        const vecScale = Math.min(innerW / vb[2], innerH / vb[3]);
+        const drawW = vb[2] * vecScale;
+        const drawH = vb[3] * vecScale;
+        const drawX = boxX + (boxW - drawW) / 2;
+        const drawY = boxY + (boxH - drawH) / 2;
+
+        const rootFillMatch = parsed.attrsStr.match(/(?:^|\s)fill\s*=\s*["']([^"']+)["']/i);
+        const rootStrokeMatch = parsed.attrsStr.match(/(?:^|\s)stroke\s*=\s*["']([^"']+)["']/i);
+        const rootSwMatch = parsed.attrsStr.match(/(?:^|\s)stroke-width\s*=\s*["']([^"']+)["']/i);
+        const rootCapMatch = parsed.attrsStr.match(/(?:^|\s)stroke-linecap\s*=\s*["']([^"']+)["']/i);
+        const rootJoinMatch = parsed.attrsStr.match(/(?:^|\s)stroke-linejoin\s*=\s*["']([^"']+)["']/i);
+
+        const rootFill = rootFillMatch ? rootFillMatch[1] : 'black';
+        const rootStroke = rootStrokeMatch ? rootStrokeMatch[1] : 'none';
+        const rootSw = rootSwMatch ? rootSwMatch[1] : '1';
+        const rootCap = rootCapMatch ? rootCapMatch[1] : 'butt';
+        const rootJoin = rootJoinMatch ? rootJoinMatch[1] : 'miter';
+
+        const previewInner = parsed.innerBody
+          .replace(/<metadata\b[\s\S]*?<\/metadata>/gi, '')
+          .replace(/<title\b[\s\S]*?<\/title>/gi, '')
+          .replace(/<desc\b[\s\S]*?<\/desc>/gi, '');
+
+        const nestedSvg = parsed.parseError
+          ? `<text x="380" y="220" fill="#F87171" font-family="'Inter', sans-serif" font-size="15" font-weight="700" text-anchor="middle">XML Parse Error: check unclosed tags</text>`
+          : (parsed.hasValidRoot
+            ? `<svg class="nested-preview-svg" x="${drawX.toFixed(1)}" y="${drawY.toFixed(1)}" width="${drawW.toFixed(1)}" height="${drawH.toFixed(1)}" viewBox="${vb.join(' ')}" fill="${escXml(rootFill)}" stroke="${escXml(rootStroke)}" stroke-width="${escXml(rootSw)}" stroke-linecap="${escXml(rootCap)}" stroke-linejoin="${escXml(rootJoin)}" style="width:${drawW.toFixed(1)}px; height:${drawH.toFixed(1)}px; fill:${escXml(rootFill)}; stroke:${escXml(rootStroke)}; stroke-width:${escXml(rootSw)}; stroke-linecap:${escXml(rootCap)}; stroke-linejoin:${escXml(rootJoin)}; color:${escXml(contrastInk)};">${previewInner}</svg>`
+            : `<text x="380" y="220" fill="#F87171" font-family="'Inter', sans-serif" font-size="15" font-weight="700" text-anchor="middle">Provide a valid &lt;svg&gt;...&lt;/svg&gt; document</text>`);
+
+        const matteRect = cfg.effectiveMatte === 'transparent'
+          ? `<rect x="${boxX.toFixed(1)}" y="${boxY.toFixed(1)}" width="${boxW.toFixed(1)}" height="${boxH.toFixed(1)}" fill="url(#conv-checker)" stroke="#C1DD2D" stroke-width="1.5" />`
+          : `<rect x="${boxX.toFixed(1)}" y="${boxY.toFixed(1)}" width="${boxW.toFixed(1)}" height="${boxH.toFixed(1)}" fill="${escXml(cfg.effectiveMatte)}" stroke="#C1DD2D" stroke-width="1.5" />`;
+
+        const bleedGuide = frameToggle.checked
+          ? `<rect x="${(boxX + previewPad).toFixed(1)}" y="${(boxY + previewPad).toFixed(1)}" width="${innerW.toFixed(1)}" height="${innerH.toFixed(1)}" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="5,4" />
+             <text x="${boxX.toFixed(1)}" y="${(boxY - 8).toFixed(1)}" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">${cfg.outW}×${cfg.outH} px (${cfg.scaleMult}x) | Pad ${cfg.padPx}px</text>`
+          : '';
+
+        const warningTag = cfg.isJpegAutoMatte
+          ? `<rect x="446" y="14" width="300" height="30" rx="6" fill="rgba(251,191,36,0.14)" stroke="#FBBF24" />
+             <text x="596" y="33" fill="#FBBF24" font-family="'JetBrains Mono', monospace" font-size="11" text-anchor="middle">JPEG lacks alpha: Auto-Matte #FFFFFF</text>`
+          : '';
+
+        liveSvg.innerHTML = `
+          <defs>
+            <pattern id="conv-checker" width="24" height="24" patternUnits="userSpaceOnUse">
+              <rect width="24" height="24" fill="#0D0D0D" />
+              <rect width="12" height="12" fill="#181818" />
+              <rect x="12" y="12" width="12" height="12" fill="#181818" />
+            </pattern>
+            <clipPath id="conv-stage-clip">
+              <rect x="0" y="0" width="760" height="440" rx="8" />
+            </clipPath>
+          </defs>
+          <rect width="760" height="440" rx="8" fill="url(#conv-checker)" />
+          <g clip-path="url(#conv-stage-clip)">
+            ${matteRect}
+            ${nestedSvg}
+            ${bleedGuide}
+          </g>
+          <rect x="14" y="14" width="300" height="30" rx="6" fill="rgba(10,10,10,0.78)" stroke="rgba(255,255,255,0.12)" />
+          <text x="26" y="33" fill="#E5E5E5" font-family="'JetBrains Mono', monospace" font-size="11">${escXml(cfg.format)} | Q=${cfg.quality}% | Pan (${Math.round(panX)}, ${Math.round(panY)})</text>
+          ${warningTag}
+          <text x="742" y="424" fill="#A3A3A3" font-family="'JetBrains Mono', monospace" font-size="11" text-anchor="end">Drag or Arrow Keys to Pan | Home to Reset</text>
+        `;
+
+        statDims.textContent = `${cfg.outW}×${cfg.outH} px`;
+        if (cfg.effectiveMatte === 'transparent') {
+          statMatte.textContent = 'Transparent Alpha';
+          statMatte.className = 'stat-val highlight';
+        } else if (cfg.isJpegAutoMatte) {
+          statMatte.textContent = 'Auto #FFFFFF (JPG)';
+          statMatte.className = 'stat-val';
+        } else {
+          statMatte.textContent = `Opaque ${cfg.effectiveMatte}`;
+          statMatte.className = 'stat-val highlight';
+        }
+        updateStatsCodecOnly();
+        encodeRasterAsync(parsed.resolvedXml, cfg, raw.length, vb, !parsed.parseError && parsed.hasValidRoot);
+      }
+
+      presetSelect.addEventListener('change', () => {
+        if (PRESETS[presetSelect.value]) {
+          codeInput.value = PRESETS[presetSelect.value];
+          panX = 0;
+          panY = 0;
+          analyzeAndRender();
+        }
+      });
+
+      codeInput.addEventListener('input', () => {
+        clearTimeout(debounceTimer);
+        debounceTimer = setTimeout(analyzeAndRender, 40);
+      });
+
+      [formatSelect, matteSelect, scaleSelect, dpi300Toggle, frameToggle].forEach(el => {
+        el.addEventListener('change', analyzeAndRender);
+      });
+      [matteHexInput, widthInput, heightInput, paddingSlider, qualitySlider].forEach(el => {
+        el.addEventListener('input', analyzeAndRender);
+      });
+
+      if (fileInput) {
+        fileInput.addEventListener('change', e => {
+          const file = e.target && e.target.files ? e.target.files[0] : null;
+          if (!file || typeof FileReader === 'undefined') return;
+          const reader = new FileReader();
+          reader.onload = ev => {
+            if (ev && ev.target && typeof ev.target.result === 'string') {
+              codeInput.value = ev.target.result;
+              panX = 0;
+              panY = 0;
+              analyzeAndRender();
+            }
+          };
+          reader.readAsText(file);
+        });
+      }
+
+      liveSvg.addEventListener('pointerdown', e => {
+        isDragging = true;
+        lastClientX = e.clientX || 0;
+        lastClientY = e.clientY || 0;
+        if (liveSvg.setPointerCapture && e.pointerId !== undefined) {
+          try { liveSvg.setPointerCapture(e.pointerId); } catch (_) {}
+        }
+      });
+
+      liveSvg.addEventListener('pointermove', e => {
+        if (!isDragging) return;
+        const dx = (e.clientX || 0) - lastClientX;
+        const dy = (e.clientY || 0) - lastClientY;
+        lastClientX = e.clientX || 0;
+        lastClientY = e.clientY || 0;
+        panX = Math.max(-220, Math.min(220, panX + dx));
+        panY = Math.max(-140, Math.min(140, panY + dy));
+        analyzeAndRender();
+      });
+
+      function stopDrag(e) {
+        isDragging = false;
+        if (liveSvg.releasePointerCapture && e && e.pointerId !== undefined) {
+          try { liveSvg.releasePointerCapture(e.pointerId); } catch (_) {}
+        }
+      }
+      liveSvg.addEventListener('pointerup', stopDrag);
+      liveSvg.addEventListener('pointercancel', stopDrag);
+
+      liveSvg.addEventListener('keydown', e => {
+        const step = 16;
+        if (e.key === 'ArrowLeft') { e.preventDefault(); panX = Math.max(-220, panX - step); analyzeAndRender(); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); panX = Math.min(220, panX + step); analyzeAndRender(); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); panY = Math.max(-140, panY - step); analyzeAndRender(); }
+        else if (e.key === 'ArrowDown') { e.preventDefault(); panY = Math.min(140, panY + step); analyzeAndRender(); }
+        else if (e.key === 'Home') { e.preventDefault(); panX = 0; panY = 0; analyzeAndRender(); }
+      });
+
+      resetBtn.addEventListener('click', () => {
+        panX = 0;
+        panY = 0;
+        analyzeAndRender();
+      });
+
+      function copyText(text, btn, defaultHtml) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            btn.textContent = 'Copied to Clipboard!';
+            setTimeout(() => { btn.innerHTML = defaultHtml; }, 2000);
+          }).catch(() => fallbackCopy(text, btn, defaultHtml));
+        } else {
+          fallbackCopy(text, btn, defaultHtml);
+        }
+      }
+
+      function fallbackCopy(text, btn, defaultHtml) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          btn.textContent = 'Copied to Clipboard!';
+          setTimeout(() => { btn.innerHTML = defaultHtml; }, 2000);
+        } catch (e) {
+          alert('Copy failed: ' + e.message);
+        }
+        document.body.removeChild(ta);
+      }
+
+      copyDataUrlBtn.addEventListener('click', () => {
+        const out = latestDataUrl || `data:image/svg+xml;charset=utf-8,${encodeURIComponent(codeInput.value || '')}`;
+        copyText(out, copyDataUrlBtn, 'Copy Data URL');
+      });
+
+      downloadBtn.addEventListener('click', () => {
+        const blob = latestBlob || new Blob([codeInput.value || PRESETS['transparent-icon']], { type: 'image/svg+xml;charset=utf-8' });
+        const ext = latestBlob ? latestExportExt : 'svg';
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `iconstash-export.${ext}`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+
+      codeInput.value = PRESETS['transparent-icon'];
+      probeCodecs();
+      analyzeAndRender();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <title>Crop SVG &amp; Resize ViewBox Online Guide (2026) | IconStash</title>
+  <meta name="description" content="Crop SVG files and trim dead artboard whitespace in your browser. Auto-fit viewBox with getBBox(), protect strokes from clipping, and resize cleanly.">
+  <meta name="keywords" content="crop svg, crop svg online, trim svg whitespace, resize svg online, remove whitespace from svg, svg cropper, scale svg viewbox">
+  <meta property="og:title" content="Crop SVG &amp; Resize ViewBox Online Guide (2026): Trim Whitespace, Protect Strokes &amp; Scale Cleanly">
+  <meta property="og:description" content="Crop SVG files and trim dead artboard whitespace in your browser. Auto-fit viewBox with getBBox(), protect strokes from clipping, and resize cleanly.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://iconstash.io/articles/crop-svg-and-resize-viewbox-online-guide/">
+  <meta property="og:image" content="https://iconstash.io/assets/articles/crop-svg-and-resize-viewbox-online-guide.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:site_name" content="IconStash">
+  <meta property="article:published_time" content="2026-12-08T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-08T00:00:00Z">
+  <meta property="article:author" content="Jouni Flemming">
+  <meta property="article:section" content="SVG Geometry &amp; Responsive Layout">
+  <meta property="article:tag" content="Crop SVG">
+  <meta property="article:tag" content="Resize SVG">
+  <meta property="article:tag" content="SVG viewBox">
+  <meta property="article:tag" content="getBBox">
+  <meta property="article:tag" content="Responsive SVG">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Crop SVG &amp; Resize ViewBox Online Guide (2026): Trim Whitespace, Protect Strokes &amp; Scale Cleanly">
+  <meta name="twitter:description" content="Crop SVG files and trim dead artboard whitespace in your browser. Auto-fit viewBox with getBBox(), protect strokes from clipping, and resize cleanly.">
+  <meta name="twitter:image" content="https://iconstash.io/assets/articles/crop-svg-and-resize-viewbox-online-guide.jpg">
+  <link rel="canonical" href="https://iconstash.io/articles/crop-svg-and-resize-viewbox-online-guide/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Crop SVG & Resize ViewBox Online Guide (2026): Trim Whitespace, Protect Strokes & Scale Cleanly",
+      "description": "Crop SVG files and trim dead artboard whitespace in your browser. Auto-fit viewBox with getBBox(), protect strokes from clipping, and resize cleanly.",
+      "image": "https://iconstash.io/assets/articles/crop-svg-and-resize-viewbox-online-guide.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Jouni Flemming",
+        "url": "https://iconstash.io/about/",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Great Software Company",
+          "url": "https://greatsoftwarecompany.com"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IconStash",
+        "url": "https://iconstash.io/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://iconstash.io/logo.png"
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Great Software Company",
+          "url": "https://greatsoftwarecompany.com"
+        }
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "mainEntityOfPage": "https://iconstash.io/articles/crop-svg-and-resize-viewbox-online-guide/",
+      "inLanguage": "en-US",
+      "wordCount": 4132,
+      "articleSection": "SVG Geometry & Responsive Layout",
+      "keywords": [
+        "crop svg",
+        "crop svg online",
+        "trim svg whitespace",
+        "resize svg online",
+        "remove whitespace from svg",
+        "svg cropper",
+        "scale svg viewbox"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "IconStash",
+          "item": "https://iconstash.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Articles",
+          "item": "https://iconstash.io/articles/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crop SVG & Resize ViewBox Online Guide (2026)",
+          "item": "https://iconstash.io/articles/crop-svg-and-resize-viewbox-online-guide/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "IconStash Client-Side SVG Cropper & ViewBox Resizer",
+      "url": "https://iconstash.io/articles/crop-svg-and-resize-viewbox-online-guide/#interactive-svg-cropper-studio",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript and SVG DOM",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "IconStash",
+        "url": "https://iconstash.io/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you crop an SVG and remove dead whitespace without distorting paths?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do not need to rewrite individual path coordinates to crop an SVG. Compute the tight geometric bounding box using SVGGraphicsElement.getBBox(), expand each side by half of the maximum stroke-width plus optional optical padding, and replace the root viewBox='minX minY width height' attribute with those exact trimmed bounds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do edges clip flat when cropping an SVG directly to getBBox() bounds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The SVG getBBox() method measures only mathematical stroke centerlines and fill geometry—ignoring stroke-width, round linecaps, miter joins, and SVG filters. Cropping a path with stroke-width='4' tightly to raw getBBox() slices off the outer 2 units of every border stroke unless you add stroke-width / 2 margin protection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the cleanest way to resize an SVG online without breaking responsiveness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the cropped viewBox attribute intact as your coordinate frame, then set target width and height attributes proportionally with the aspect ratio locked—or omit fixed pixel attributes completely and size the SVG via CSS classes such as w-8 h-8."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do Figma, Illustrator, and Canva SVG exports often ship with huge blank margins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Design suites export the entire artboard frame (for example 800x600 or 512x512) even when the visible logo occupies only a 180x60 region in the middle, or include invisible full-canvas background rectangles that inflate bounding calculations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I center a non-square cropped logo into a square icon slot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enable square-fit centering: take max(bboxWidth, bboxHeight) plus padding as the square viewBox side length S, then set minX = bboxCenterX - S / 2 and minY = bboxCenterY - S / 2. Your wide or tall logo stays centered without stretching."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does removing whitespace from a UI icon sometimes break alignment across an icon set?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Curated icon packs like Lucide, Tabler, and Heroicons intentionally keep 2px to 3px of optical padding around narrow glyphs (like exclamation marks or vertical lines) inside a uniform 24x24 viewBox so icons share consistent visual weight. Trim aggressive artboard bloat on logos and illustrations, while preserving uniform square padding on UI icon systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does cropping an SVG via viewBox reduce file size or change path precision?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Updating viewBox changes only four header numbers, leaving vector curves 100% lossless—and deleting hidden full-canvas background rects or invisible clip wrappers often shaves 15% to 40% of redundant XML bytes at the same time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I crop SVG files offline in the browser without uploading company logos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A client-side SVG cropper using DOMParser, hidden offscreen SVG getBBox() measurement, and Blob download runs completely in local browser memory with zero network uploads."
+          }
+        }
+      ]
+    }
+  ]
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    html body { overflow-y: auto; overflow-x: hidden; height: auto; min-height: 100%; background: #0A0A0A; color: #F2F2F2; font: 400 17px/1.8 "Inter", system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+    html body a { color: #C1DD2D; text-decoration: none; transition: color 150ms ease; }
+    html body a:hover { color: #D2ED3E; }
+    ::selection { background: rgba(193,221,45,0.25); color: #fff; }
+    html body svg:not(.nested-preview-svg) { max-width: 100%; display: inline-block; vertical-align: middle; width: auto; height: auto; stroke: initial; fill: initial; stroke-width: initial; stroke-linecap: initial; stroke-linejoin: initial; }
+
+    .site-header { position: sticky; top: 0; z-index: 100; background: rgba(10,10,10,0.88); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid #1F1F1F; padding: 0 24px; height: 58px; display: flex; align-items: center; justify-content: space-between; }
+    .site-header .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: #F2F2F2; flex-shrink: 0; white-space: nowrap; }
+    html body .site-header .logo svg { width: 24px; height: 24px; color: #C1DD2D; flex-shrink: 0; }
+    .site-header nav { display: flex; gap: 24px; align-items: center; }
+    html body .site-header nav a { color: #B0B0B0; font-size: 14px; font-weight: 500; }
+    html body .site-header nav a:hover { color: #F2F2F2; }
+    html body a.header-cta { background: #C1DD2D; color: #0A0A0A !important; font-weight: 700; padding: 7px 16px; border-radius: 6px; font-size: 13px; transition: background 150ms ease; white-space: nowrap; }
+    html body a.header-cta:hover { background: #D2ED3E; color: #0A0A0A !important; }
+    .theme-toggle-btn { background: #1A1A1A; border: 1px solid #2E2E2E; color: #B0B0B0; width: 34px; height: 34px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 150ms ease; flex-shrink: 0; }
+    .theme-toggle-btn:hover { color: #F2F2F2; border-color: #444; }
+    html body .theme-toggle-btn svg { width: 18px; height: 18px; }
+
+    .page-container { max-width: 1240px; margin: 0 auto; padding: 32px 24px 80px; }
+    .breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #888; margin-bottom: 24px; flex-wrap: wrap; }
+    html body .breadcrumb a { color: #999; }
+    html body .breadcrumb a:hover { color: #C1DD2D; }
+    .breadcrumb .sep { color: #8A8A8A; }
+    .breadcrumb .current { color: #C1DD2D; font-weight: 500; }
+
+    .article-hero { margin-bottom: 40px; border-bottom: 1px solid #1F1F1F; padding-bottom: 32px; }
+    .article-hero .tag { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #C1DD2D; background: rgba(193,221,45,0.08); border: 1px solid rgba(193,221,45,0.2); padding: 4px 10px; border-radius: 4px; margin-bottom: 16px; }
+    html body .article-hero h1 { font-size: clamp(26px, 5vw, 40px); font-weight: 900; line-height: 1.2; color: #FFFFFF; letter-spacing: -0.03em; margin-bottom: 16px; max-width: 1040px; }
+    .article-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; font-size: 14px; color: #8A8A8A; }
+    html body .article-meta a { color: #C1DD2D; font-weight: 600; }
+    html body .article-meta a:hover { color: #D2ED3E; }
+
+    .article-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
+    .article-main { min-width: 0; }
+    @media (max-width: 980px) { .article-layout { grid-template-columns: 1fr; } .article-sidebar { position: static; } }
+    @media (max-width: 768px) {
+      .site-header { padding: 0 16px; }
+      .site-header nav { gap: 10px; }
+      .site-header nav a:not(.header-cta) { display: none; }
+      html body a.header-cta { padding: 6px 12px; font-size: 12.5px; }
+      .page-container { padding: 20px 16px 64px; }
+      .interactive-sandbox { padding: 16px; }
+      .preview-stage-container { padding: 12px; min-height: 260px; }
+    }
+
+    .featured-summary { background: #121212; border: 1px solid #242424; border-left: 4px solid #C1DD2D; border-radius: 8px; padding: 24px 28px; margin-bottom: 36px; }
+    html body .featured-summary p { font-size: 17px; line-height: 1.7; color: #E5E5E5; margin-bottom: 14px; }
+    .featured-summary ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+    .featured-summary li { position: relative; padding-left: 20px; font-size: 15px; color: #C4C4C4; line-height: 1.6; }
+    .featured-summary li::before { content: "•"; position: absolute; left: 0; color: #C1DD2D; font-size: 20px; line-height: 1; top: 2px; }
+
+    .article-figure { margin: 32px 0 40px; text-align: center; }
+    html body .article-figure img, html body .article-figure svg { border-radius: 8px; border: 1px solid #242424; width: 100%; height: auto; display: block; box-shadow: 0 8px 32px rgba(0,0,0,0.4); }
+    .article-figure figcaption { margin-top: 12px; font-size: 13.5px; color: #949494; line-height: 1.5; font-style: italic; }
+
+    html body .article-main h2 { font-size: 28px; font-weight: 800; color: #FFFFFF; letter-spacing: -0.02em; margin: 48px 0 20px; padding-top: 24px; border-top: 1px solid #1C1C1C; line-height: 1.3; }
+    html body .article-main h3 { font-size: 21px; font-weight: 700; color: #F2F2F2; letter-spacing: -0.01em; margin: 32px 0 16px; line-height: 1.35; }
+    html body .article-main h4 { font-size: 17px; font-weight: 600; color: #DDD; margin: 24px 0 12px; line-height: 1.4; }
+    html body .article-main p { margin-bottom: 20px; color: #C8C8C8; font-size: 16.5px; line-height: 1.8; }
+    html body .article-main p strong { color: #FFFFFF; font-weight: 600; }
+    html body .article-main ul, html body .article-main ol { margin: 0 0 24px 24px; color: #C8C8C8; font-size: 16px; line-height: 1.75; }
+    html body .article-main li { margin-bottom: 8px; }
+
+    pre { background: #111111; border: 1px solid #222222; border-radius: 8px; padding: 20px; overflow-x: auto; margin: 24px 0 32px; font-family: "JetBrains Mono", monospace; font-size: 13.5px; line-height: 1.65; color: #E5E5E5; }
+    code { font-family: "JetBrains Mono", monospace; font-size: 14px; background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; color: #C1DD2D; }
+    pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+
+    .formula-card { background: #121212; border: 1px solid #242424; border-left: 3px solid #C1DD2D; border-radius: 6px; padding: 20px 24px; margin: 24px 0 28px; }
+    .formula-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #C1DD2D; margin-bottom: 8px; }
+    .formula-body { font-family: "JetBrains Mono", monospace; font-size: 15.5px; font-weight: 600; color: #FFFFFF; margin-bottom: 8px; overflow-x: auto; padding: 4px 0; }
+    .formula-desc { font-size: 14px; color: #A3A3A3; line-height: 1.6; }
+
+    .table-container { width: 100%; overflow-x: auto; margin: 28px 0 36px; border: 1px solid #222; border-radius: 8px; }
+    table.data-table { width: 100%; border-collapse: collapse; font-size: 14.5px; text-align: left; }
+    .data-table th { background: #141414; color: #FFF; font-weight: 700; padding: 14px 18px; border-bottom: 1px solid #242424; white-space: nowrap; }
+    .data-table td { padding: 14px 18px; border-bottom: 1px solid #1A1A1A; color: #B8B8B8; vertical-align: top; }
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+    .interactive-sandbox { background: #121212; border: 1px solid #262626; border-radius: 10px; padding: 24px; margin: 36px 0 44px; box-shadow: 0 12px 36px rgba(0,0,0,0.3); }
+    .sandbox-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid #242424; padding-bottom: 16px; margin-bottom: 20px; }
+    .sandbox-title { font-size: 18px; font-weight: 800; color: #FFF; display: flex; align-items: center; gap: 8px; }
+    html body .sandbox-title svg { width: 20px; height: 20px; }
+    .sandbox-badge { font-size: 11px; font-weight: 700; text-transform: uppercase; background: rgba(193,221,45,0.12); color: #C1DD2D; padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(193,221,45,0.25); }
+    .sandbox-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-bottom: 18px; }
+    .control-row { display: flex; flex-direction: column; gap: 6px; }
+    .control-row label { font-size: 12.5px; font-weight: 600; color: #A3A3A3; }
+    html body .control-select, html body .control-input, html body .control-textarea { background: #1A1A1A; border: 1px solid #333; border-radius: 6px; color: #FFF; padding: 8px 12px; font-size: 13.5px; outline: none; font-family: inherit; width: 100%; }
+    html body .control-textarea { font-family: "JetBrains Mono", monospace; font-size: 12.5px; line-height: 1.5; min-height: 125px; resize: vertical; }
+    html body .control-select:focus, html body .control-input:focus, html body .control-textarea:focus { border-color: #C1DD2D; }
+    .checkbox-row { display: flex; flex-wrap: wrap; gap: 18px; margin-bottom: 18px; align-items: center; }
+    .checkbox-pill { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #D4D4D4; cursor: pointer; }
+    .checkbox-pill input[type="checkbox"] { width: 16px; height: 16px; min-height: 16px; accent-color: #C1DD2D; cursor: pointer; }
+    html body button.secondary-btn { width: auto; min-height: 0; background: #1E1E1E; border: 1px solid #383838; color: #F2F2F2; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 150ms ease; display: inline-flex; align-items: center; gap: 6px; }
+    html body button.secondary-btn:hover { border-color: #C1DD2D; color: #C1DD2D; }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 2px solid #C1DD2D; outline-offset: 2px; }
+
+    .preview-stage-container { background: #0D0D0D; border: 1px solid #222; border-radius: 8px; padding: 16px; display: flex; justify-content: center; align-items: center; position: relative; min-height: 440px; user-select: none; touch-action: none; margin-top: 16px; }
+    html body .preview-stage-container > svg { width: 100%; max-width: 760px; height: auto; display: block; touch-action: none; cursor: grab; }
+    html body .preview-stage-container > svg:active { cursor: grabbing; }
+
+    .stats-readout-box { background: #161616; border: 1px solid #262626; border-radius: 8px; padding: 14px 18px; margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+    html body .stats-readout-box .stat-item { min-height: 0; border: none; background: transparent; padding: 0; border-radius: 0; display: flex; flex-direction: column; justify-content: flex-start; }
+    html body .stats-readout-box .stat-label { font-size: 11px; text-transform: uppercase; color: #8A8A8A; font-weight: 600; }
+    .stat-val { font-size: 14.5px; font-weight: 800; color: #FFF; font-family: "JetBrains Mono", monospace; }
+    .stat-val.highlight { color: #C1DD2D; }
+    .stat-val.danger { color: #F87171; }
+
+    .action-btn-row { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; margin-top: 16px; }
+    html body button.copy-btn { width: auto; min-height: 0; background: #C1DD2D; color: #0A0A0A; border: none; padding: 9px 20px; border-radius: 6px; font-size: 13.5px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: background 150ms ease; }
+    html body button.copy-btn:hover { background: #D2ED3E; color: #0A0A0A; transform: none; }
+    html body button.copy-btn svg { width: 16px; height: 16px; }
+
+    .article-sidebar { position: sticky; top: 82px; display: flex; flex-direction: column; gap: 24px; }
+    html body .article-sidebar .sidebar-card { background: #121212; border: 1px solid #222; border-radius: 8px; padding: 20px; display: block; overflow: visible; }
+    .sidebar-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #C1DD2D; margin-bottom: 14px; }
+    .toc-nav { display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; }
+    html body .toc-nav a { color: #A0A0A0; display: block; line-height: 1.4; padding: 2px 0; }
+    html body .toc-nav a:hover { color: #C1DD2D; }
+    .cta-sidebar-box { background: rgba(193,221,45,0.06); border: 1px solid rgba(193,221,45,0.25); border-radius: 8px; padding: 18px; text-align: left; }
+    .cta-sidebar-box .cta-title { font-size: 15px; color: #C1DD2D; margin-bottom: 8px; font-weight: 700; }
+    html body .cta-sidebar-box p { font-size: 13px; color: #C4C4C4; line-height: 1.5; margin-bottom: 12px; }
+
+    .takeaway-box { background: #121212; border: 1px solid #242424; border-radius: 8px; padding: 24px 28px; margin: 36px 0; }
+    html body .article-main .takeaway-box h3 { color: #C1DD2D; font-size: 19px; margin-top: 0; margin-bottom: 14px; }
+    .takeaway-box ul { margin-bottom: 0; }
+
+    .warning-box { background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.25); border-left: 4px solid #EF4444; border-radius: 6px; padding: 18px 22px; margin: 28px 0; }
+    .warning-box .warning-title { color: #F87171; font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    html body .article-main .warning-box p { color: #E5E5E5; margin-bottom: 0; font-size: 14.5px; }
+
+    .faq-section { margin-top: 56px; padding-top: 32px; border-top: 1px solid #222; }
+    .faq-item { border: 1px solid #222; border-radius: 8px; margin-bottom: 14px; background: #121212; overflow: hidden; }
+    .faq-question { padding: 18px 22px; font-size: 16px; font-weight: 700; color: #FFF; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .faq-question svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .faq-answer { padding: 0 22px 18px; font-size: 15px; color: #B8B8B8; line-height: 1.7; }
+
+    .site-footer { background: #0A0A0A; border-top: 1px solid #1C1C1C; padding: 48px 24px; text-align: center; font-size: 14px; color: #8A8A8A; margin-top: 80px; }
+    .footer-brand { font-weight: 800; font-size: 16px; color: #FFF; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .footer-desc { font-size: 13.5px; color: #A3A3A3; line-height: 1.6; }
+    .footer-nav-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #A3A3A3; margin-bottom: 12px; }
+    html body .site-footer a { color: #A0A0A0; }
+    html body .site-footer a:hover { color: #C1DD2D; }
+
+    /* Light Theme Contrast Rules (WCAG 2.2 AA Compliant) */
+    html[data-theme="light"] body { background: #FAFAFA; color: #171717; }
+    html[data-theme="light"] .site-header { background: rgba(250,250,250,0.88); border-bottom-color: #E5E5E5; }
+    html[data-theme="light"] .site-header .logo { color: #171717; }
+    html[data-theme="light"] .theme-toggle-btn { background: #F4F4F5; border-color: #D4D4D8; color: #3F3F46; }
+    html[data-theme="light"] .theme-toggle-btn:hover { color: #0A0A0A; border-color: #A1A1AA; }
+    html[data-theme="light"] body .site-header nav a:not(.header-cta) { color: #525252; }
+    html[data-theme="light"] body .site-header nav a:not(.header-cta):hover { color: #0A0A0A; }
+    html[data-theme="light"] body a.header-cta { color: #0A0A0A !important; }
+    html[data-theme="light"] .article-hero { border-bottom-color: #E5E5E5; }
+    html[data-theme="light"] body .article-hero h1 { color: #0A0A0A; }
+    html[data-theme="light"] .article-meta { color: #52525B; }
+    html[data-theme="light"] body .article-meta a { color: #4D6300; }
+    html[data-theme="light"] .article-figure figcaption { color: #52525B; }
+    html[data-theme="light"] body .article-main h2 { color: #0A0A0A; border-top-color: #E5E5E5; }
+    html[data-theme="light"] body .article-main h3 { color: #171717; }
+    html[data-theme="light"] body .article-main h4 { color: #262626; }
+    html[data-theme="light"] body .article-main p, html[data-theme="light"] body .article-main ul, html[data-theme="light"] body .article-main ol { color: #383838; }
+    html[data-theme="light"] body .article-main strong { color: #0A0A0A; }
+    html[data-theme="light"] .featured-summary { background: #F4F4F5; border-color: #E4E4E7; border-left-color: #849E00; }
+    html[data-theme="light"] body .featured-summary p { color: #18181B; }
+    html[data-theme="light"] .featured-summary li { color: #3F3F46; }
+    html[data-theme="light"] pre { background: #F4F4F5; border-color: #E4E4E7; color: #18181B; }
+    html[data-theme="light"] pre code { background: transparent; color: #18181B; }
+    html[data-theme="light"] code { background: #E4E4E7; color: #4D6300; }
+    html[data-theme="light"] a { color: #4D6300; }
+    html[data-theme="light"] a:hover { color: #364600; }
+    html[data-theme="light"] body a { color: #4D6300; }
+    html[data-theme="light"] body a:hover { color: #364600; }
+    html[data-theme="light"] body .breadcrumb a { color: #4D6300; }
+    html[data-theme="light"] body .breadcrumb a:hover { color: #364600; }
+    html[data-theme="light"] .breadcrumb .current { color: #171717; }
+    html[data-theme="light"] .breadcrumb .sep { color: #71717A; }
+    html[data-theme="light"] .sidebar-title { color: #4D6300; }
+    html[data-theme="light"] body .toc-nav a { color: #3F3F46; }
+    html[data-theme="light"] body .toc-nav a:hover { color: #4D6300; }
+    html[data-theme="light"] body .site-footer a { color: #4D6300; }
+    html[data-theme="light"] body .site-footer a:hover { color: #364600; }
+    html[data-theme="light"] .article-hero .tag { background: #E4E4E7; color: #4D6300; border-color: #D4D4D8; }
+    html[data-theme="light"] .site-footer { background: #FAFAFA; border-top-color: #E5E5E5; color: #52525B; }
+    html[data-theme="light"] .footer-brand { color: #18181B; }
+    html[data-theme="light"] .footer-desc, html[data-theme="light"] .footer-nav-title { color: #52525B; }
+    html[data-theme="light"] body .article-sidebar .sidebar-card { background: #F4F4F5; border-color: #E4E4E7; }
+    html[data-theme="light"] .cta-sidebar-box { background: #ECFDF5; border-color: #A7F3D0; }
+    html[data-theme="light"] .cta-sidebar-box .cta-title { color: #064E3B; }
+    html[data-theme="light"] body .cta-sidebar-box p { color: #047857; }
+    html[data-theme="light"] .table-container { border-color: #E4E4E7; }
+    html[data-theme="light"] .data-table th { background: #F4F4F5; color: #18181B; border-bottom-color: #E4E4E7; }
+    html[data-theme="light"] .data-table td { border-bottom-color: #E4E4E7; color: #3F3F46; }
+    html[data-theme="light"] .interactive-sandbox { background: #F4F4F5; border-color: #E4E4E7; }
+    html[data-theme="light"] .sandbox-header { border-bottom-color: #E4E4E7; }
+    html[data-theme="light"] .sandbox-title { color: #18181B; }
+    html[data-theme="light"] .control-row label, html[data-theme="light"] .checkbox-pill { color: #374151; }
+    html[data-theme="light"] .preview-stage-container { background: #F9FAFB; border-color: #D1D5DB; }
+    html[data-theme="light"] body .control-select, html[data-theme="light"] body .control-input, html[data-theme="light"] body .control-textarea { background: #FFFFFF; border-color: #D1D5DB; color: #18181B; }
+    html[data-theme="light"] body button.secondary-btn { background: #FFFFFF; border-color: #D1D5DB; color: #18181B; }
+    html[data-theme="light"] .stats-readout-box { background: #FFFFFF; border-color: #E4E4E7; }
+    html[data-theme="light"] body .stats-readout-box .stat-label { color: #52525B; }
+    html[data-theme="light"] .stat-val { color: #18181B; }
+    html[data-theme="light"] .stat-val.highlight { color: #4D6300; }
+    html[data-theme="light"] .stat-val.danger { color: #B91C1C; }
+    html[data-theme="light"] .sandbox-badge { background: #E4E4E7; color: #4D6300; border-color: #D4D4D8; }
+    html[data-theme="light"] .formula-card { background: #F4F4F5; border-color: #E4E4E7; border-left-color: #849E00; }
+    html[data-theme="light"] .formula-body { color: #18181B; }
+    html[data-theme="light"] .formula-title { color: #4D6300; }
+    html[data-theme="light"] .formula-desc { color: #52525B; }
+    html[data-theme="light"] .takeaway-box { background: #F4F4F5; border-color: #E4E4E7; }
+    html[data-theme="light"] body .article-main .takeaway-box h3 { color: #4D6300; }
+    html[data-theme="light"] .warning-box { background: #FEF2F2; border-color: #FECACA; border-left-color: #DC2626; }
+    html[data-theme="light"] .warning-box .warning-title { color: #991B1B; }
+    html[data-theme="light"] body .article-main .warning-box p { color: #7F1D1D; }
+    html[data-theme="light"] .faq-section { border-top-color: #E5E5E5; }
+    html[data-theme="light"] .faq-item { background: #F4F4F5; border-color: #E4E4E7; }
+    html[data-theme="light"] .faq-question { color: #18181B; }
+    html[data-theme="light"] .faq-answer { color: #3F3F46; }
+    html[data-theme="light"] button:focus-visible, html[data-theme="light"] input:focus-visible, html[data-theme="light"] select:focus-visible, html[data-theme="light"] textarea:focus-visible, html[data-theme="light"] a:focus-visible { outline-color: #4D6300; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" class="logo">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+        <polyline points="2 17 12 22 22 17"></polyline>
+        <polyline points="2 12 12 17 22 12"></polyline>
+      </svg>
+      <span>IconStash</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="/articles/">Articles</a>
+      <a href="/stats/">Stats</a>
+      <a href="/about/">About</a>
+      <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle visual theme">
+        <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"></circle>
+          <line x1="12" y1="1" x2="12" y2="3"></line>
+          <line x1="12" y1="21" x2="12" y2="23"></line>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+          <line x1="1" y1="12" x2="3" y2="12"></line>
+          <line x1="21" y1="12" x2="23" y2="12"></line>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+      </button>
+      <a href="/articles/" class="header-cta">Browse 144 Guides</a>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">IconStash</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="/articles/">Articles</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span class="current">Crop SVG &amp; Resize ViewBox Online</span>
+    </nav>
+
+    <header class="article-hero">
+      <span class="tag">SVG Geometry &amp; Responsive Layout</span>
+      <h1>Crop SVG &amp; Resize ViewBox Online Guide (2026): Trim Whitespace, Protect Strokes &amp; Scale Cleanly</h1>
+      <div class="article-meta">
+        <span>Published by <a href="/about/">Jouni Flemming</a></span>
+        <span aria-hidden="true">•</span>
+        <span>Updated December 8, 2026</span>
+        <span aria-hidden="true">•</span>
+        <span>22 min read</span>
+        <span aria-hidden="true">•</span>
+        <span id="meta-word-count">4,132 words</span>
+      </div>
+    </header>
+
+    <div class="article-layout">
+      <article class="article-main">
+        <div class="featured-summary">
+          <p><strong>Direct Answer:</strong> To <strong>crop SVG</strong> files and <strong>remove whitespace from SVG</strong> exports cleanly without touching individual Bezier paths, measure the true inner geometry bounding box with <code>SVGGraphicsElement.getBBox()</code>, add <code>stroke-width / 2</code> margin protection so border strokes never clip flat, apply optional optical padding or square-fit centering, and rewrite <code>viewBox="minX minY width height"</code> alongside proportional resize dimensions.</p>
+          <ul>
+            <li><strong>Interactive Client-Side SVG Cropper Below:</strong> Paste raw markup or load any <code>.svg</code> file to inspect the bloated original <code>viewBox</code> against the tight <code>getBBox()</code> crop frame, protect outer strokes, nudge coordinates, square-fit logos, and download trimmed XML offline.</li>
+            <li><strong>Solve the Silent Stroke-Clipping Bug:</strong> Learn why naive <code>getBBox()</code> cropping slices off 50% of thick outer borders and how adding <code>strokeWidth / 2</code> solves perimeter flattening mathematically.</li>
+            <li><strong>Preserve Design-System Grid Parity:</strong> Grounded in IconStash's catalog of <strong>134,701 SVG icons across 28 libraries</strong> (94.5% permissive MIT/Apache 2.0/ISC/CC0), know when to strip dead artboard whitespace vs. when to keep uniform 24×24 optical margins.</li>
+            <li><strong>Drop-In DOM &amp; Node.js Algorithms:</strong> Copy production JavaScript functions for automated CI logo trimming, invisible artboard <code>&lt;rect&gt;</code> stripping, and responsive <code>viewBox</code> resizing.</li>
+          </ul>
+        </div>
+
+        <figure class="article-figure">
+          <img src="/assets/articles/crop-svg-and-resize-viewbox-online-guide.jpg"
+               alt="Precision vector crop frame trimming an oversized dark artboard down to glowing electric lime SVG logo boundaries with stroke-margin guides"
+               width="1200" height="675"
+               fetchpriority="high" decoding="async">
+          <figcaption>Figure 1: Tight bounding-box cropping collapsing dead artboard whitespace while safeguarding outer vector strokes inside the viewBox.</figcaption>
+        </figure>
+
+        <section id="section-why-svg-whitespace">
+          <h2>1. Why SVG Exports Ship with Dead Whitespace (And Why Naive Resizing Fails)</h2>
+          <p><strong>Short Answer:</strong> Design tools like Figma, Adobe Illustrator, and Canva routinely export full artboard coordinates rather than tight glyph bounds—leaving 40% to 80% invisible margin inside the <code>viewBox</code> that shrinks logos inside navbar headers and misaligns button icons.</p>
+
+          <p>Every frontend engineer has hit the exact same layout puzzle: you drop a brand-new <code>logo.svg</code> file into a header bar with <code>class="h-8 w-auto"</code>, and instead of standing 32 pixels tall, the wordmark renders like a microscopic 12-pixel stamp floating in the middle of an invisible box. When you search for an <strong>svg cropper</strong> to <strong>trim svg whitespace</strong>, the root cause is almost never the vector path data itself—it is a bloated <code>viewBox</code> rectangle inherited from a designer's 800×600 artboard or an uncropped 512×512 Figma frame.</p>
+
+          <p>Trying to fix that shrinkage with CSS hacks—like applying negative margins (<code>-my-4</code>) or <code>transform: scale(1.8)</code>—creates fragile layout shifts across breakpoints and breaks flexbox alignment with neighboring text. Meanwhile, opening a massive vector diagram inside a desktop suite just to resize the canvas often alters path decimal precision or injects unwanted XML metadata.</p>
+
+          <p>The clean mathematical solution is lossless <code>viewBox</code> cropping. Because SVG coordinates are decoupled from physical pixels, shrinking <code>viewBox="0 0 512 512"</code> down to the tight geometric envelope <code>viewBox="94 176 324 160"</code> instantly removes 79% of dead whitespace, enlarges the visible logo to fill its CSS height naturally, and leaves every Bezier curve 100% untouched. Even better, pairing tight bounding-box detection with proportional <code>width</code> and <code>height</code> scaling lets you <strong>resize svg online</strong> cleanly in a single pass.</p>
+
+          <h3>Four Common Causes of Oversized SVG Whitespace</h3>
+          <ol>
+            <li><strong>Artboard-Locked Exports:</strong> Exporting an entire <code>1000x1000</code> or <code>1920x1080</code> Illustrator artboard when the visible illustration sits inside a small central quadrant.</li>
+            <li><strong>Invisible Transparent Bounding Boxes:</strong> Figma and Sketch icon frames frequently ship with a hidden <code>&lt;rect width="24" height="24" fill="none"/&gt;</code> or <code>fill-opacity="0.01"</code> slice layer that tricks naive bounding checks into preserving empty margins.</li>
+            <li><strong>Hidden <code>opacity="0"</code> Masks &amp; Off-Canvas Guides:</strong> Unused layer remnants placed outside the main glyph expand the root SVG bounding box even though they paint zero visible ink.</li>
+            <li><strong>Non-Zero Artboard Origins:</strong> Copying a sub-selection directly out of a giant multi-screen canvas occasionally preserves offset coordinates such as <code>viewBox="1240 480 64 64"</code>, clipping or displacing the graphic inside its container.</li>
+          </ol>
+
+          <h3>How Dead SVG Whitespace Breaks Navbar Alignment, Button Hitboxes &amp; CLS</h3>
+          <p>Excess whitespace inside a logo or icon <code>viewBox</code> is not merely an aesthetic annoyance—it directly corrupts downstream CSS layout geometry. When a navigation bar places a brand wordmark inside a <code>36px</code> tall flex container alongside text links, CSS computes vertical centering from the outer <code>&lt;svg&gt;</code> box rather than the visible ink inside it. If an uncropped logo carries <code>30px</code> of invisible top padding and <code>12px</code> of bottom padding, the visible lettering appears visibly dropped below the navbar centerline. Similarly, inside mobile tap targets or hero call-to-action cards, uncropped vector illustrations force neighboring headings miles apart on mobile screens—tempting developers into brittle negative CSS margins that collapse whenever viewport widths shift.</p>
+
+          <p>Beyond vertical misalignment, bloated artboard boxes distort horizontal spacing inside card grids, pricing tables, and footer partner strips. When three SaaS partner logos each ship with different arbitrary margin ratios—say 10% dead margin on Logo A, 48% on Logo B, and 65% on Logo C—setting <code>height: 28px</code> across all three logos causes Logo C to render at less than half the height of Logo A. Trimming every vector cleanly to its visible ink envelope restores immediate visual parity across every grid slot.</p>
+        </section>
+
+        <section id="section-getbbox-stroke-math">
+          <h2>2. The getBBox() Algorithm &amp; Protecting Strokes from Perimeter Clipping</h2>
+          <p><strong>Short Answer:</strong> Calling <code>svgRoot.getBBox()</code> returns the exact tightest rectangle enclosing all vector geometry, yet it omits stroke thickness—so any production <strong>crop svg online</strong> tool must expand each boundary edge by <code>maxStrokeWidth / 2</code> before writing the cropped <code>viewBox</code>.</p>
+
+          <p>In the W3C SVG DOM specification, <code>SVGGraphicsElement.getBBox()</code> computes the tightest axis-aligned bounding box around the geometric paths and shapes inside an element in user coordinate space. Crucially, the specification explicitly excludes stroke width, linecaps, markers, and filter blurs from <code>getBBox()</code>. If a circle sits at <code>cx="50" cy="50" r="20"</code>, <code>getBBox()</code> reports <code>{ x: 30, y: 30, width: 40, height: 40 }</code> regardless of whether <code>stroke-width</code> is <code>0</code> or <code>8</code>!</p>
+
+          <div class="formula-card">
+            <div class="formula-title">Stroke-Protected Cropped ViewBox Equations</div>
+            <div class="formula-body">margin = (protectStrokes ? maxStrokeWidth / 2 : 0) + pad &nbsp;|&nbsp; croppedVB = [bbox.x - margin, bbox.y - margin, bbox.width + 2*margin, bbox.height + 2*margin]</div>
+            <div class="formula-desc">Adding half of the widest stroke width on all four sides prevents perimeter flattening on thick borders, while optical padding creates clean breathing room around round linecaps and acute miter joins.</div>
+          </div>
+
+          <p>If you crop that <code>stroke-width="8"</code> circle blindly to <code>viewBox="30 30 40 40"</code>, the browser clips off all 4 outer units of the stroke—leaving flat, squared-off scars on the top, bottom, left, and right tangents of your circle. Adding <code>stroke-width / 2 = 4</code> units to every side expands the safe boundary to <code>viewBox="26 26 48 48"</code>, preserving the entire stroke cleanly to the outermost pixel.</p>
+
+          <h3>Corner Overhang Math: Square Caps &amp; Acute Miter Joins</h3>
+          <p>While <code>stroke-width / 2</code> protects smooth circles and <code>round</code> caps completely, sharp geometric polygons with <code>stroke-linejoin="miter"</code> or diagonal lines with <code>stroke-linecap="square"</code> protrude slightly further beyond the centerline than half a stroke width. At a crisp 90-degree corner (such as a rectangle or diamond), the diagonal corner extends outward by <code>0.707 * strokeWidth</code> along each axis; for acute star tips or sharp chevrons, a miter corner reaches up to <code>(strokeWidth / 2) / sin(angle / 2)</code> until clamped by <code>stroke-miterlimit</code> (which defaults to <code>4</code>). Adding <code>2px</code> to <code>6px</code> of optical padding on top of the baseline <code>stroke-width / 2</code> guard guarantees that even pointed star vertices never graze the outer <code>viewBox</code> clip border.</p>
+
+          <div class="formula-card">
+            <div class="formula-title">1:1 Square-Fit Centering ViewBox Formula</div>
+            <div class="formula-body">side = max(cropW, cropH) &nbsp;|&nbsp; squareX = cropX + (cropW - side) / 2 &nbsp;|&nbsp; squareY = cropY + (cropH - side) / 2</div>
+            <div class="formula-desc">Normalizes non-square logos or tall glyphs into a uniform <code>1:1</code> square coordinate frame without distorting path aspect ratios, keeping every glyph centered along its shorter axis.</div>
+          </div>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cropping Strategy</th>
+                  <th scope="col">Bounding Calculation</th>
+                  <th scope="col">Thick Stroke Safety</th>
+                  <th scope="col">Best Production Use Case</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Raw <code>getBBox()</code> Tight Trim</strong></td>
+                  <td>Exact path/fill bounds only</td>
+                  <td>Clips 50% of perimeter strokes</td>
+                  <td>Pure filled typography &amp; solid logos (<code>stroke="none"</code>)</td>
+                </tr>
+                <tr>
+                  <td><strong>Stroke-Protected <code>getBBox()</code></strong></td>
+                  <td><code>bbox ± (maxStroke / 2 + pad)</code></td>
+                  <td>100% stroke edge preservation</td>
+                  <td>Mixed stroke/fill illustrations, badges, custom diagrams</td>
+                </tr>
+                <tr>
+                  <td><strong>Square-Fit Centered Crop</strong></td>
+                  <td><code>S = max(w, h) + 2 * margin</code></td>
+                  <td>100% safe + equal 1:1 box</td>
+                  <td>Favicons, avatar icons, uniform UI icon grids</td>
+                </tr>
+                <tr>
+                  <td><strong>Manual Nudge + Aspect Resize</strong></td>
+                  <td><code>minX + dx, minY + dy</code> + W/H lock</td>
+                  <td>Designer-tuned optical balance</td>
+                  <td>Asymmetric wordmarks, arrows, play triangles</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Why Invisible Background Rectangles Poison Auto-Crop Results</h3>
+          <p>Before invoking <code>getBBox()</code> on a Figma or Illustrator export, inspect the DOM tree for full-canvas spacer nodes—typically a leading <code>&lt;rect x="0" y="0" width="512" height="512" fill="none"/&gt;</code> or <code>fill-opacity="0"</code>. Because <code>getBBox()</code> still includes transparent geometric shapes in its union calculation, leaving that invisible rectangle attached forces <code>getBBox()</code> to return <code>0 0 512 512</code> and report 0% whitespace removed. Ignoring or removing invisible zero-paint spacer rects before measurement ensures auto-crop snaps cleanly to the true visible artwork.</p>
+
+          <p>A subtle variation of the invisible spacer trap occurs with white opaque backing rectangles (<code>&lt;rect width="512" height="512" fill="#FFFFFF"/&gt;</code>) placed behind dark logos by designers who wanted a solid canvas preview while exporting. Because that white rectangle carries a solid fill, automated bounding-box detectors cannot distinguish it from intentional artwork unless explicitly deleted or ignored as a background layer. Checking the opening child elements inside your SVG source and deleting full-canvas background rects before clicking Auto-Crop immediately reveals the tight inner glyph bounds.</p>
+        </section>
+
+        <section id="section-resizing-vs-scaling">
+          <h2>3. Resizing SVG Online: Viewport width/height vs. viewBox Coordinate Scaling</h2>
+          <p><strong>Short Answer:</strong> To <strong>resize svg online</strong> without stretching, update the outer <code>width</code> and <code>height</code> attributes proportionally while keeping the cropped <code>viewBox</code> intact—or omit fixed pixel attributes completely so CSS controls responsive layout.</p>
+
+          <p>A common point of confusion when engineers try to <strong>scale svg viewbox</strong> attributes is mixing up viewport sizing with user-space coordinate scaling. An SVG carries two independent sizing layers:</p>
+          <ul>
+            <li><strong><code>viewBox="minX minY vbW vbH"</code> (Internal Coordinate Canvas):</strong> Defines the abstract vector grid in which all child <code>&lt;path&gt;</code>, <code>&lt;circle&gt;</code>, and <code>&lt;rect&gt;</code> coordinates live. Changing <code>vbW</code> and <code>vbH</code> crops or zooms the camera window onto the artwork—it does <em>not</em> resize the physical pixel box on screen unless <code>width</code> and <code>height</code> are absent.</li>
+            <li><strong><code>width</code> &amp; <code>height</code> (External Layout Viewport):</strong> Defines the CSS box dimensions the browser reserves in the HTML layout or uses as the default rasterization target inside an <code>&lt;img src="logo.svg"&gt;</code> tag.</li>
+          </ul>
+
+          <p>When you want a cropped <code>324 x 160</code> wordmark to render cleanly at <code>200px</code> wide in an email header or CMS slot, keep <code>viewBox="94 176 324 160"</code> unchanged and set <code>width="200" height="99"</code> (with aspect ratio locked). Conversely, when building a responsive React or Astro component, omit rigid pixel <code>width</code>/<code>height</code> or set <code>width="100%"</code> with the cropped <code>viewBox</code> so Tailwind utilities control size cleanly across mobile and desktop viewports. Dive deeper into viewport behavior in our <a href="/articles/understanding-svg-viewbox-guide/">SVG viewBox guide</a>, <a href="/articles/how-to-make-svg-responsive-guide/">Responsive SVG guide</a>, and <a href="/articles/how-to-use-svg-preserveaspectratio-guide/">SVG preserveAspectRatio guide</a>.</p>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">SVG Resize Pattern</th>
+                  <th scope="col">Root Attributes Written</th>
+                  <th scope="col">Behavior in Flexbox / CSS</th>
+                  <th scope="col">Recommended Scenario</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Aspect-Locked Fixed Resize</strong></td>
+                  <td>Cropped <code>viewBox</code> + proportional <code>width</code> &amp; <code>height</code></td>
+                  <td>Reserves exact intrinsic box; pair with <code>height: auto</code> in CSS</td>
+                  <td><code>&lt;img src="logo.svg"&gt;</code> embeds, CLS-safe hero graphics</td>
+                </tr>
+                <tr>
+                  <td><strong>Pure Fluid <code>viewBox</code> Only</strong></td>
+                  <td>Cropped <code>viewBox</code>; omit <code>width</code> &amp; <code>height</code></td>
+                  <td>Controlled 100% by Tailwind <code>h-8 w-auto</code> or CSS rules</td>
+                  <td>Inline React/Svelte/Astro components</td>
+                </tr>
+                <tr>
+                  <td><strong>Square-Fit Icon Slot</strong></td>
+                  <td>1:1 Square <code>viewBox</code> + <code>width="24" height="24"</code></td>
+                  <td>Uniform grid alignment across mixed icon sets</td>
+                  <td>App buttons, navigation rails, favicons</td>
+                </tr>
+                <tr>
+                  <td><strong>Non-Proportional Stretch</strong></td>
+                  <td>Unlocked <code>width</code>/<code>height</code> + <code>preserveAspectRatio="none"</code></td>
+                  <td>Distorts aspect ratio to fill arbitrary container boxes</td>
+                  <td>Full-bleed wave dividers and background meshes only</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Why Omitting viewBox During a Resize Permanently Breaks Scaling</h3>
+          <p>A frequent mistake when editing SVG files manually is deleting <code>viewBox</code> and typing <code>width="64" height="64"</code> in hopes of scaling a <code>256x256</code> logo down to 64 pixels. Without a <code>viewBox</code>, the browser maps user coordinates 1:1 to CSS pixels—so shrinking <code>width</code> and <code>height</code> acts like a pair of scissors, cropping out only the top-left 64×64 corner of the original 256×256 drawing! Always retain your cropped <code>viewBox</code> whenever modifying <code>width</code> or <code>height</code> so the browser transforms the entire vector cleanly into the new box.</p>
+        </section>
+
+        <section id="section-architecture-diagram">
+          <h2>4. Figure 2: Client-Side SVG Auto-Crop, Stroke Protection &amp; Resize Pipeline</h2>
+          <p><strong>Short Answer:</strong> An accurate client-side SVG cropper sanitizes untrusted XML, mounts an offscreen SVG node to measure real browser <code>getBBox()</code> bounds (excluding invisible spacers), applies <code>stroke-width / 2</code> protection plus padding or square-fit centering, and serializes clean cropped markup.</p>
+
+          <p>Figure 2 maps the four-stage geometry pipeline powering the interactive crop studio below.</p>
+
+          <figure class="article-figure">
+            <svg viewBox="0 0 960 320" width="960" height="320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figure 2: Client-Side SVG Auto-Crop, Stroke Protection and ViewBox Resize Architecture">
+              <rect width="960" height="320" fill="#0D0D0D" rx="8" stroke="#222222" stroke-width="1"></rect>
+              <defs>
+                <marker id="cropArrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+                  <polygon points="0 0, 8 3, 0 6" fill="#C1DD2D"></polygon>
+                </marker>
+              </defs>
+
+              <g transform="translate(24, 40)">
+                <rect width="196" height="240" fill="#141414" stroke="#262626" rx="6"></rect>
+                <text x="98" y="32" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE 1: SCRUB</text>
+                <text x="98" y="56" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">Parse &amp; Clean Tree</text>
+                <rect x="18" y="78" width="160" height="28" fill="#1C1C1C" rx="4"></rect>
+                <text x="98" y="96" fill="#A3A3A3" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">DOMParser('image/svg+xml')</text>
+                <text x="98" y="136" fill="#CCCCCC" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">Strip Active XSS Payloads</text>
+                <text x="98" y="156" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Detect Spacer Rects</text>
+                <rect x="18" y="182" width="160" height="28" fill="#1C1C1C" rx="4" stroke="#C1DD2D" stroke-width="0.6"></rect>
+                <text x="98" y="200" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">100% Local Browser</text>
+                <text x="98" y="228" fill="#9CA3AF" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Zero File Uploads</text>
+              </g>
+
+              <line x1="220" y1="160" x2="250" y2="160" stroke="#C1DD2D" stroke-width="2" marker-end="url(#cropArrow)"></line>
+
+              <g transform="translate(258, 40)">
+                <rect width="196" height="240" fill="#141414" stroke="#262626" rx="6"></rect>
+                <text x="98" y="32" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE 2: MEASURE</text>
+                <text x="98" y="56" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">Tight Bounding Box</text>
+                <rect x="18" y="78" width="160" height="28" fill="#1C1C1C" rx="4"></rect>
+                <text x="98" y="96" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">SVGGraphicsElement.getBBox()</text>
+                <text x="98" y="136" fill="#CCCCCC" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">Geometric Fallback Engine</text>
+                <text x="98" y="156" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Max Stroke Scan</text>
+                <rect x="18" y="182" width="160" height="28" fill="#1C1C1C" rx="4" stroke="#38BDF8" stroke-width="0.6"></rect>
+                <text x="98" y="200" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">stroke-width / 2 Margin</text>
+                <text x="98" y="228" fill="#9CA3AF" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Zero Edge Clipping</text>
+              </g>
+
+              <line x1="454" y1="160" x2="484" y2="160" stroke="#C1DD2D" stroke-width="2" marker-end="url(#cropArrow)"></line>
+
+              <g transform="translate(492, 40)">
+                <rect width="196" height="240" fill="#141414" stroke="#262626" rx="6"></rect>
+                <text x="98" y="32" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE 3: FIT</text>
+                <text x="98" y="56" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">Pad, Nudge &amp; Resize</text>
+                <rect x="18" y="78" width="160" height="28" fill="#1C1C1C" rx="4"></rect>
+                <text x="98" y="96" fill="#FBBF24" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Padding 0–48 + X/Y Nudge</text>
+                <text x="98" y="136" fill="#CCCCCC" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">Optional 1:1 Square-Fit</text>
+                <text x="98" y="156" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Aspect-Ratio Locked W/H</text>
+                <rect x="18" y="182" width="160" height="28" fill="#1C1C1C" rx="4" stroke="#FBBF24" stroke-width="0.6"></rect>
+                <text x="98" y="200" fill="#FBBF24" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Dual-Frame Overlay</text>
+                <text x="98" y="228" fill="#9CA3AF" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Old vs Cropped Bounds</text>
+              </g>
+
+              <line x1="688" y1="160" x2="718" y2="160" stroke="#C1DD2D" stroke-width="2" marker-end="url(#cropArrow)"></line>
+
+              <g transform="translate(726, 40)">
+                <rect width="210" height="240" fill="#141414" stroke="#262626" rx="6"></rect>
+                <text x="105" y="32" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">STAGE 4: EXPORT</text>
+                <text x="105" y="56" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">Trimmed Clean XML</text>
+                <rect x="18" y="78" width="174" height="28" fill="#1C1C1C" rx="4"></rect>
+                <text x="105" y="96" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Rewrite viewBox + W/H</text>
+                <text x="105" y="136" fill="#CCCCCC" font-family="'Inter', sans-serif" font-size="12" text-anchor="middle">Whitespace Savings %</text>
+                <text x="105" y="156" fill="#9CA3AF" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">100% Lossless Paths</text>
+                <rect x="18" y="182" width="174" height="28" fill="#1C1C1C" rx="4" stroke="#C1DD2D" stroke-width="0.6"></rect>
+                <text x="105" y="200" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="10.5" text-anchor="middle">Copy XML / Download .svg</text>
+                <text x="105" y="228" fill="#9CA3AF" font-family="'Inter', sans-serif" font-size="11" text-anchor="middle">Production Ready</text>
+              </g>
+            </svg>
+            <figcaption>Figure 2: Four-stage SVG auto-crop and viewBox resize architecture integrating getBBox() geometry bounds, stroke-width margin guards, and dual-frame inspection.</figcaption>
+          </figure>
+        </section>
+
+        <section id="section-interactive-cropper">
+          <h2>5. Interactive Crop SVG &amp; Resize ViewBox Online Sandbox</h2>
+          <p><strong>Short Answer:</strong> Paste any bloated SVG or load a local <code>.svg</code> file below to auto-crop dead artboard whitespace with <code>getBBox()</code>, toggle <code>stroke-width / 2</code> margin protection, tune padding or X/Y crop nudges, square-fit or resize dimensions, and export cropped XML offline.</p>
+
+          <p>In the dual-frame stage below, the dashed coral outline marks your original bloated <code>viewBox</code>, while the bright electric lime box highlights the trimmed output <code>viewBox</code>. Try switching presets—especially the Thick-Stroke Icon—and toggling stroke margin protection to watch perimeter clipping disappear immediately.</p>
+
+          <div class="interactive-sandbox" id="interactive-svg-cropper-studio">
+            <div class="sandbox-header">
+              <div class="sandbox-title">
+                <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1DD2D" stroke-width="2">
+                  <path d="M6.13 1L6 16a2 2 0 0 0 2 2h15"></path>
+                  <path d="M1 6.13L16 6a2 2 0 0 1 2 2v15"></path>
+                </svg>
+                <span>Client-Side SVG Cropper &amp; ViewBox Resizer</span>
+              </div>
+              <span class="sandbox-badge">getBBox() + Stroke Guard</span>
+            </div>
+
+            <div class="sandbox-controls">
+              <div class="control-row">
+                <label for="crop-preset-select">SVG Whitespace Sample</label>
+                <select id="crop-preset-select" class="control-select">
+                  <option value="bloated-artboard" selected>Bloated Artboard Logo (72% Dead Margin)</option>
+                  <option value="thick-stroke">Thick-Stroke Icon (Clip Guard Demo)</option>
+                  <option value="offcenter-figma">Off-Center Figma Selection</option>
+                  <option value="wide-wordmark">Wide Horizontal Emblem</option>
+                </select>
+              </div>
+
+              <div class="control-row">
+                <label for="crop-padding-slider">Optical Padding (<span id="crop-padding-val">4</span> units)</label>
+                <input type="range" id="crop-padding-slider" class="control-input" min="0" max="48" step="1" value="4">
+              </div>
+
+              <div class="control-row">
+                <label for="crop-nudge-x">Horizontal Crop Nudge (X)</label>
+                <input type="number" id="crop-nudge-x" class="control-input" min="-100" max="100" step="1" value="0">
+              </div>
+
+              <div class="control-row">
+                <label for="crop-nudge-y">Vertical Crop Nudge (Y)</label>
+                <input type="number" id="crop-nudge-y" class="control-input" min="-100" max="100" step="1" value="0">
+              </div>
+
+              <div class="control-row">
+                <label for="crop-width-input">Target Resize Width (px)</label>
+                <input type="number" id="crop-width-input" class="control-input" min="16" max="1024" step="1" value="256">
+              </div>
+
+              <div class="control-row">
+                <label for="crop-height-input">Target Resize Height (px)</label>
+                <input type="number" id="crop-height-input" class="control-input" min="16" max="1024" step="1" value="256">
+              </div>
+
+              <div class="control-row">
+                <label for="crop-zoom-slider">Stage Zoom (<span id="crop-zoom-val">100%</span>)</label>
+                <input type="range" id="crop-zoom-slider" class="control-input" min="50" max="250" step="10" value="100">
+              </div>
+
+              <div class="control-row">
+                <label for="crop-file-input">Load Local .svg File</label>
+                <input type="file" id="crop-file-input" class="control-input" accept=".svg,image/svg+xml">
+              </div>
+            </div>
+
+            <div class="checkbox-row">
+              <label class="checkbox-pill" for="crop-stroke-protect-toggle">
+                <input type="checkbox" id="crop-stroke-protect-toggle" checked>
+                <span>Protect Outer Strokes (+stroke-width / 2)</span>
+              </label>
+              <label class="checkbox-pill" for="crop-lock-ar-toggle">
+                <input type="checkbox" id="crop-lock-ar-toggle" checked>
+                <span>Lock Aspect Ratio on Resize</span>
+              </label>
+              <label class="checkbox-pill" for="crop-square-fit-toggle">
+                <input type="checkbox" id="crop-square-fit-toggle">
+                <span>1:1 Square-Fit Centering</span>
+              </label>
+              <button type="button" class="secondary-btn" id="crop-autocrop-btn">Auto-Crop Whitespace</button>
+            </div>
+
+            <div class="control-row">
+              <label for="crop-code-input">Input SVG Markup (Paste or Edit Live)</label>
+              <textarea id="crop-code-input" class="control-textarea" spellcheck="false"></textarea>
+            </div>
+
+            <div class="preview-stage-container">
+              <svg id="crop-live-canvas" viewBox="0 0 760 440" width="760" height="440" xmlns="http://www.w3.org/2000/svg" tabindex="0" role="graphics-document" aria-label="Interactive SVG Cropper Dual-Frame Preview Stage">
+              </svg>
+            </div>
+
+            <div class="stats-readout-box" aria-live="polite">
+              <div class="stat-item">
+                <span class="stat-label">Original viewBox</span>
+                <span class="stat-val" id="crop-stat-orig-vb">0 0 200 200</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Tight getBBox()</span>
+                <span class="stat-val" id="crop-stat-bbox">56 56 88 88</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Cropped viewBox</span>
+                <span class="stat-val highlight" id="crop-stat-new-vb">52 52 96 96</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Whitespace Removed</span>
+                <span class="stat-val highlight" id="crop-stat-removed">77.0%</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Aspect Ratio</span>
+                <span class="stat-val" id="crop-stat-ar">1.00 : 1</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-label">Output Dimensions</span>
+                <span class="stat-val" id="crop-stat-dims">256×256 px</span>
+              </div>
+            </div>
+
+            <div class="action-btn-row">
+              <button type="button" class="secondary-btn" id="crop-reset-btn">Reset Crop &amp; Pan</button>
+              <button type="button" class="secondary-btn" id="crop-copy-btn">Copy Cropped XML</button>
+              <button type="button" class="copy-btn" id="crop-download-btn">
+                <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Cropped .svg</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section id="section-square-fit-optical">
+          <h2>6. Square-Fit Centering vs. Tight Cropping: Design-System Parity Rules</h2>
+          <p><strong>Short Answer:</strong> Tightly trim dead margins on standalone logos, banners, and illustrations, yet preserve square <code>1:1</code> centering and optical breathing room on UI icon sets so narrow symbols like bookmarks or exclamation marks align cleanly alongside square icons.</p>
+
+          <p>Across the <a href="/stats/">IconStash 28-library open catalog</a> covering 134,701 SVG icons (including 127,291 permissive MIT, Apache 2.0, ISC, and CC0 icons), every top UI icon system enforces strict optical grid discipline rather than blind tight cropping:</p>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Library Family</th>
+                  <th scope="col">Icon Count</th>
+                  <th scope="col">Master viewBox Grid</th>
+                  <th scope="col">Built-In Optical Padding</th>
+                  <th scope="col">Crop Guidance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Lucide / Tabler / Iconoir</strong></td>
+                  <td>1,979 / 6,324 / 2,020</td>
+                  <td><code>0 0 24 24</code></td>
+                  <td>2px live zone inset (<code>2–22</code>)</td>
+                  <td>Do NOT tight-crop; keep 24×24 parity</td>
+                </tr>
+                <tr>
+                  <td><strong>Bootstrap Icons / Radix</strong></td>
+                  <td>2,090 / 345</td>
+                  <td><code>0 0 16 16</code> / <code>15 15</code></td>
+                  <td>1px–1.5px optical margin</td>
+                  <td>Use square-fit padding if scaling to 24×24</td>
+                </tr>
+                <tr>
+                  <td><strong>Fluent UI / Material Symbols</strong></td>
+                  <td>20,170 / 18,547</td>
+                  <td><code>0 0 20 20</code> / <code>24 24</code></td>
+                  <td>Uniform keyline trimbox</td>
+                  <td>Square-fit center only if mixing grids</td>
+                </tr>
+                <tr>
+                  <td><strong>Simple Icons (Brand Marks)</strong></td>
+                  <td>3,714 (CC0)</td>
+                  <td><code>0 0 24 24</code></td>
+                  <td>Normalized to 24px max axis</td>
+                  <td>Safe to tight-crop for horizontal header locks</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Why Optical Centering Beats Blind Mathematical Centering</h3>
+          <p>Suppose you crop a right-pointing play triangle (<code>&lt;polygon points="6,4 20,12 6,20"/&gt;</code>) and center it inside a square avatar badge using pure bounding-box midpoint math. Even though the bounding rectangle sits mathematically dead-center, human vision perceives the wide left base as heavy—making the triangle look awkwardly shifted left. Nudging the cropped <code>viewBox</code> <code>minX</code> slightly negative (<code>-1.5</code> units) shifts the triangle optically right toward its center of visual mass, restoring crisp perceptual balance inside circular buttons.</p>
+
+          <h3>Cropping &amp; Padding Rules for App Icons, Favicons &amp; PWA Maskable Tiles</h3>
+          <p>When preparing a tight-cropped logo SVG for browser favicons or mobile launcher manifests, cropping all the way to the outer edge works great for standard desktop browser tabs (<code>favicon.svg</code>), yet fails inside rounded or squircle OS masks. For Android adaptive icons and PWA maskable icons, re-expand the cropped <code>viewBox</code> with generous symmetric padding so the core mark stays safely inside the central 80% safe-zone circle (or 66dp out of 108dp on Android). Consult our <a href="/articles/app-icon-sizes-pwa-and-adaptive-icons-guide/">App Icon Sizes &amp; Adaptive Safe-Zone Guide</a> for exact platform coordinates.</p>
+
+          <h3>Balancing Visual Weight Across 1:1 Icons vs. Wide Wordmarks</h3>
+          <p>Once you crop a horizontal brand wordmark (such as <code>4:1</code> aspect ratio) tightly to its ink bounds and place it beside a square <code>1:1</code> app emblem, remember that equal pixel heights do not equal equal perceived visual area. A square solid shield at <code>32x32</code> pixels occupies 1,024 square pixels, whereas a wide <code>32px</code>-tall wordmark spans <code>128x32</code> (4,096 square pixels) and dominates the visual hierarchy. Adjusting container sizes by aspect ratio—or wrapping standalone icons inside a padded <code>1:1</code> Square-Fit <code>viewBox</code> while leaving horizontal wordmarks tightly cropped—achieves crisp typographic balance across headers, footers, and documentation cards.</p>
+        </section>
+
+        <section id="section-transforms-filters-edge-cases">
+          <h2>7. Handling Nested Transforms, SVG Filters, ClipPaths &amp; Text Bounds</h2>
+          <p><strong>Short Answer:</strong> Calling <code>getBBox()</code> on child shapes ignores parent <code>transform</code> matrices and SVG drop shadows; always measure the outer container <code>&lt;g&gt;</code> or root <code>&lt;svg&gt;</code> inside a live browser layout, and add extra filter padding whenever <code>&lt;feGaussianBlur&gt;</code> or <code>&lt;feDropShadow&gt;</code> is present.</p>
+
+          <p>Four subtle edge cases trip up naive geometric SVG croppers that parse only numeric <code>&lt;path&gt;</code> strings with regexes:</p>
+          <ul>
+            <li><strong>Transformed Child Groups:</strong> A path defined at <code>M 10 10</code> inside <code>&lt;g transform="translate(120, 80) rotate(45)"&gt;</code> renders far away from <code>(10, 10)</code>. Measuring <code>svgRoot.getBBox()</code> inside the browser DOM automatically evaluates every nested affine transform matrix across all descendants.</li>
+            <li><strong>Gaussian Blur &amp; Drop-Shadow Halos:</strong> An SVG filter region defaults to <code>x="-10%" y="-10%" width="120%" height="120%"</code> around the object bounding box. Tightly cropping to <code>getBBox()</code> clips soft drop shadows abruptly into hard rectangles unless you expand padding by roughly <code>3 * stdDeviation</code>.</li>
+            <li><strong>Live <code>&lt;text&gt;</code> Elements:</strong> Text widths depend on active font metrics, letter spacing, and font weight—none of which can be guessed from XML coordinates alone. Measuring via live DOM <code>getBBox()</code> captures actual rendered glyph bounds (after fonts finish loading via <code>document.fonts.ready</code>).</li>
+            <li><strong>Clipped Artwork via <code>&lt;clipPath&gt;</code>:</strong> If a designer drew a giant <code>1000x1000</code> background gradient and masked it inside a small <code>120x120</code> circular <code>clipPath</code>, <code>getBBox()</code> still reports the unclipped <code>1000x1000</code> underlying shape! For clipped artboards, read the bounds of the <code>&lt;clipPath&gt;</code> geometry itself or intersect bounds manually.</li>
+          </ul>
+
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">DOM Measurement API</th>
+                  <th scope="col">Coordinate System</th>
+                  <th scope="col">Includes Strokes / Filters?</th>
+                  <th scope="col">Works Under <code>display: none</code>?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>SVGGraphicsElement.getBBox()</code></td>
+                  <td>Local SVG user units (pre-root transform)</td>
+                  <td>No (fill/path centerline geometry only)</td>
+                  <td>No (returns zeros or throws)</td>
+                </tr>
+                <tr>
+                  <td><code>element.getBoundingClientRect()</code></td>
+                  <td>CSS viewport pixels (post-zoom &amp; scroll)</td>
+                  <td>Partially (includes layout box, varies by engine)</td>
+                  <td>No (returns zeros)</td>
+                </tr>
+                <tr>
+                  <td><code>getBBox({ stroke: true })</code> (SVG 2 draft)</td>
+                  <td>Local SVG user units</td>
+                  <td>Intended, but inconsistently supported</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td>Geometric Path Parser Fallback</td>
+                  <td>Static XML user coordinates</td>
+                  <td>Manual via <code>stroke-width</code> scan</td>
+                  <td>Yes (works in headless Node/Workers)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="section-automation-ci">
+          <h2>8. Automating SVG Whitespace Trimming in JavaScript &amp; Node.js Build Pipelines</h2>
+          <p><strong>Short Answer:</strong> In browser apps, mount parsed SVG XML inside an offscreen hidden container to read <code>getBBox()</code> and compute maximum stroke width; in headless Node.js CI pipelines, pair <code>svg-path-bbox</code> or Playwright/Chromium <code>getBBox()</code> with deterministic XML attribute rewriting.</p>
+
+          <pre><code>// Browser Auto-Crop Utility with Stroke-Width Margin Protection
+export function autoCropSvgString(rawSvg, { padding = 4, protectStrokes = true, squareFit = false } = {}) {
+  const parser = new DOMParser();
+  const doc = parser.parseFromString(rawSvg, 'image/svg+xml');
+  const root = doc.documentElement;
+  if (!root || root.tagName.toLowerCase() !== 'svg') throw new Error('Invalid SVG');
+
+  // Remove invisible full-canvas spacer rects (fill="none" or opacity="0")
+  for (const r of [...root.querySelectorAll('rect')]) {
+    const fill = (r.getAttribute('fill') || '').toLowerCase();
+    const stroke = (r.getAttribute('stroke') || 'none').toLowerCase();
+    const op = parseFloat(r.getAttribute('fill-opacity') ?? '1');
+    if ((fill === 'none' || fill === 'transparent' || op === 0) && stroke === 'none') {
+      r.remove();
+    }
+  }
+
+  const host = document.createElement('div');
+  host.style.cssText = 'position:absolute;left:-9999px;top:-9999px;width:0;height:0;overflow:hidden;visibility:hidden;pointer-events:none;';
+  document.body.appendChild(host);
+  const cloned = document.importNode(root, true);
+  host.appendChild(cloned);
+
+  const bbox = cloned.getBBox();
+  let maxStroke = 0;
+  for (const el of [cloned, ...cloned.querySelectorAll('*')]) {
+    const cs = getComputedStyle(el);
+    if (cs.stroke && cs.stroke !== 'none') {
+      maxStroke = Math.max(maxStroke, parseFloat(cs.strokeWidth) || 0);
+    }
+  }
+  document.body.removeChild(host);
+
+  const margin = (protectStrokes ? maxStroke / 2 : 0) + padding;
+  let x = bbox.x - margin;
+  let y = bbox.y - margin;
+  let w = bbox.width + margin * 2;
+  let h = bbox.height + margin * 2;
+
+  if (squareFit) {
+    const side = Math.max(w, h);
+    x = x + w / 2 - side / 2;
+    y = y + h / 2 - side / 2;
+    w = side;
+    h = side;
+  }
+
+  root.setAttribute('viewBox', `${+x.toFixed(2)} ${+y.toFixed(2)} ${+w.toFixed(2)} ${+h.toFixed(2)}`);
+  return new XMLSerializer().serializeToString(root);
+}</code></pre>
+
+          <p>Remember one critical detail when measuring hidden elements in the browser: never style the offscreen host with <code>display: none</code>! In Chromium, Firefox, and Safari, elements inside a <code>display: none</code> subtree have no CSS layout frame and cause <code>getBBox()</code> to return <code>{ x: 0, y: 0, width: 0, height: 0 }</code> (or throw <code>NS_ERROR_FAILURE</code> in Firefox). Always use <code>visibility: hidden; position: absolute; left: -9999px;</code> instead.</p>
+
+          <h3>Batch Cropping Hundreds of Brand Logos in Headless CI Pipelines</h3>
+          <p>When maintaining a partner-logo wall or customer directory with 100+ mixed third-party SVGs (whose original artboards range wildly from <code>16x16</code> to <code>2048x768</code>), manual cropping in a browser is impractical. In automated GitHub Actions or Vite asset pipelines, spin up a single lightweight Playwright Chromium page, pass each sanitized SVG string into <code>page.evaluate(autoCropSvgString)</code>, and write the stroke-protected cropped <code>viewBox</code> alongside normalized <code>height="32"</code> and proportional <code>width</code> back to disk. That batch pass guarantees every partner logo sits cleanly on the same optical baseline without manual Illustrator exports.</p>
+
+          <h3>Watch Out for <code>&lt;symbol&gt;</code> Sprites and Percentage-Unit <code>objectBoundingBox</code> Masks</h3>
+          <p>Two SVG constructs require extra caution before rewriting a root <code>viewBox</code>. First, an SVG sprite sheet packing dozens of <code>&lt;symbol id="icon-*"&gt;</code> definitions inside a hidden wrapper has zero visible root bounding box—crop individual <code>&lt;symbol viewBox="..."&gt;</code> declarations independently rather than the outer sprite container. Second, if a child <code>&lt;linearGradient&gt;</code> or <code>&lt;mask&gt;</code> uses <code>gradientUnits="userSpaceOnUse"</code> with coordinates anchored to the old artboard instead of default <code>objectBoundingBox</code> percentages, keep existing coordinate origins or re-translate gradient endpoints when shifting <code>minX</code> and <code>minY</code>.</p>
+        </section>
+
+        <section id="section-responsive-checklist">
+          <h2>9. Security, Accessibility &amp; Responsive ViewBox Cropping Checklist</h2>
+          <p><strong>Short Answer:</strong> Never inject untrusted SVGs into your measurement container without stripping active scripts and event handlers first, verify <code>preserveAspectRatio</code> alignment after cropping, and keep <code>viewBox</code> intact whenever removing rigid pixel dimensions.</p>
+
+          <div class="warning-box">
+            <div class="warning-title">Sanitize Before Measuring getBBox() in the Live DOM</div>
+            <p>Because <code>getBBox()</code> requires attaching the SVG node to the active HTML document, mounting an unsanitized third-party SVG directly inside an offscreen <code>&lt;div&gt;</code> will immediately fire any embedded <code>onload</code>, <code>&lt;script&gt;</code>, or SMIL <code>onbegin</code> XSS payloads. Always scrub the parsed XML tree before appending to your hidden measurement host.</p>
+          </div>
+
+          <h3>Avoiding Subpixel Blurring After Tight ViewBox Resizing</h3>
+          <p>When cropping a UI icon with crisp orthogonal 1px or 2px strokes and resizing it down to <code>16px</code> or <code>24px</code>, check the ratio between your new <code>viewBox</code> dimensions and the CSS display size. If a cropped <code>viewBox</code> width changes from <code>24</code> to an odd non-integer like <code>19.47</code> while rendering inside a <code>20px</code> button, integer strokes land on fractional screen pixels and soften slightly. Rounding cropped <code>viewBox</code> dimensions or applying <code>1:1</code> Square-Fit centering onto clean integer multiples preserves razor-sharp screen rendering—as detailed in our <a href="/articles/pixel-perfect-svg-grids-and-scaling/">Pixel-Perfect SVG Grids guide</a> and <a href="/Glossary/svg-coordinate-systems-and-units-glossary/">SVG Coordinate Systems Glossary</a>.</p>
+
+          <h3>Preventing Cumulative Layout Shift (CLS) on Cropped <code>&lt;img&gt;</code> Vector Embeds</h3>
+          <p>Whenever embedding a cropped SVG via an HTML <code>&lt;img src="/assets/logo.svg"&gt;</code> tag, update the HTML element's <code>width</code> and <code>height</code> attributes to match the newly cropped aspect ratio (for example <code>width="180" height="42"</code>) alongside CSS <code>height: auto</code>. Browsers compute the aspect-ratio placeholder box directly from those attributes before network bytes arrive—guaranteeing a <code>0.000</code> Cumulative Layout Shift score in Core Web Vitals. Likewise, if you distribute cropped SVGs inside an icon component library, verify that both the root <code>viewBox</code> and exported TypeScript props preserve clean integer precision so downstream developers never encounter unexpected clipping on high-DPI Retina displays.</p>
+
+          <div class="takeaway-box">
+            <h3>Pre-Ship SVG Cropping &amp; Resizing Checklist</h3>
+            <ul>
+              <li>Sanitize SVG XML with <code>DOMParser</code> before mounting to any offscreen <code>getBBox()</code> container (never use <code>display: none</code>).</li>
+              <li>Strip invisible <code>fill="none"</code> artboard spacer rectangles so auto-crop snaps strictly to visible vector geometry.</li>
+              <li>Keep <code>stroke-width / 2</code> protection enabled whenever paths carry visible borders, caps, or miter joins.</li>
+              <li>Use proportional locked aspect ratios for logos and <code>1:1</code> Square-Fit centering for uniform icon buttons and favicons.</li>
+              <li>Verify cropped <code>viewBox</code> responsiveness across mobile and desktop—or browse 134,701 pre-cropped, normalized icons on <a href="/">IconStash</a>.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="section-faq" class="faq-section">
+          <h2>10. Frequently Asked Questions</h2>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How do you crop an SVG and remove dead whitespace without distorting paths?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              You do not need to rewrite individual path coordinates to crop an SVG. Compute the tight geometric bounding box using <code>SVGGraphicsElement.getBBox()</code>, expand each side by half of the maximum <code>stroke-width</code> plus optional optical padding, and replace the root <code>viewBox="minX minY width height"</code> attribute with those exact trimmed bounds.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Why do edges clip flat when cropping an SVG directly to getBBox() bounds?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              The SVG <code>getBBox()</code> method measures only mathematical stroke centerlines and fill geometry—ignoring <code>stroke-width</code>, round linecaps, miter joins, and SVG filters. Cropping a path with <code>stroke-width="4"</code> tightly to raw <code>getBBox()</code> slices off the outer 2 units of every border stroke unless you add <code>stroke-width / 2</code> margin protection.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>What is the cleanest way to resize an SVG online without breaking responsiveness?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Keep the cropped <code>viewBox</code> attribute intact as your coordinate frame, then set target <code>width</code> and <code>height</code> attributes proportionally with the aspect ratio locked—or omit fixed pixel attributes completely and size the SVG via CSS classes such as <code>w-8 h-8</code>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Why do Figma, Illustrator, and Canva SVG exports often ship with huge blank margins?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Design suites export the entire artboard frame (for example 800×600 or 512×512) even when the visible logo occupies only a 180×60 region in the middle, or include invisible full-canvas background rectangles that inflate bounding calculations.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How do I center a non-square cropped logo into a square icon slot?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Enable square-fit centering: take <code>max(bboxWidth, bboxHeight)</code> plus padding as the square <code>viewBox</code> side length <code>S</code>, then set <code>minX = bboxCenterX - S / 2</code> and <code>minY = bboxCenterY - S / 2</code>. Your wide or tall logo stays centered without stretching.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Why does removing whitespace from a UI icon sometimes break alignment across an icon set?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Curated icon packs like Lucide, Tabler, and Heroicons intentionally keep 2px to 3px of optical padding around narrow glyphs (like exclamation marks or vertical lines) inside a uniform 24×24 <code>viewBox</code> so icons share consistent visual weight. Trim aggressive artboard bloat on logos and illustrations, while preserving uniform square padding on UI icon systems.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Does cropping an SVG via viewBox reduce file size or change path precision?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Updating <code>viewBox</code> changes only four header numbers, leaving vector curves 100% lossless—and deleting hidden full-canvas background rects or invisible clip wrappers often shaves 15% to 40% of redundant XML bytes at the same time.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can I crop SVG files offline in the browser without uploading company logos?</span>
+              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </div>
+            <div class="faq-answer">
+              Yes. A client-side SVG cropper using <code>DOMParser</code>, hidden offscreen SVG <code>getBBox()</code> measurement, and Blob download runs completely in local browser memory with zero network uploads.
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="sidebar-card">
+          <div class="sidebar-title">Table of Contents</div>
+          <nav class="toc-nav" aria-label="Table of contents">
+            <a href="#section-why-svg-whitespace">1. Why Exports Have Dead Margin</a>
+            <a href="#section-getbbox-stroke-math">2. getBBox() &amp; Stroke Protection</a>
+            <a href="#section-resizing-vs-scaling">3. Resizing vs. viewBox Scaling</a>
+            <a href="#section-architecture-diagram">4. Figure 2: Auto-Crop Pipeline</a>
+            <a href="#section-interactive-cropper">5. Live SVG Cropper Sandbox</a>
+            <a href="#section-square-fit-optical">6. Square-Fit &amp; Optical Rules</a>
+            <a href="#section-transforms-filters-edge-cases">7. Transforms, Filters &amp; Clips</a>
+            <a href="#section-automation-ci">8. Automated DOM &amp; CI Cropping</a>
+            <a href="#section-responsive-checklist">9. Security &amp; Crop Checklist</a>
+            <a href="#section-faq">10. Frequently Asked Questions</a>
+          </nav>
+        </div>
+
+        <div class="cta-sidebar-box">
+          <div class="cta-title">Browse 134,701 Pre-Cropped SVGs</div>
+          <p>Every icon across all 28 libraries on IconStash ships with normalized viewBox bounds, zero dead artboard padding, and clean paths.</p>
+          <a href="/" class="header-cta" style="display:inline-block; text-align:center;">Search Icons Free</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; text-align: left; margin-bottom: 32px;">
+      <div style="flex: 1 1 260px;">
+        <div class="footer-brand">
+          <svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C1DD2D" stroke-width="2.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          IconStash
+        </div>
+        <p class="footer-desc">Open-source SVG icon search engine and developer graphics engineering resource covering 28 libraries and 134,701 vector icons.</p>
+      </div>
+      <div>
+        <div class="footer-nav-title">Navigation</div>
+        <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13.5px;">
+          <a href="/articles/">Articles &amp; Guides</a>
+          <a href="/stats/">Icon Statistics</a>
+          <a href="/about/">About IconStash</a>
+          <a href="/privacy/">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+    <p>&copy; 2026 IconStash.io. Published by Great Software Company. All rights reserved.</p>
+  </footer>
+
+  <script>
+    (function() {
+      try {
+        const savedTheme = localStorage.getItem('iconstash-theme') || localStorage.getItem('iconvault-theme') || localStorage.getItem('theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+          localStorage.setItem('iconstash-theme', savedTheme);
+          localStorage.setItem('iconvault-theme', savedTheme);
+          localStorage.setItem('theme', savedTheme);
+        }
+      } catch (_) {}
+
+      const themeBtn = document.getElementById('theme-toggle');
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+          const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', newTheme);
+          try {
+            localStorage.setItem('iconstash-theme', newTheme);
+            localStorage.setItem('iconvault-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+          } catch (_) {}
+        });
+      }
+
+      const presetSelect = document.getElementById('crop-preset-select');
+      const paddingSlider = document.getElementById('crop-padding-slider');
+      const paddingVal = document.getElementById('crop-padding-val');
+      const nudgeXInput = document.getElementById('crop-nudge-x');
+      const nudgeYInput = document.getElementById('crop-nudge-y');
+      const widthInput = document.getElementById('crop-width-input');
+      const heightInput = document.getElementById('crop-height-input');
+      const zoomSlider = document.getElementById('crop-zoom-slider');
+      const zoomVal = document.getElementById('crop-zoom-val');
+      const fileInput = document.getElementById('crop-file-input');
+      const strokeProtectToggle = document.getElementById('crop-stroke-protect-toggle');
+      const lockArToggle = document.getElementById('crop-lock-ar-toggle');
+      const squareFitToggle = document.getElementById('crop-square-fit-toggle');
+      const autoCropBtn = document.getElementById('crop-autocrop-btn');
+      const codeInput = document.getElementById('crop-code-input');
+      const liveSvg = document.getElementById('crop-live-canvas');
+
+      const statOrigVb = document.getElementById('crop-stat-orig-vb');
+      const statBbox = document.getElementById('crop-stat-bbox');
+      const statNewVb = document.getElementById('crop-stat-new-vb');
+      const statRemoved = document.getElementById('crop-stat-removed');
+      const statAr = document.getElementById('crop-stat-ar');
+      const statDims = document.getElementById('crop-stat-dims');
+
+      const resetBtn = document.getElementById('crop-reset-btn');
+      const copyBtn = document.getElementById('crop-copy-btn');
+      const downloadBtn = document.getElementById('crop-download-btn');
+
+      const PRESETS = {
+        'bloated-artboard': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" fill="none">\n  <rect x="0" y="0" width="200" height="200" fill="none" />\n  <circle cx="100" cy="100" r="34" fill="#18181B" stroke="#C1DD2D" stroke-width="4" />\n  <path d="M84 100 L96 112 L118 88" stroke="#C1DD2D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />\n</svg>`,
+        'thick-stroke': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">\n  <rect x="24" y="24" width="72" height="72" rx="14" stroke="#38BDF8" stroke-width="10" />\n  <circle cx="60" cy="60" r="16" fill="#C1DD2D" />\n</svg>`,
+        'offcenter-figma': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">\n  <polygon points="220,60 280,100 260,168 180,168 160,100" fill="#1E293B" stroke="#C1DD2D" stroke-width="3" />\n  <circle cx="220" cy="118" r="14" fill="#C1DD2D" />\n</svg>`,
+        'wide-wordmark': `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">\n  <rect x="50" y="92" width="56" height="56" rx="12" fill="#C1DD2D" />\n  <path d="M68 120 L76 128 L92 110" stroke="#0A0A0A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />\n  <rect x="124" y="102" width="226" height="16" rx="4" fill="#F2F2F2" />\n  <rect x="124" y="126" width="146" height="12" rx="4" fill="#94A3B8" />\n</svg>`
+      };
+
+      let panX = 0;
+      let panY = 0;
+      let isDragging = false;
+      let lastClientX = 0;
+      let lastClientY = 0;
+      let debounceTimer = null;
+      let lastChangedDim = 'width';
+      let latestCroppedXml = PRESETS['bloated-artboard'];
+
+      function escXml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&apos;');
+      }
+
+      function ensureSvgXmlns(xml) {
+        if (!/<svg\b/i.test(xml)) return xml;
+        const openTag = xml.match(/<svg\b[^>]*>/i);
+        if (openTag && !/\bxmlns\s*=/i.test(openTag[0])) {
+          return xml.replace(/<svg\b/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+        }
+        return xml;
+      }
+
+      function sanitizeSvg(rawText) {
+        let clean = ensureSvgXmlns(String(rawText || PRESETS['bloated-artboard']));
+        let parseError = false;
+        if (typeof DOMParser !== 'undefined' && typeof XMLSerializer !== 'undefined') {
+          const parsed = new DOMParser().parseFromString(clean, 'image/svg+xml');
+          const err = parsed.querySelector ? parsed.querySelector('parsererror') : null;
+          if (err) {
+            parseError = true;
+          } else if (parsed.documentElement && parsed.documentElement.tagName.toLowerCase() === 'svg') {
+            const root = parsed.documentElement;
+            if (!root.getAttribute('xmlns')) root.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+            for (const el of [root, ...root.querySelectorAll('*')]) {
+              const tag = el.tagName.toLowerCase();
+              if (tag === 'script' || tag === 'foreignobject') {
+                el.remove();
+                continue;
+              }
+              for (const attr of [...el.attributes]) {
+                const name = attr.name.toLowerCase();
+                const val = attr.value || '';
+                if (/^on[a-z]+$/.test(name) || /^\s*(?:javascript:|data\s*:\s*text\/html)/i.test(val)) {
+                  el.removeAttribute(attr.name);
+                } else if ((name === 'href' || name === 'xlink:href' || name === 'src') && /^\s*https?:\/\//i.test(val)) {
+                  el.removeAttribute(attr.name);
+                }
+              }
+            }
+            clean = new XMLSerializer().serializeToString(root);
+          }
+        } else {
+          clean = clean
+            .replace(/<script\b[\s\S]*?<\/script>/gi, '')
+            .replace(/<foreignObject\b[\s\S]*?<\/foreignObject>/gi, '')
+            .replace(/([\s/])on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '$1');
+        }
+        return { clean, parseError };
+      }
+
+      function parseGeometricFallback(xml, origVb) {
+        let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+        let maxStroke = 0;
+
+        function includePoint(x, y) {
+          if (!Number.isFinite(x) || !Number.isFinite(y)) return;
+          if (x < minX) minX = x;
+          if (y < minY) minY = y;
+          if (x > maxX) maxX = x;
+          if (y > maxY) maxY = y;
+        }
+
+        const swMatches = xml.matchAll(/\bstroke-width\s*=\s*["']([^"']+)["']/gi);
+        for (const m of swMatches) {
+          const v = parseFloat(m[1]);
+          if (Number.isFinite(v) && v > maxStroke) maxStroke = v;
+        }
+
+        const rects = xml.matchAll(/<rect\b([^>]*)>/gi);
+        for (const m of rects) {
+          const attrs = m[1];
+          const fill = (attrs.match(/\bfill\s*=\s*["']([^"']+)["']/i) || [])[1] || '';
+          const stroke = (attrs.match(/\bstroke\s*=\s*["']([^"']+)["']/i) || [])[1] || 'none';
+          if (fill.toLowerCase() === 'none' && stroke.toLowerCase() === 'none') continue;
+          const x = parseFloat((attrs.match(/\bx\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          const y = parseFloat((attrs.match(/\by\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          const w = parseFloat((attrs.match(/\bwidth\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          const h = parseFloat((attrs.match(/\bheight\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          includePoint(x, y);
+          includePoint(x + w, y + h);
+        }
+
+        const circles = xml.matchAll(/<circle\b([^>]*)>/gi);
+        for (const m of circles) {
+          const attrs = m[1];
+          const cx = parseFloat((attrs.match(/\bcx\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          const cy = parseFloat((attrs.match(/\bcy\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          const r = parseFloat((attrs.match(/\br\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          includePoint(cx - r, cy - r);
+          includePoint(cx + r, cy + r);
+        }
+
+        const ellipses = xml.matchAll(/<ellipse\b([^>]*)>/gi);
+        for (const m of ellipses) {
+          const attrs = m[1];
+          const cx = parseFloat((attrs.match(/\bcx\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          const cy = parseFloat((attrs.match(/\bcy\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          const rx = parseFloat((attrs.match(/\brx\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          const ry = parseFloat((attrs.match(/\bry\s*=\s*["']([^"']+)["']/i) || [])[1] || '0');
+          includePoint(cx - rx, cy - ry);
+          includePoint(cx + rx, cy + ry);
+        }
+
+        const lines = xml.matchAll(/<line\b([^>]*)>/gi);
+        for (const m of lines) {
+          const attrs = m[1];
+          includePoint(parseFloat((attrs.match(/\bx1\s*=\s*["']([^"']+)["']/i) || [])[1] || '0'), parseFloat((attrs.match(/\by1\s*=\s*["']([^"']+)["']/i) || [])[1] || '0'));
+          includePoint(parseFloat((attrs.match(/\bx2\s*=\s*["']([^"']+)["']/i) || [])[1] || '0'), parseFloat((attrs.match(/\by2\s*=\s*["']([^"']+)["']/i) || [])[1] || '0'));
+        }
+
+        const polys = xml.matchAll(/<(?:polygon|polyline)\b[^>]*\bpoints\s*=\s*["']([^"']+)["']/gi);
+        for (const m of polys) {
+          const nums = m[1].trim().split(/[\s,]+/).map(Number).filter(Number.isFinite);
+          for (let i = 0; i + 1 < nums.length; i += 2) {
+            includePoint(nums[i], nums[i + 1]);
+          }
+        }
+
+        const paths = xml.matchAll(/<path\b[^>]*\bd\s*=\s*["']([^"']+)["']/gi);
+        for (const m of paths) {
+          const tokens = m[1].match(/[a-zA-Z]|[-+]?(?:\d*\.\d+|\d+\.?)(?:[eE][-+]?\d+)?/g) || [];
+          let cx = 0, cy = 0, cmd = 'M';
+          let idx = 0;
+          while (idx < tokens.length) {
+            if (/^[a-zA-Z]$/.test(tokens[idx])) {
+              cmd = tokens[idx++];
+              if (cmd === 'Z' || cmd === 'z') continue;
+            }
+            const isRel = cmd === cmd.toLowerCase();
+            const upper = cmd.toUpperCase();
+            if (upper === 'H') {
+              const v = parseFloat(tokens[idx++]);
+              if (Number.isFinite(v)) {
+                cx = isRel ? cx + v : v;
+                includePoint(cx, cy);
+              }
+            } else if (upper === 'V') {
+              const v = parseFloat(tokens[idx++]);
+              if (Number.isFinite(v)) {
+                cy = isRel ? cy + v : v;
+                includePoint(cx, cy);
+              }
+            } else if (upper === 'A') {
+              idx += 5;
+              const x = parseFloat(tokens[idx++]);
+              const y = parseFloat(tokens[idx++]);
+              if (Number.isFinite(x) && Number.isFinite(y)) {
+                cx = isRel ? cx + x : x;
+                cy = isRel ? cy + y : y;
+                includePoint(cx, cy);
+              }
+            } else if (upper === 'C') {
+              for (let k = 0; k < 3; k++) {
+                const x = parseFloat(tokens[idx++]);
+                const y = parseFloat(tokens[idx++]);
+                if (Number.isFinite(x) && Number.isFinite(y)) {
+                  const px = isRel ? cx + x : x;
+                  const py = isRel ? cy + y : y;
+                  includePoint(px, py);
+                  if (k === 2) { cx = px; cy = py; }
+                }
+              }
+            } else if (upper === 'S' || upper === 'Q') {
+              for (let k = 0; k < 2; k++) {
+                const x = parseFloat(tokens[idx++]);
+                const y = parseFloat(tokens[idx++]);
+                if (Number.isFinite(x) && Number.isFinite(y)) {
+                  const px = isRel ? cx + x : x;
+                  const py = isRel ? cy + y : y;
+                  includePoint(px, py);
+                  if (k === 1) { cx = px; cy = py; }
+                }
+              }
+            } else {
+              const x = parseFloat(tokens[idx++]);
+              const y = parseFloat(tokens[idx++]);
+              if (Number.isFinite(x) && Number.isFinite(y)) {
+                cx = isRel ? cx + x : x;
+                cy = isRel ? cy + y : y;
+                includePoint(cx, cy);
+              }
+            }
+          }
+        }
+
+        if (!Number.isFinite(minX) || !Number.isFinite(maxX) || maxX <= minX || maxY <= minY) {
+          return { x: origVb[0] + origVb[2] * 0.15, y: origVb[1] + origVb[3] * 0.15, width: origVb[2] * 0.7, height: origVb[3] * 0.7, maxStroke };
+        }
+        return { x: minX, y: minY, width: maxX - minX, height: maxY - minY, maxStroke };
+      }
+
+      function measureTightBBox(cleanXml, origVb) {
+        if (typeof document !== 'undefined' && typeof DOMParser !== 'undefined' && document.body && document.body.appendChild) {
+          try {
+            const parsed = new DOMParser().parseFromString(ensureSvgXmlns(cleanXml), 'image/svg+xml');
+            const root = parsed.documentElement;
+            if (root && root.tagName.toLowerCase() === 'svg' && typeof document.importNode === 'function') {
+              const host = document.createElement('div');
+              host.style.position = 'absolute';
+              host.style.left = '-9999px';
+              host.style.top = '-9999px';
+              host.style.width = '0px';
+              host.style.height = '0px';
+              host.style.visibility = 'hidden';
+              host.style.pointerEvents = 'none';
+              document.body.appendChild(host);
+              const cloned = document.importNode(root, true);
+              cloned.classList.add('nested-preview-svg');
+              cloned.style.width = `${origVb[2]}px`;
+              cloned.style.height = `${origVb[3]}px`;
+              cloned.style.fill = cloned.getAttribute('fill') || 'black';
+              cloned.style.stroke = cloned.getAttribute('stroke') || 'none';
+              cloned.style.strokeWidth = cloned.getAttribute('stroke-width') || '1';
+              cloned.style.strokeLinecap = cloned.getAttribute('stroke-linecap') || 'butt';
+              cloned.style.strokeLinejoin = cloned.getAttribute('stroke-linejoin') || 'miter';
+              host.appendChild(cloned);
+
+              for (const r of [...cloned.querySelectorAll('rect')]) {
+                const cs = typeof getComputedStyle === 'function' ? getComputedStyle(r) : null;
+                const f = (r.getAttribute('fill') || (cs ? cs.fill : '') || '').toLowerCase();
+                const s = (r.getAttribute('stroke') || (cs ? cs.stroke : 'none') || 'none').toLowerCase();
+                const op = parseFloat(r.getAttribute('fill-opacity') || (cs ? cs.fillOpacity : '1') || '1');
+                const totOp = parseFloat(r.getAttribute('opacity') || (cs ? cs.opacity : '1') || '1');
+                if (totOp === 0 || ((f === 'none' || f === 'transparent' || op === 0) && s === 'none')) {
+                  r.remove();
+                }
+              }
+
+              if (typeof cloned.getBBox === 'function') {
+                const b = cloned.getBBox();
+                let maxStroke = 0;
+                for (const el of [cloned, ...cloned.querySelectorAll('*')]) {
+                  let hasVisibleStroke = false;
+                  if (typeof getComputedStyle === 'function') {
+                    const cs = getComputedStyle(el);
+                    if (cs.stroke && cs.stroke !== 'none') {
+                      hasVisibleStroke = true;
+                      maxStroke = Math.max(maxStroke, parseFloat(cs.strokeWidth) || 0);
+                    }
+                  }
+                  const attrStroke = (el.getAttribute('stroke') || '').trim().toLowerCase();
+                  const attrSw = parseFloat(el.getAttribute('stroke-width') || '');
+                  if (Number.isFinite(attrSw) && (hasVisibleStroke || (attrStroke && attrStroke !== 'none'))) {
+                    maxStroke = Math.max(maxStroke, attrSw);
+                  }
+                }
+                document.body.removeChild(host);
+                if (b && b.width > 0 && b.height > 0) {
+                  return { x: b.x, y: b.y, width: b.width, height: b.height, maxStroke };
+                }
+              } else {
+                document.body.removeChild(host);
+              }
+            }
+          } catch (_) {}
+        }
+        return parseGeometricFallback(cleanXml, origVb);
+      }
+
+      function formatNum(n) {
+        return Number(n.toFixed(2)).toString();
+      }
+
+      function buildCroppedSvg(cleanXml, newVbStr, outW, outH) {
+        if (typeof DOMParser !== 'undefined' && typeof XMLSerializer !== 'undefined') {
+          const doc = new DOMParser().parseFromString(ensureSvgXmlns(cleanXml), 'image/svg+xml');
+          const root = doc.documentElement;
+          if (root && root.tagName.toLowerCase() === 'svg' && !(doc.querySelector && doc.querySelector('parsererror'))) {
+            root.setAttribute('viewBox', newVbStr);
+            root.setAttribute('width', String(outW));
+            root.setAttribute('height', String(outH));
+            return new XMLSerializer().serializeToString(root);
+          }
+        }
+        let out = cleanXml;
+        if (/(?:^|\s)viewBox\s*=/i.test(out.split('>')[0])) {
+          out = out.replace(/(<svg\b[^>]*?)(^|\s)viewBox\s*=\s*["'][^"']*["']/i, `$1$2viewBox="${newVbStr}"`);
+        } else {
+          out = out.replace(/<svg\b/i, `<svg viewBox="${newVbStr}"`);
+        }
+        if (/(?:^|\s)width\s*=/i.test(out.split('>')[0])) {
+          out = out.replace(/(<svg\b[^>]*?)(^|\s)width\s*=\s*["'][^"']*["']/i, `$1$2width="${outW}"`);
+        } else {
+          out = out.replace(/<svg\b/i, `<svg width="${outW}"`);
+        }
+        if (/(?:^|\s)height\s*=/i.test(out.split('>')[0])) {
+          out = out.replace(/(<svg\b[^>]*?)(^|\s)height\s*=\s*["'][^"']*["']/i, `$1$2height="${outH}"`);
+        } else {
+          out = out.replace(/<svg\b/i, `<svg height="${outH}"`);
+        }
+        return out;
+      }
+
+      function analyzeAndRender(syncResize = false) {
+        const raw = codeInput.value || PRESETS['bloated-artboard'];
+        const { clean, parseError } = sanitizeSvg(raw);
+
+        const svgMatch = clean.match(/<svg\b([^>]*)>([\s\S]*?)<\/svg>/i);
+        const attrsStr = svgMatch ? svgMatch[1] : '';
+        const innerBody = svgMatch ? svgMatch[2] : '';
+
+        let origVb = [0, 0, 200, 200];
+        const vbMatch = attrsStr.match(/\bviewBox\s*=\s*["']([^"']+)["']/i);
+        if (vbMatch) {
+          const nums = vbMatch[1].trim().split(/[\s,]+/).map(Number).filter(Number.isFinite);
+          if (nums.length === 4 && nums[2] > 0 && nums[3] > 0) origVb = nums;
+        } else {
+          const wm = attrsStr.match(/(?:^|\s)width\s*=\s*["']([^"']+)["']/i);
+          const hm = attrsStr.match(/(?:^|\s)height\s*=\s*["']([^"']+)["']/i);
+          origVb = [0, 0, wm ? (parseFloat(wm[1]) || 200) : 200, hm ? (parseFloat(hm[1]) || 200) : 200];
+        }
+
+        const bbox = measureTightBBox(clean, origVb);
+        const pad = Math.max(0, Math.min(48, parseFloat(paddingSlider.value) || 0));
+        paddingVal.textContent = String(pad);
+        const nudgeX = parseFloat(nudgeXInput.value) || 0;
+        const nudgeY = parseFloat(nudgeYInput.value) || 0;
+        const protectMargin = strokeProtectToggle.checked ? (bbox.maxStroke / 2) : 0;
+        const margin = protectMargin + pad;
+
+        let cropX = bbox.x - margin + nudgeX;
+        let cropY = bbox.y - margin + nudgeY;
+        let cropW = Math.max(1, bbox.width + margin * 2);
+        let cropH = Math.max(1, bbox.height + margin * 2);
+
+        if (squareFitToggle.checked) {
+          const side = Math.max(cropW, cropH);
+          cropX = cropX + cropW / 2 - side / 2;
+          cropY = cropY + cropH / 2 - side / 2;
+          cropW = side;
+          cropH = side;
+        }
+
+        const cropAspect = cropW / cropH;
+        let outW = Math.max(16, Math.min(1024, parseInt(widthInput.value, 10) || 256));
+        let outH = Math.max(16, Math.min(1024, parseInt(heightInput.value, 10) || 256));
+        if (syncResize) {
+          outW = 256;
+          outH = Math.max(16, Math.min(1024, Math.round(outW / cropAspect)));
+          widthInput.value = String(outW);
+          heightInput.value = String(outH);
+        } else if (lockArToggle.checked) {
+          if (lastChangedDim === 'height') {
+            outW = Math.max(16, Math.min(1024, Math.round(outH * cropAspect)));
+            widthInput.value = String(outW);
+          } else {
+            outH = Math.max(16, Math.min(1024, Math.round(outW / cropAspect)));
+            heightInput.value = String(outH);
+          }
+        }
+
+        const newVbStr = `${formatNum(cropX)} ${formatNum(cropY)} ${formatNum(cropW)} ${formatNum(cropH)}`;
+        latestCroppedXml = buildCroppedSvg(clean, newVbStr, outW, outH);
+
+        const zoomPct = parseInt(zoomSlider.value, 10) || 100;
+        zoomVal.textContent = `${zoomPct}%`;
+
+        const stageMax = 270 * (zoomPct / 100);
+        const origAspect = origVb[2] / origVb[3];
+        const origDrawW = origAspect >= 1 ? stageMax : stageMax * origAspect;
+        const origDrawH = origAspect >= 1 ? stageMax / origAspect : stageMax;
+        const origDrawX = 380 + panX - origDrawW / 2;
+        const origDrawY = 220 + panY - origDrawH / 2;
+
+        const scaleX = origDrawW / origVb[2];
+        const scaleY = origDrawH / origVb[3];
+        const cropRectX = origDrawX + (cropX - origVb[0]) * scaleX;
+        const cropRectY = origDrawY + (cropY - origVb[1]) * scaleY;
+        const cropRectW = cropW * scaleX;
+        const cropRectH = cropH * scaleY;
+
+        const rootFillMatch = attrsStr.match(/\bfill\s*=\s*["']([^"']+)["']/i);
+        const rootStrokeMatch = attrsStr.match(/\bstroke\s*=\s*["']([^"']+)["']/i);
+        const rootSwMatch = attrsStr.match(/\bstroke-width\s*=\s*["']([^"']+)["']/i);
+        const rootCapMatch = attrsStr.match(/\bstroke-linecap\s*=\s*["']([^"']+)["']/i);
+        const rootJoinMatch = attrsStr.match(/\bstroke-linejoin\s*=\s*["']([^"']+)["']/i);
+
+        const rootFill = rootFillMatch ? rootFillMatch[1] : 'black';
+        const rootStroke = rootStrokeMatch ? rootStrokeMatch[1] : 'none';
+        const rootSw = rootSwMatch ? rootSwMatch[1] : '1';
+        const rootCap = rootCapMatch ? rootCapMatch[1] : 'butt';
+        const rootJoin = rootJoinMatch ? rootJoinMatch[1] : 'miter';
+
+        const previewInner = innerBody
+          .replace(/<metadata\b[\s\S]*?<\/metadata>/gi, '')
+          .replace(/<title\b[\s\S]*?<\/title>/gi, '')
+          .replace(/<desc\b[\s\S]*?<\/desc>/gi, '');
+
+        const nestedSvg = parseError
+          ? `<text x="380" y="220" fill="#F87171" font-family="'Inter', sans-serif" font-size="15" font-weight="700" text-anchor="middle">XML Parse Error: fix unclosed tags</text>`
+          : (svgMatch
+            ? `<svg class="nested-preview-svg" x="${origDrawX.toFixed(1)}" y="${origDrawY.toFixed(1)}" width="${origDrawW.toFixed(1)}" height="${origDrawH.toFixed(1)}" viewBox="${origVb.join(' ')}" fill="${escXml(rootFill)}" stroke="${escXml(rootStroke)}" stroke-width="${escXml(rootSw)}" stroke-linecap="${escXml(rootCap)}" stroke-linejoin="${escXml(rootJoin)}" style="width:${origDrawW.toFixed(1)}px; height:${origDrawH.toFixed(1)}px; fill:${escXml(rootFill)}; stroke:${escXml(rootStroke)}; stroke-width:${escXml(rootSw)}; stroke-linecap:${escXml(rootCap)}; stroke-linejoin:${escXml(rootJoin)}; color:#C1DD2D;">${previewInner}</svg>`
+            : `<text x="380" y="220" fill="#F87171" font-family="'Inter', sans-serif" font-size="15" font-weight="700" text-anchor="middle">Provide a valid &lt;svg&gt;...&lt;/svg&gt; document</text>`);
+
+        liveSvg.innerHTML = `
+          <defs>
+            <pattern id="crop-checker" width="24" height="24" patternUnits="userSpaceOnUse">
+              <rect width="24" height="24" fill="#0D0D0D" />
+              <rect width="12" height="12" fill="#171717" />
+              <rect x="12" y="12" width="12" height="12" fill="#171717" />
+            </pattern>
+            <clipPath id="crop-stage-clip">
+              <rect x="0" y="0" width="760" height="440" rx="8" />
+            </clipPath>
+          </defs>
+          <rect width="760" height="440" rx="8" fill="url(#crop-checker)" />
+          <g clip-path="url(#crop-stage-clip)">
+            <rect x="${origDrawX.toFixed(1)}" y="${origDrawY.toFixed(1)}" width="${origDrawW.toFixed(1)}" height="${origDrawH.toFixed(1)}" fill="rgba(248,113,113,0.05)" stroke="#F87171" stroke-width="1.5" stroke-dasharray="6,4" />
+            ${nestedSvg}
+            <rect x="${cropRectX.toFixed(1)}" y="${cropRectY.toFixed(1)}" width="${cropRectW.toFixed(1)}" height="${cropRectH.toFixed(1)}" fill="rgba(193,221,45,0.06)" stroke="#C1DD2D" stroke-width="2" />
+            <text x="${origDrawX.toFixed(1)}" y="${(origDrawY - 8).toFixed(1)}" fill="#F87171" font-family="'JetBrains Mono', monospace" font-size="11">Original: ${origVb.join(' ')}</text>
+            <text x="${cropRectX.toFixed(1)}" y="${(cropRectY + cropRectH + 16).toFixed(1)}" fill="#C1DD2D" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">Cropped: ${escXml(newVbStr)}</text>
+          </g>
+          <rect x="14" y="14" width="320" height="30" rx="6" fill="rgba(10,10,10,0.78)" stroke="rgba(255,255,255,0.12)" />
+          <text x="26" y="33" fill="#E5E5E5" font-family="'JetBrains Mono', monospace" font-size="11">Zoom ${zoomPct}% | Stroke Guard ${strokeProtectToggle.checked ? '+' + formatNum(protectMargin) : 'OFF'}</text>
+          <text x="742" y="424" fill="#A3A3A3" font-family="'JetBrains Mono', monospace" font-size="11" text-anchor="end">Coral = Original | Lime = Cropped viewBox</text>
+        `;
+
+        const origArea = Math.max(1, origVb[2] * origVb[3]);
+        const newArea = cropW * cropH;
+        const savedPct = ((1 - newArea / origArea) * 100);
+
+        statOrigVb.textContent = origVb.join(' ');
+        statBbox.textContent = `${formatNum(bbox.x)} ${formatNum(bbox.y)} ${formatNum(bbox.width)} ${formatNum(bbox.height)}`;
+        statNewVb.textContent = newVbStr;
+        statRemoved.textContent = `${savedPct >= 0 ? savedPct.toFixed(1) : '0.0'}%`;
+        statAr.textContent = `${cropAspect.toFixed(2)} : 1`;
+        statDims.textContent = `${outW}×${outH} px`;
+      }
+
+      presetSelect.addEventListener('change', () => {
+        if (PRESETS[presetSelect.value]) {
+          codeInput.value = PRESETS[presetSelect.value];
+          panX = 0;
+          panY = 0;
+          nudgeXInput.value = '0';
+          nudgeYInput.value = '0';
+          analyzeAndRender(true);
+        }
+      });
+
+      codeInput.addEventListener('input', () => {
+        clearTimeout(debounceTimer);
+        debounceTimer = setTimeout(() => analyzeAndRender(true), 60);
+      });
+
+      [paddingSlider, nudgeXInput, nudgeYInput, zoomSlider].forEach(el => {
+        el.addEventListener('input', () => analyzeAndRender(false));
+      });
+      widthInput.addEventListener('input', () => {
+        lastChangedDim = 'width';
+        analyzeAndRender(false);
+      });
+      heightInput.addEventListener('input', () => {
+        lastChangedDim = 'height';
+        analyzeAndRender(false);
+      });
+      [strokeProtectToggle, lockArToggle, squareFitToggle].forEach(el => {
+        el.addEventListener('change', () => analyzeAndRender(false));
+      });
+
+      autoCropBtn.addEventListener('click', () => {
+        nudgeXInput.value = '0';
+        nudgeYInput.value = '0';
+        analyzeAndRender(true);
+        codeInput.value = latestCroppedXml;
+        analyzeAndRender(false);
+      });
+
+      if (fileInput) {
+        fileInput.addEventListener('change', e => {
+          const file = e.target && e.target.files ? e.target.files[0] : null;
+          if (!file || typeof FileReader === 'undefined') return;
+          const reader = new FileReader();
+          reader.onload = ev => {
+            if (ev && ev.target && typeof ev.target.result === 'string') {
+              codeInput.value = ev.target.result;
+              panX = 0;
+              panY = 0;
+              analyzeAndRender(true);
+            }
+          };
+          reader.readAsText(file);
+        });
+      }
+
+      liveSvg.addEventListener('pointerdown', e => {
+        isDragging = true;
+        lastClientX = e.clientX || 0;
+        lastClientY = e.clientY || 0;
+        if (liveSvg.setPointerCapture && e.pointerId !== undefined) {
+          try { liveSvg.setPointerCapture(e.pointerId); } catch (_) {}
+        }
+      });
+
+      liveSvg.addEventListener('pointermove', e => {
+        if (!isDragging) return;
+        const dx = (e.clientX || 0) - lastClientX;
+        const dy = (e.clientY || 0) - lastClientY;
+        lastClientX = e.clientX || 0;
+        lastClientY = e.clientY || 0;
+        panX = Math.max(-220, Math.min(220, panX + dx));
+        panY = Math.max(-140, Math.min(140, panY + dy));
+        analyzeAndRender(false);
+      });
+
+      function stopDrag(e) {
+        isDragging = false;
+        if (liveSvg.releasePointerCapture && e && e.pointerId !== undefined) {
+          try { liveSvg.releasePointerCapture(e.pointerId); } catch (_) {}
+        }
+      }
+      liveSvg.addEventListener('pointerup', stopDrag);
+      liveSvg.addEventListener('pointercancel', stopDrag);
+
+      liveSvg.addEventListener('keydown', e => {
+        const step = 16;
+        if (e.key === 'ArrowLeft') { e.preventDefault(); panX = Math.max(-220, panX - step); analyzeAndRender(false); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); panX = Math.min(220, panX + step); analyzeAndRender(false); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); panY = Math.max(-140, panY - step); analyzeAndRender(false); }
+        else if (e.key === 'ArrowDown') { e.preventDefault(); panY = Math.min(140, panY + step); analyzeAndRender(false); }
+        else if (e.key === 'Home') { e.preventDefault(); panX = 0; panY = 0; analyzeAndRender(false); }
+      });
+
+      resetBtn.addEventListener('click', () => {
+        panX = 0;
+        panY = 0;
+        zoomSlider.value = '100';
+        nudgeXInput.value = '0';
+        nudgeYInput.value = '0';
+        paddingSlider.value = '4';
+        analyzeAndRender(true);
+      });
+
+      function copyText(text, btn, defaultHtml) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            btn.textContent = 'Copied to Clipboard!';
+            setTimeout(() => { btn.innerHTML = defaultHtml; }, 2000);
+          }).catch(() => fallbackCopy(text, btn, defaultHtml));
+        } else {
+          fallbackCopy(text, btn, defaultHtml);
+        }
+      }
+
+      function fallbackCopy(text, btn, defaultHtml) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          btn.textContent = 'Copied to Clipboard!';
+          setTimeout(() => { btn.innerHTML = defaultHtml; }, 2000);
+        } catch (e) {
+          alert('Copy failed: ' + e.message);
+        }
+        document.body.removeChild(ta);
+      }
+
+      copyBtn.addEventListener('click', () => {
+        copyText(latestCroppedXml, copyBtn, 'Copy Cropped XML');
+      });
+
+      downloadBtn.addEventListener('click', () => {
+        const blob = new Blob([latestCroppedXml], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'iconstash-cropped.svg';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+
+      codeInput.value = PRESETS['bloated-artboard'];
+      analyzeAndRender(true);
+    })();
+  </script>
+</body>
+</html>

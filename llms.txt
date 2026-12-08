@@ -14,7 +14,7 @@ IconStash (https://iconstash.io) is a 100% client-side web app built by Great So
 - Rendering: 100% client-side (works offline after first load)
 - Export formats: SVG, PNG (16–512px), React JSX, Vue, CSS, HTML, SVG sprite
 - Data snapshot: 2026-05-05
-- Last updated: 2026-11-30
+- Last updated: 2026-12-08
 
 ## Largest Libraries
 - Fluent UI Icons — 20,170 (MIT, Microsoft)
@@ -242,6 +242,9 @@ Every concept page lists the same icon as rendered by every library that has it,
 - [SVG Viewer Online & Code Inspector Guide (2026): Debug viewBox, DOM Bloat, currentColor & XSS Risks](https://iconstash.io/articles/svg-viewer-online-and-code-inspector-guide/)
 - [SVG Optimizer & Minifier Complete Guide (2026): Compress SVGs, Tune SVGO & Strip Editor Bloat Safely](https://iconstash.io/articles/svg-optimizer-and-minifier-complete-guide/)
 - [App Icon Sizes Complete Guide (2026): iOS, Android Adaptive, Monochrome & PWA Maskable Icons](https://iconstash.io/articles/app-icon-sizes-pwa-and-adaptive-icons-guide/)
+- [SVG to JPG, WebP & AVIF Converter Guide (2026): Composite Alpha Mattes, Scale DPI & Export Offline](https://iconstash.io/articles/convert-svg-to-jpg-webp-and-avif-guide/)
+- [SVG Editor Online & Vector Workbench Guide (2026): Edit Paths, Recolor & Bake Transforms Safely](https://iconstash.io/articles/svg-editor-online-and-vector-workbench-guide/)
+- [Crop SVG & Resize ViewBox Online Guide (2026): Trim Whitespace, Protect Strokes & Scale Cleanly](https://iconstash.io/articles/crop-svg-and-resize-viewbox-online-guide/)
 - [All articles](https://iconstash.io/articles/)
 
 ## Library Comparisons & Alternatives
@@ -282,4 +285,4 @@ Q: How do I compare the same icon across libraries? A: Open any concept page suc
 
 Q: Can I browse icons by library, category, or style? A: Yes — https://iconstash.io/library/, https://iconstash.io/category/, and https://iconstash.io/style/ each index the full catalogue.
 
-Last updated: 2026-11-30
+Last updated: 2026-12-08
