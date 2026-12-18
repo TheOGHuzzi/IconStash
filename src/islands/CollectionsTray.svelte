@@ -747,10 +747,12 @@
   </div>
   <div class="modal-content">
     <div class="collection-create">
+      <label for="collection-name-input" class="sr-only">New collection name</label>
       <input
         id="collection-name-input"
         class="mini-search"
         placeholder="New collection name"
+        aria-label="New collection name"
         bind:value={newCollectionName}
         onkeydown={(e) => {
           if (e.key === 'Enter') handleCreateCollection();

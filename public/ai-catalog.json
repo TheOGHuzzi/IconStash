@@ -1,0 +1,82 @@
+{
+  "name": "IconStash",
+  "url": "https://iconstash.io/",
+  "publisher": {
+    "name": "Great Software Company",
+    "url": "https://greatsoftwarecompany.com"
+  },
+  "description": "Free, open-source SVG icon search engine, customizer, static JSON API, and MCP toolset covering 134,701 SVG icons across 28 libraries, 16 categories, and 7 styles with zero authentication required.",
+  "status": "active",
+  "is_free": true,
+  "requires_authentication": false,
+  "rate_limits": "None (100% static CDN-cached JSON endpoints and client-side browser workspace)",
+  "pricing": {
+    "currency": "USD",
+    "plans": {
+      "free": {
+        "monthly_price": 0,
+        "authentication_required": false,
+        "usage_limit": "unlimited"
+      }
+    }
+  },
+  "catalog_stats": {
+    "total_icons": 134701,
+    "libraries_count": 28,
+    "categories_count": 16,
+    "styles_count": 7,
+    "no_attribution_percent": 94.5
+  },
+  "capabilities": [
+    "Sub-15ms client-side full-text and faceted search across 134,701 SVG icons",
+    "Live SVG customization for color, stroke width, size, rotation, and flip",
+    "Side-by-side cross-library concept comparison across 28 open-source icon sets",
+    "Multi-library bulk export normalization to unify viewBox, stroke weight, and format across mixed libraries",
+    "One-click export to SVG, high-DPI PNG, React JSX, Vue SFC, HTML, CSS data URI, SVG sprite, and ZIP packs",
+    "Zero-authentication public static REST endpoints and OpenAPI 3.1 specification",
+    "Official @iconstash/sdk JavaScript SDK and iconstash-mcp Model Context Protocol tools for AI agents"
+  ],
+  "discovery": {
+    "llms_txt": "https://iconstash.io/llms.txt",
+    "llms_full_txt": "https://iconstash.io/llms-full.txt",
+    "sitemap": "https://iconstash.io/sitemap.xml",
+    "articles_sitemap": "https://iconstash.io/articles-sitemap.xml",
+    "openapi": "https://iconstash.io/api/v1/openapi.json"
+  },
+  "api": {
+    "base_url": "https://iconstash.io/api/v1/",
+    "docs_url": "https://iconstash.io/api/",
+    "sdk_bundle": "https://iconstash.io/api/iconstash-sdk.js",
+    "mcp_bundle": "https://iconstash.io/api/iconstash-mcp.js",
+    "npm_package": "@iconstash/sdk",
+    "endpoints": [
+      {
+        "path": "/api/v1/manifest.json",
+        "description": "Catalog totals, version metadata, library list, categories, and styles"
+      },
+      {
+        "path": "/api/v1/libraries.json",
+        "description": "Metadata, licenses, versions, counts, and attribution flags for all 28 libraries"
+      },
+      {
+        "path": "/api/v1/index.json",
+        "description": "Compact global icon directory mapping icon identifiers to library slugs"
+      },
+      {
+        "path": "/api/v1/openapi.json",
+        "description": "OpenAPI 3.1 specification for all static API endpoints"
+      },
+      {
+        "path": "/data/{library}.json",
+        "description": "Full per-library SVG payload dataset for each of the 28 supported libraries"
+      }
+    ]
+  },
+  "policies": {
+    "robots_txt": "https://iconstash.io/robots.txt",
+    "ai_crawlers_allowed": true,
+    "terms": "https://iconstash.io/terms/",
+    "privacy": "https://iconstash.io/privacy/",
+    "contact": "https://iconstash.io/contact/"
+  }
+}

@@ -23,6 +23,14 @@ const jsonLd = [
       'Free browser-based icon search engine unifying 28 open-source icon libraries — 134,701 SVG icons — with live customization and one-click export to SVG, PNG, and React JSX.',
     inLanguage: 'en',
     publisher: { '@id': 'https://iconstash.io/#organization' },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: 'https://iconstash.io/?q={search_term_string}',
+      },
+      'query-input': 'required name=search_term_string',
+    },
   },
   {
     '@context': 'https://schema.org',

@@ -63,12 +63,19 @@
     const sty = initialStyle;
     const q = initialQuery;
 
-    searchDraft = q ?? '';
+    const urlQ =
+      typeof window !== 'undefined' && !lib && !cat && !sty && !q
+        ? (new URLSearchParams(window.location.search).get('q')?.trim() || undefined)
+        : undefined;
+    const effectiveQ = q ?? urlQ;
+
+    searchDraft = effectiveQ ?? '';
+    if (urlQ) syncHeaderSearch(urlQ);
     void explorerState.initExplorer({
       initialLibrary: lib,
       initialCategory: cat,
       initialStyle: sty,
-      initialQuery: q,
+      initialQuery: effectiveQ,
     });
 
     return () => {

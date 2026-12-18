@@ -64,7 +64,7 @@ const {
     )}
   </div>
 
-  <div class="header-right">
+  <nav class="header-right" aria-label="Main navigation">
     <a href="/" class:list={['nav-link', { active: activeNav === 'icons' }]} id="nav-icons-btn">Icons</a>
     <button class="nav-link" id="draw-open" type="button" title="Draw your own icon">Draw</button>
     <button class="nav-link" id="compare-toggle" type="button" title="Compare this icon across all libraries">Compare</button>
@@ -84,7 +84,7 @@ const {
         <path d="M4 7h16M4 12h16M4 17h16"></path>
       </svg>
     </button>
-  </div>
+  </nav>
 </header>
 
 <div class="nav-menu" id="nav-menu" role="menu" aria-label="Site menu">

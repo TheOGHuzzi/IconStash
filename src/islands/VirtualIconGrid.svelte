@@ -568,6 +568,24 @@
         {/each}
       </div>
     </div>
+  {:else if !explorerState.ready}
+    <div id="ssr-catalog-overview" class="ssr-catalog-overview">
+      <h2>Search and Customize 134,701 Free Open-Source SVG Icons</h2>
+      <p>
+        IconStash unifies 28 open-source SVG icon libraries into one instant browser workspace with zero login, zero API key required for browsing, and full offline-capable speed. Explore icons from Lucide, Tabler Icons, Phosphor, Material Design Icons, Material Symbols, Heroicons, Bootstrap Icons, Remix Icons, Iconoir, Feather, MingCute, Solar, Octicons, Radix, Ant Design, Fluent UI, Carbon, Boxicons, Huge Icons, and Simple Icons across 16 semantic categories and 7 distinct styles.
+      </p>
+      <p>
+        Every icon renders cleanly as editable vector markup or crisp raster output. Customize stroke width, color, corner radius, size, rotation, and flip direction in real time, inspect individual SVG paths, compare how different libraries draw the same concept side by side, or standardize multi-library selections into a unified SVG format and stroke weight for bulk ZIP packs, React JSX components, Vue templates, CSS rules, HTML snippets, SVG sprites, and high-DPI PNG downloads.
+      </p>
+      <div class="ssr-overview-links">
+        <a href="/library/">All 28 Icon Libraries</a>
+        <a href="/category/">16 Categories</a>
+        <a href="/style/">7 Styles</a>
+        <a href="/compare/">Compare Icon Sets</a>
+        <a href="/articles/">Developer SVG Guides</a>
+        <a href="/api/">Free Static API &amp; MCP</a>
+      </div>
+    </div>
   {:else}
     <div
       id="virtual-grid-stage"
@@ -697,6 +715,49 @@
     --ic-flip-x: 1;
     --ic-flip-y: 1;
     --ic-blur: 0px;
+  }
+
+  .ssr-catalog-overview {
+    max-width: 820px;
+    margin: 24px auto;
+    padding: 24px 26px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--bg-surface);
+    color: var(--text-secondary);
+    line-height: 1.65;
+    font-size: 14px;
+  }
+
+  .ssr-catalog-overview h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .ssr-catalog-overview p {
+    margin: 0 0 12px;
+  }
+
+  .ssr-overview-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .ssr-overview-links a {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
   }
 
   .ic-library-row {

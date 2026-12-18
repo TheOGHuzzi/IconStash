@@ -365,7 +365,7 @@ h3 { font-size: 13px; letter-spacing: 0; }
   border-color: var(--border-hover);
   box-shadow: none;
 }
-@keyframes searchGrow { from { width: 60%; opacity: .5; } to { opacity: 1; } }
+@keyframes searchGrow { from { transform: scaleX(0.6); transform-origin: left center; opacity: .5; } to { transform: scaleX(1); opacity: 1; } }
 @keyframes rotateBorder { to { --angle: 360deg; } }
 .search-icon { width: 14px; height: 14px; color: var(--text-muted); flex: 0 0 auto; }
 #main-search { width: 100%; min-width: 40px; background: transparent; border: 0; outline: 0; color: var(--text-primary); caret-color: var(--control-blue); font-size: 13px; }
@@ -2144,7 +2144,7 @@ kbd { min-width: 28px; text-align: center; padding: 4px 7px; border-radius: 6px;
   overflow: hidden;
   animation: toastIn 250ms cubic-bezier(.34,1.56,.64,1);
 }
-.toast::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: currentColor; animation: toastBar var(--toast-ms, 3200ms) linear forwards; }
+.toast::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: currentColor; transform-origin: left center; animation: toastBar var(--toast-ms, 3200ms) linear forwards; }
 .toast-success { color: var(--neon-green); box-shadow: var(--glow-green); }
 .toast-error { color: var(--neon-red); box-shadow: 0 0 18px #ff003c55; }
 .toast-info { color: var(--neon-blue); box-shadow: var(--glow-blue); }
@@ -2152,7 +2152,7 @@ kbd { min-width: 28px; text-align: center; padding: 4px 7px; border-radius: 6px;
 .toast.exiting { animation: toastOut 200ms ease forwards; }
 @keyframes toastIn { from { opacity: 0; transform: translate(80px, 20px); } to { opacity: 1; transform: translate(0,0); } }
 @keyframes toastOut { to { opacity: 0; transform: translateX(80px); } }
-@keyframes toastBar { to { width: 0; } }
+@keyframes toastBar { to { transform: scaleX(0); } }
 
 .network-gate {
   position: fixed;
@@ -3724,6 +3724,25 @@ kbd { min-width: 28px; text-align: center; padding: 4px 7px; border-radius: 6px;
   clip-path: inset(50%);
   white-space: nowrap;
   border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 9999;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  font: 700 13px var(--font-sans);
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  transition: top 140ms ease;
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 12px;
 }
 
 /* Visible keyboard focus. Earlier rules set `outline: 0` on several controls

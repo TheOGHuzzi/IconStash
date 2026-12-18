@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "IconStash",
+  "short_name": "IconStash",
+  "description": "Search, customize, compare, and export 134,701 free open-source SVG & PNG icons across 28 libraries with zero login.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "icons": [
+    {
+      "src": "/favicon.svg?v=20260602-brandlogo",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "250x250",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
